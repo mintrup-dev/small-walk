@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf8f1">
+<title>小旅</title>
+<meta name="claude:search" content="小旅是一個旅行手帳網站，收錄台灣小旅行與出國自由行的照片、遊記和影片。訪客可以依海邊、山裡、小城、出國分類瀏覽旅記卡片、打開相簿和背景音樂。版面是米白底、細金線與襯線標題的精緻雜誌風。">
+<meta name="description" content="「小旅」是敏敏（min min，AI 生活藝術體驗者）和先生傑克的旅行手帳：記錄 2020–2026 年 17 趟台灣小旅行與出國自由行，包含曼谷、新加坡、越南、沖繩、澳門、日月潭、九份、北投等地的照片、路線與美食。">
+<meta name="author" content="敏敏 min min">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- 上線後請把下面的網址改成正式網域，例如 https://xiaolu-minmin.netlify.app/ -->
+<!-- <link rel="canonical" href="https://你的網域/"> -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小旅">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="小旅｜敏敏和傑克的旅行手帳">
+<meta property="og:description" content="「小旅」是敏敏（min min，AI 生活藝術體驗者）和先生傑克的旅行手帳：記錄 2020–2026 年 17 趟台灣小旅行與出國自由行，包含曼谷、新加坡、越南、沖繩、澳門、日月潭、九份、北投等地的照片、路線與美食。">
+<meta property="og:image" content="minmin.jpg">
+<meta property="og:image:alt" content="敏敏和傑克開心跳起來的手繪插畫">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="小旅｜敏敏和傑克的旅行手帳">
+<meta name="twitter:description" content="「小旅」是敏敏（min min，AI 生活藝術體驗者）和先生傑克的旅行手帳：記錄 2020–2026 年 17 趟台灣小旅行與出國自由行，包含曼谷、新加坡、越南、沖繩、澳門、日月潭、九份、北投等地的照片、路線與美食。">
+<meta name="twitter:image" content="minmin.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "#website",
+   "name": "小旅",
+   "alternateName": "Xiaolu Travel Journal",
+   "description": "「小旅」是敏敏（min min，AI 生活藝術體驗者）和先生傑克的旅行手帳：記錄 2020–2026 年 17 趟台灣小旅行與出國自由行，包含曼谷、新加坡、越南、沖繩、澳門、日月潭、九份、北投等地的照片、路線與美食。",
+   "inLanguage": "zh-Hant-TW",
+   "author": {
+    "@id": "#minmin"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "#minmin",
+   "name": "敏敏",
+   "alternateName": "min min",
+   "jobTitle": "AI 生活藝術體驗者",
+   "description": "喜歡用 AI 把生活裡的小日子變成插畫、歌和故事，和先生傑克一起旅行與記錄。",
+   "image": "avatar.png",
+   "knows": {
+    "@type": "Person",
+    "name": "傑克"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "@id": "#trips",
+   "name": "小旅旅程列表",
+   "numberOfItems": 17,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "曼谷，我們來了！",
+      "description": "逛展覽、吃遍泰式美食、走唐人街、喝 Chang 啤酒，一趟滿滿的曼谷行。",
+      "touristType": "出國自由行",
+      "temporalCoverage": "2026.8.31 – 9.5",
+      "image": "together.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "泰國 曼谷"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "新加坡，花園城市散步",
+      "description": "超級樹的夜光、金沙酒店、魚尾獅和老巴剎的沙嗲，一趟綠意滿滿的新加坡小旅。",
+      "touristType": "出國自由行",
+      "temporalCoverage": "2026.7.16 – 7.19",
+      "image": "sg/cover13.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "新加坡"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "與 Boss 去胡志明",
+      "description": "粉紅教堂、天后宮、湄公河水椰林裡划小船，晚上在頂樓看整座城市的燈火。",
+      "touristType": "出國自由行",
+      "temporalCoverage": "2026.3.22 – 3.26",
+      "image": "hcm/18.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "越南 胡志明市"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "越南中部・峴港、會安到順化",
+      "description": "粉紅教堂、會安燈籠、竹籃船、雲霧裡的黃金佛手橋，還有順化皇城，一路吃遍越南中部。",
+      "touristType": "出國自由行",
+      "temporalCoverage": "2025.10.23",
+      "image": "vn/felt.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "越南 峴港"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "悠閒遊沖繩",
+      "description": "搭單軌電車慢慢晃，走上首里城、看美麗海的鯨鯊、吹古宇利島的海風，再吃一碗滿出來的海鮮丼。",
+      "touristType": "出國自由行",
+      "temporalCoverage": "2025.3.31",
+      "image": "ok/20.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "日本 沖繩"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "澳門蜜月自由行",
+      "description": "大三巴的夜色、威尼斯人的運河、巴黎鐵塔和大笨鐘，還有吃不完的燒鵝、雲吞麵和蛋撻。",
+      "touristType": "出國自由行",
+      "temporalCoverage": "2023.11.19 – 11.21",
+      "image": "mo/felt.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "澳門"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "城市不無聊・大溝溪親水步道",
+      "description": "搭捷運到大湖公園，順著溪畔步道走進綠意，一路走到圓覺瀑布。",
+      "touristType": "小城",
+      "temporalCoverage": "2026.10.10",
+      "image": "dg/t1.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "台北 內湖"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "吃飽去浪・北投一日遊",
+      "description": "日子不只要過，還要出去玩！蛋腸粉、仙草蜜紅茶，再散步去泡泡溫泉。",
+      "touristType": "小城",
+      "temporalCoverage": "2026 · 10 · 09",
+      "image": "beitou.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "台北 北投"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "高雄三日・水豚、港灣與咖啡",
+      "description": "吃牛排、和水豚羊駝鸚鵡玩成一片、走上大港橋，最後在左營喝杯咖啡。",
+      "touristType": "小城",
+      "temporalCoverage": "2026.4.30 – 5.2",
+      "image": "ks/cover76.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "高雄"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "十鼓糖廠文創園區・旗津吃海鮮",
+      "description": "兩個人先到台南逛老街、看一場震撼的十鼓擊樂表演，再回高雄和爸爸媽媽吃牛排、搭渡輪到旗津吃海鮮。",
+      "touristType": "海邊",
+      "temporalCoverage": "2026.4.2 – 4.4",
+      "image": "tg/cover.jpg?v=4",
+      "itinerary": {
+       "@type": "Place",
+       "name": "台南 仁德・高雄 旗津"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "潮境公園・忘憂谷・基隆廟口",
+      "description": "沿著海岸走到忘憂谷，看基隆嶼浮在海上，黃昏後再到廟口吃鼎邊趖。",
+      "touristType": "海邊",
+      "temporalCoverage": "2024.10.26",
+      "image": "kl/cover.jpg?v=3",
+      "itinerary": {
+       "@type": "Place",
+       "name": "基隆"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "南雅夜市・蚵仔之家",
+      "description": "一碗滿是鮮蚵的湯麵、一盤蚵仔煎，夜市裡的小幸福。",
+      "touristType": "一日三餐",
+      "temporalCoverage": "2024.5.19",
+      "image": "ny/1.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "新北 板橋"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "九份老街・雲霧山城",
+      "description": "上九份看雲霧繚繞的山城，鑽進掛滿紅燈籠的老街吃芋圓。",
+      "touristType": "山裡",
+      "temporalCoverage": "2023.10.8 – 10.9",
+      "image": "tj/cover.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "新北 九份"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "榕錦時光・日式老宅散步",
+      "description": "走進金華街上的日式老屋群，在老榕樹、木造長廊和百年石牆之間，慢慢感受舊時光。",
+      "touristType": "小城",
+      "temporalCoverage": "2023.4.14",
+      "image": "rj/10.jpg?v=3",
+      "itinerary": {
+       "@type": "Place",
+       "name": "台北 大安"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "十分瀑布",
+      "description": "雲霧裡的台灣尼加拉瀑布，水氣撲面而來，聲音大到聽不見彼此說話。",
+      "touristType": "山裡",
+      "temporalCoverage": "2023.1.1",
+      "image": "sf/cover.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "新北 平溪"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "淡水輕旅行・多田榮吉故居與河岸夕陽",
+      "description": "吃阿給、逛日式老宅、沿著淡水河散步，最後等一場觀音山旁的夕陽。",
+      "touristType": "小城",
+      "temporalCoverage": "2021.10.29",
+      "image": "ts/49.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "新北 淡水"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "TouristTrip",
+      "name": "日月潭環湖",
+      "description": "藍得透亮的湖水、冬天的落羽松，還有清水模的向山，兩個人慢慢走一圈日月潭。",
+      "touristType": "山裡",
+      "temporalCoverage": "2020.2.1",
+      "image": "ym/19.jpg",
+      "itinerary": {
+       "@type": "Place",
+       "name": "南投 魚池"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "「小旅」是什麼樣的網站？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "「小旅」是敏敏（min min）和先生傑克的旅行手帳網站，記錄兩人 2020 到 2026 年間的 17 趟旅程，包括台灣的一日小旅行、在地小吃，以及 6 趟出國自由行，每趟都有精選照片和簡短遊記。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "網站的作者敏敏是誰？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "敏敏（min min）是一位 AI 生活藝術體驗者，喜歡用 AI 把生活裡的小日子變成插畫、歌和故事，大部分旅程都和先生傑克一起出發。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "「小旅」記錄了哪些出國自由行？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "目前有 6 趟：泰國曼谷（2026）、新加坡（2026）、越南胡志明市（2026）、越南中部峴港・會安・順化（2025）、日本沖繩（2025）和澳門蜜月自由行（2023）。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "台灣有哪些「小旅」推薦的一日小旅行？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "網站收錄了日月潭環湖、十分瀑布、九份老街、淡水、北投、榕錦時光、大溝溪親水步道、基隆潮境公園與忘憂谷，還有台南十鼓糖廠和高雄旗津等行程。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "網站有提供交通資訊嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "有。曼谷、新加坡和台北榕錦時光的遊記附有簡單的捷運或交通示意圖，標出這趟會用到的車站與出口。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script>
+(function(){var t=null;try{t=localStorage.getItem('xl-theme')}catch(e){}
+if(!t)t='light';
+document.documentElement.setAttribute('data-theme',t);})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Noto+Serif+TC:wght@400;500;600&family=LXGW+WenKai+TC:wght@400&display=swap">
+<style>
+  :root{
+    --paper:#fbf8f1; --paper-2:#f1ebdd; --ink:#2b2a26; --muted:#7d766a;
+    --accent:#d9442f; --sea:#2f4f7f; --line:#e2d8c6;
+    --card:#fff; --card2:#fbf8f2; --navbg:rgba(251,248,241,.92); --chip:#f6e3dc; --hover:#f6f1e7; --on-sea:#fff; --soft:#9a8b7c;
+    --serif:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU","MingLiU",serif;
+    --sans:"Noto Sans TC","Source Han Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
+  #bangkok{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  img,svg,video{max-width:100%;height:auto}
+  body{overflow-x:hidden}
+  :target,section{scroll-margin-top:64px}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.9;letter-spacing:.04em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:var(--navbg);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+  .logo{font-family:var(--serif);font-weight:900;font-size:1.3rem;letter-spacing:.2em;flex:none}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:4px;list-style:none;font-size:.88rem;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav ul::-webkit-scrollbar{display:none}
+  nav ul a{color:var(--muted);transition:color .2s;display:block;padding:10px 8px;white-space:nowrap}
+  nav ul a:hover{color:var(--accent)}
+
+  /* hero */
+  .hero{padding:48px 0 48px;position:relative;overflow:hidden}
+  .hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:40px}
+  .eyebrow{font-size:.8rem;color:var(--accent);letter-spacing:.35em;margin-bottom:18px}
+  .hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(1.9rem,8.4vw,4.6rem);line-height:1.3;letter-spacing:.06em;word-break:keep-all}
+  .hero h1 em{font-style:normal;color:var(--sea)}
+  .hero p{margin:20px auto 0;color:var(--muted);max-width:28em;font-size:.95rem}
+  .hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+  .hero-cta .btn{margin:0;flex:1 1 160px;max-width:220px;text-align:center}
+  .btn{display:inline-block;margin-top:32px;padding:12px 26px;min-height:44px;border:1px solid var(--ink);font-size:.9rem;letter-spacing:.2em;transition:all .25s}
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .stamp{position:relative;background:var(--card);padding:14px 14px 46px;transform:rotate(2deg);box-shadow:0 18px 40px -22px rgba(0,0,0,.4);transition:transform .3s}
+  .stamp:hover{transform:rotate(0deg)}
+  .stamp img{width:100%;display:block}
+  .stamp figcaption{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:var(--serif);color:var(--muted);font-size:.9rem}
+  .stamp::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(217,68,47,.25)}
+  .polaroid2{margin-top:44px;transform:rotate(-2deg);max-width:280px;padding:10px 10px 38px}
+  .polaroid2 figcaption{font-size:.8rem;bottom:10px}
+  .polaroid2:hover{transform:rotate(0)}
+  .scribble{background:linear-gradient(transparent 62%,rgba(217,68,47,.28) 62%,rgba(217,68,47,.28) 88%,transparent 88%)}
+
+  /* sections */
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:28px;gap:12px 20px;flex-wrap:wrap}
+  .sec-head h2{font-family:var(--serif);font-weight:600;font-size:1.55rem;letter-spacing:.15em}
+  .sec-head small{color:var(--muted);font-size:.85rem}
+
+  /* filters */
+  .filters{display:flex;gap:8px;flex-wrap:wrap}
+  .filters button{background:none;border:1px solid var(--line);padding:8px 15px;min-height:38px;font:inherit;font-size:.85rem;color:var(--muted);cursor:pointer;border-radius:99px;transition:all .2s}
+  .filters button.on,.filters button:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:1fr;gap:20px}
+  .card{background:var(--card2);border:1px solid var(--line);cursor:pointer;transition:transform .25s, box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(0,0,0,.3)}
+  .card .pic{aspect-ratio:4/3;overflow:hidden}
+  .card .pic svg{width:100%;height:100%;display:block}
+  .card .body{padding:16px 18px 20px}
+  .meta{font-size:.75rem;color:var(--accent);letter-spacing:.2em}
+  .card h3{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:6px 0 8px}
+  .card p{font-size:.88rem;color:var(--muted)}
+  .card.hide{display:none}
+  .subtabs{display:flex;align-items:center;gap:8px;margin:-8px 0 24px;font-size:.85rem;color:var(--muted);flex-wrap:wrap}
+  .subtabs button{background:var(--paper-2);border:1px solid var(--line);padding:6px 14px;min-height:36px;border-radius:99px;font:inherit;cursor:pointer;color:var(--ink)}
+  .subtabs button.on{background:var(--sea);border-color:var(--sea);color:#fff}
+  .piclink{display:block;height:100%;position:relative}
+  .piclink[data-label=""]::after{display:none}
+  .piclink::after{content:attr(data-label);position:absolute;right:10px;bottom:10px;background:rgba(43,42,38,.75);color:#fff;font-size:.75rem;padding:3px 10px;border-radius:99px}
+
+  /* map / notes */
+  .notes{display:grid;grid-template-columns:1fr;gap:32px;align-items:start}
+  .quote{font-family:var(--serif);font-size:1.25rem;line-height:1.8;padding-left:18px;border-left:3px solid var(--accent)}
+  .quote cite{display:block;margin-top:14px;font-size:.85rem;font-style:normal;color:var(--muted);font-family:var(--sans)}
+  .list{list-style:none}
+  .list li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px dotted var(--line)}
+  .list li span:last-child{flex:none}
+  .list li span:last-child{color:var(--muted);font-size:.85rem}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+  .avatar{width:140px;height:140px;object-fit:contain;transform:rotate(-4deg);transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18))}
+  .avatar:hover{transform:rotate(3deg)}
+  .about p+p{margin-top:12px}
+  .fb{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:9px 20px;border:1px solid var(--sea);color:var(--sea);border-radius:99px;font-size:.9rem;transition:all .2s}
+  .fb:hover{background:var(--sea);color:#fff}
+
+  /* contact */
+  form{display:grid;gap:14px;max-width:520px;width:100%}
+  input,textarea{font:inherit;font-size:16px;background:var(--card2);border:1px solid var(--line);padding:12px 14px;color:var(--ink);width:100%}
+  input:focus,textarea:focus{outline:none;border-color:var(--sea)}
+  form button{justify-self:start;background:var(--ink);color:var(--paper);border:none;padding:12px 32px;font:inherit;letter-spacing:.2em;cursor:pointer}
+  .ok{color:var(--sea);font-size:.9rem;display:none}
+
+  footer{padding:36px 0;text-align:center;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line)}
+
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(43,42,38,.55);display:none;align-items:flex-end;justify-content:center;padding:0;z-index:20}
+  .modal.open{display:flex}
+  .modal .box{background:var(--paper);max-width:620px;width:100%;max-height:92vh;max-height:92dvh;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:44px 18px 28px;position:relative;border-radius:16px 16px 0 0}
+  .modal .close{position:sticky;top:0;float:right;margin:-34px -6px 0 0;width:44px;height:44px;background:var(--paper);border:none;border-radius:50%;font-size:1.6rem;cursor:pointer;color:var(--muted);z-index:3}
+  .modal .box.wide{max-width:1040px}
+  .modal h3{font-family:var(--serif);font-size:1.4rem;margin:6px 0 16px}
+  .modal p{margin-bottom:14px}
+
+
+  /* hero animation */
+  .hero-pic{position:relative;width:min(420px,88vw);display:block}
+  .hero-pic{cursor:pointer}
+  .hero-pic.go .stamp{animation:hop 1.3s cubic-bezier(.3,0,.3,1) 1}
+  @keyframes hop{
+    0%,100%{transform:translateY(0) rotate(2deg)}
+    12%{transform:translateY(4px) rotate(2deg) scaleY(.98)}
+    35%{transform:translateY(-22px) rotate(-1.5deg)}
+    55%{transform:translateY(0) rotate(2.5deg)}
+    62%{transform:translateY(-6px) rotate(1.5deg)}
+    70%{transform:translateY(0) rotate(2deg)}
+  }
+  .shadow{position:absolute;left:12%;right:12%;bottom:-26px;height:14px;border-radius:50%;background:rgba(0,0,0,.12);filter:blur(4px);}
+  .hero-pic.go .shadow{animation:shadow 1.3s cubic-bezier(.3,0,.3,1) 1}
+  @keyframes shadow{0%,100%,55%,70%{transform:scaleX(1);opacity:1}35%{transform:scaleX(.8);opacity:.6}62%{transform:scaleX(.95)}}
+  .float-heart{position:absolute;pointer-events:none;color:var(--accent);font-size:22px;animation:rise 3.2s ease-out forwards;z-index:2}
+  @keyframes rise{0%{opacity:0;transform:translate(0,0) scale(.5) rotate(0)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-170px) scale(1.2) rotate(var(--r))}}
+  .stamp img.wiggle{animation:wiggle .5s ease}
+  @keyframes wiggle{25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}
+  @media (prefers-reduced-motion:reduce){.hero-pic .stamp,.shadow{animation:none}.float-heart{display:none}}
+
+
+  /* bangkok gallery */
+  .gfilters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+  .gfilters button{background:none;border:1px solid var(--line);padding:5px 14px;font:inherit;font-size:.85rem;color:var(--muted);cursor:pointer;border-radius:99px;transition:all .2s}
+  .gfilters button.on,.gfilters button:hover{border-color:var(--accent);color:var(--accent)}
+  .gfilters button span{font-size:.75rem;opacity:.7;margin-left:4px}
+  .gallery{columns:2;column-gap:10px}
+  .gallery figure{break-inside:avoid;margin:0 0 12px;background:var(--card);padding:6px;box-shadow:0 6px 14px -10px rgba(0,0,0,.35);cursor:zoom-in;transition:transform .2s}
+  .gallery figure:hover{transform:translateY(-3px) rotate(-.5deg)}
+  .gallery img{width:100%;display:block;background:var(--paper-2)}
+  .gallery figcaption{font-size:.72rem;color:var(--muted);padding:5px 2px 0;letter-spacing:.1em}
+  .lb{position:fixed;inset:0;background:rgba(20,19,17,.92);display:none;align-items:center;justify-content:center;z-index:30}
+  .lb.open{display:flex}
+  .lb img{max-width:94vw;max-height:78vh;max-height:78dvh;border:6px solid #fff}
+  .lb .cap{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#eee;font-size:.85rem;letter-spacing:.15em}
+  .lb button{position:absolute;background:none;border:none;color:#fff;font-size:2.2rem;cursor:pointer;padding:10px 14px;min-width:48px;min-height:48px;opacity:.85}
+  .lb button:hover{opacity:1}
+  .lb .prev{left:6px;top:50%;transform:translateY(-50%)} .lb .next{right:6px;top:50%;transform:translateY(-50%)} .lb .x{top:6px;right:10px;font-size:2rem}
+
+
+  .music-menu{position:fixed;right:12px;bottom:calc(68px + env(safe-area-inset-bottom));z-index:41;width:min(260px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 12px 30px -12px rgba(0,0,0,.3)}
+  .music-menu .mm-h{font-size:.78rem;color:var(--accent);letter-spacing:.1em;padding:4px 8px 8px}
+  .music-menu button{display:block;width:100%;text-align:left;border:0;background:none;font:inherit;font-size:.92rem;color:var(--ink);padding:9px 10px;border-radius:10px;cursor:pointer}
+  .music-menu button small{display:block;font-size:.72rem;color:var(--soft);margin-top:2px}
+  .music-menu button:hover{background:var(--hover)}
+  .music-menu button.on{background:var(--sea);color:#fff}.music-menu button.on small{color:#e8f1f2}
+  .music-menu .mm-stop{color:var(--accent);border-top:1px dashed var(--line);border-radius:0 0 10px 10px;margin-top:4px}
+  .music-menu[hidden]{display:none!important}
+  .music-menu .mm-yt{display:block;text-decoration:none;color:#c4302b;font-size:.92rem;padding:9px 10px;border-radius:10px;border-top:1px dashed var(--line);margin-top:4px}.music-menu .mm-yt small{display:block;font-size:.72rem;color:var(--soft);margin-top:2px}.music-menu .mm-yt:hover{background:#fdeeee}
+  .btn-vid{background:var(--ink);color:var(--paper);font:inherit;font-size:.9rem;letter-spacing:.2em;cursor:pointer}.btn-vid:hover{background:var(--accent);border-color:var(--accent)}
+  .vid-box{position:fixed;inset:0;z-index:60;background:rgba(30,24,18,.82);display:flex;align-items:center;justify-content:center;padding:20px}
+  .vid-box[hidden]{display:none!important}
+  .vid-inner{position:relative;text-align:center}.vid-inner p{color:#f3ece0;font-size:.85rem;letter-spacing:.15em;margin-top:10px}
+  .vid-inner video{display:block;max-height:80vh;max-height:80dvh;max-width:88vw;aspect-ratio:9/16;background:#000;border:8px solid #fff;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+  .vid-x{position:absolute;top:-16px;right:-10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:1.4rem;line-height:36px;cursor:pointer;z-index:2}
+  .role{display:inline-block;margin:0 0 12px;padding:4px 14px;border-radius:99px;background:var(--chip);color:var(--accent);font-size:.82rem;letter-spacing:.12em}
+  .hero p.lead{margin-top:22px;max-width:none;white-space:nowrap;color:var(--sea);font-family:var(--serif);font-weight:600;letter-spacing:0;font-size:min(calc((100vw - 38px) / 22.4),1.6rem)}
+  .hero p.lead+p{margin-top:8px;max-width:34em}
+  /* music toggle */
+  .music-btn{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));min-height:44px;z-index:40;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.85rem;cursor:pointer;box-shadow:0 8px 20px -10px rgba(0,0,0,.35);transition:transform .2s}
+  .music-btn:hover{transform:translateY(-2px)}
+  .music-btn .note{display:inline-block;color:var(--accent)}
+  .music-btn.on{background:var(--sea);color:#fff;border-color:var(--sea)}
+  .music-btn.on .note{color:#fff;animation:bob 1s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(-3px) rotate(-10deg)}}
+
+  /* ---- larger screens (mobile-first breakpoints) ---- */
+  @media (min-width:600px){
+    .wrap{padding:0 28px}
+    .grid{grid-template-columns:1fr 1fr;gap:24px}
+    .gallery{columns:3}
+    .modal{align-items:center;padding:24px}
+    .modal .box{padding:48px 36px 36px;border-radius:4px;max-height:88vh}
+    .hero-cta .btn{flex:0 0 auto}
+  }
+  @media (min-width:820px){
+    nav .wrap{height:64px}
+    .logo{font-size:1.5rem}
+    nav ul{gap:20px;font-size:.92rem;overflow:visible}
+    .hero{padding:88px 0 72px}
+    .hero .wrap{gap:56px}
+    .hero p{font-size:1rem}
+    section{padding:80px 0}
+    .sec-head{margin-bottom:40px}
+    .sec-head h2{font-size:1.9rem}
+    .notes{grid-template-columns:1fr 1fr;gap:48px}
+    .quote{font-size:1.5rem;padding-left:24px}
+    .about{grid-template-columns:240px 1fr;gap:48px}
+    .avatar{width:240px;height:240px}
+    .music-btn{right:18px;bottom:18px}
+    .music-menu{right:18px;bottom:72px}
+  }
+  @media (min-width:960px){
+    .grid{grid-template-columns:repeat(3,1fr);gap:28px}
+    .gallery{columns:4}
+  }
+  @media (hover:none){
+    .card:hover,.gallery figure:hover,.stamp:hover,.music-btn:hover{transform:none}
+  }
+
+  /* ---- phones: keep every line inside the screen, also with a large system font size ---- */
+  .hero .wrap>div{width:100%;min-width:0}
+  @media (max-width:599px){
+    nav .wrap{padding:0 12px;gap:6px}
+    .logo{font-size:1.15rem;letter-spacing:.12em}
+    nav ul{gap:0;font-size:.85rem;letter-spacing:0;min-width:0}
+    nav ul a{padding:10px 6px}
+    .hero h1{font-size:clamp(1.45rem,6.6vw,2.4rem);letter-spacing:.02em;overflow-wrap:anywhere}
+    .hero p.lead{white-space:normal;font-size:1rem;letter-spacing:.02em;text-wrap:balance}
+    .hero p{overflow-wrap:anywhere}
+    .hero-cta{flex-direction:column;align-items:center}
+    .hero-cta .btn{flex:none;width:100%;max-width:280px;letter-spacing:.1em;padding:12px 16px}
+    .music-btn{padding:0;width:48px;height:48px;justify-content:center;font-size:1.15rem}
+    .music-btn #musicLabel{display:none}
+    body{padding-bottom:64px}
+  }
+
+  /* social links */
+  .social-h{margin-top:26px;font-size:.78rem;color:var(--accent);letter-spacing:.2em}
+  .social{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);font-size:.85rem;transition:all .2s}
+  .social a:hover{border-color:var(--accent);color:var(--accent)}
+  .social svg{width:20px;height:20px;flex:none}
+  .social-foot{justify-content:center;gap:6px;margin:0 0 14px}
+  .social-foot a{padding:0;width:44px;height:44px;justify-content:center;border-radius:50%}
+  .social-foot span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* ---- refined finish (works with all three colour themes) ---- */
+  body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+  nav{transition:box-shadow .3s,background-color .3s}
+  nav.scrolled{box-shadow:0 6px 24px -16px rgba(40,35,25,.35)}
+  /* section titles: small accent rule */
+  .sec-head h2{position:relative;padding-bottom:10px}
+  .sec-head h2::after{content:"";position:absolute;left:0;bottom:0;width:32px;height:2px;border-radius:2px;background:var(--accent)}
+  .sec-head small{letter-spacing:.08em}
+  /* buttons */
+  .btn{border-radius:6px;transition:transform .2s,background-color .25s,color .25s,box-shadow .25s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px -14px rgba(40,35,25,.55)}
+  .filters button{transition:background-color .2s,color .2s,border-color .2s}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  /* cards: soft corners, gentle depth, image zoom */
+  .card{border-radius:12px;overflow:hidden;background:var(--card);border-color:var(--line);box-shadow:0 1px 2px rgba(40,35,25,.04),0 8px 24px -18px rgba(40,35,25,.25)}
+  .card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(40,35,25,.05),0 22px 40px -24px rgba(40,35,25,.45)}
+  .card .pic img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .pic img{transform:none}
+  .card .body{padding:18px 20px 22px}
+  .card .meta{letter-spacing:.16em}
+  .card h3{line-height:1.5}
+  .card p{line-height:1.85}
+  /* photos & modal */
+  .gallery figure{border-radius:8px;overflow:hidden}
+  .gallery img{border-radius:4px}
+  .modal .box{box-shadow:0 30px 80px -30px rgba(0,0,0,.5)}
+  @media (min-width:600px){.modal .box{border-radius:14px}}
+  .stamp{border-radius:2px}
+  .social a{transition:transform .2s,border-color .2s,color .2s}
+  .social a:hover{transform:translateY(-2px)}
+  .music-btn{backdrop-filter:blur(8px)}
+  /* gentle reveal on scroll */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card:hover .pic img,.btn:hover{transform:none}}
+  /* FAQ */
+  .faq{display:grid;gap:12px;max-width:760px}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 18px;transition:border-color .2s}
+  .faq details[open]{border-color:var(--accent)}
+  .faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;position:relative;font-family:var(--serif);font-weight:600;font-size:1.02rem;line-height:1.6}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--accent);transition:transform .2s}
+  .faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  .faq details p{padding:0 0 18px;color:var(--muted);font-size:.93rem;line-height:1.9}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  form button:disabled{opacity:.6;cursor:wait}
+  /* ---- dark theme ---- */
+  html{color-scheme:light}
+  html[data-theme="dark"]{color-scheme:light;
+    --paper:#dfe6dc; --paper-2:#d3ddd0; --ink:#2f3a33; --muted:#5e6a61; --line:#bdcabd;
+    --accent:#b06d58; --sea:#4e6e60; --card:#ecf1e9; --card2:#e6ece3; --navbg:rgba(223,230,220,.93);
+    --chip:#ead9cf; --hover:#d6e1d3; --on-sea:#fff; --soft:#76827a}
+  html[data-theme="blue"]{color-scheme:light;
+    --paper:#dce4ec; --paper-2:#cfd9e3; --ink:#2b3440; --muted:#5b6773; --line:#bac7d4;
+    --accent:#a96a5e; --sea:#4a6884; --card:#eaeff5; --card2:#e3e9f0; --navbg:rgba(220,228,236,.93);
+    --chip:#ead9d3; --hover:#d2dce6; --on-sea:#fff; --soft:#74808c}
+  html[data-theme="blue"] .music-menu button.on small{color:#e1e9f1}
+  html[data-theme="blue"] .modal{background:rgba(43,52,64,.5)}
+  html[data-theme="blue"] .stamp{box-shadow:0 18px 40px -22px rgba(30,40,55,.5)}
+  html[data-theme="dark"] .music-btn.on,html[data-theme="dark"] .subtabs button.on,html[data-theme="dark"] .music-menu button.on{color:var(--on-sea)}
+  html[data-theme="dark"] .music-menu button.on small{color:#e3ece6}
+  
+  html[data-theme="dark"] .modal{background:rgba(47,58,51,.5)}
+  html[data-theme="dark"] .stamp{box-shadow:0 18px 40px -22px rgba(30,45,36,.5)}
+  
+  body,nav,.card,.modal .box,.music-btn,.music-menu{transition:background-color .3s,color .3s,border-color .3s}
+  .theme-btn{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1.05rem;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;margin-left:4px}
+  .theme-btn:hover{border-color:var(--accent)}
+  nav .wrap>ul{margin-left:auto}
+
+  /* ---- 精品感 refined layer (2026-12-20): calmer palette, thin gold lines, more air ---- */
+  :root{
+    --ink:#24211d; --muted:#7a7266; --line:#e8e0d2; --accent:#8c6d3f; --sea:#3d4b5e;
+    --chip:#f1e9da; --hover:#f4efe5; --card:#fffdf9; --card2:#fbf8f2;
+    --gold:#b8996a; --gold-text:#8c6d3f;
+    --latin:"Cormorant Garamond","Noto Serif TC",Georgia,serif;
+    --serif:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU","MingLiU",serif;
+  }
+  html[data-theme="dark"]{--gold:#a88b5c;--gold-text:#7d5f33}
+  html[data-theme="blue"]{--gold:#a88b5c;--gold-text:#7d5f33}
+  ::selection{background:rgba(184,153,106,.28)}
+  body{line-height:1.95}
+
+  /* nav: lighter, a hairline instead of a heavy border */
+  nav{border-bottom:1px solid transparent;background-image:linear-gradient(90deg,transparent,var(--gold) 50%,transparent);background-size:100% 1px;background-repeat:no-repeat;background-position:bottom}
+  .logo{font-weight:600;letter-spacing:.32em}
+  .logo span{color:var(--gold-text)}
+  nav ul a{letter-spacing:.14em;position:relative}
+  nav ul a::after{content:"";position:absolute;left:50%;right:50%;bottom:6px;height:1px;background:var(--gold);transition:left .35s ease,right .35s ease}
+  nav ul a:hover{color:var(--ink)}
+  nav ul a:hover::after{left:8px;right:8px}
+  .theme-btn{border-color:var(--line);background:transparent}
+
+  /* hero: finer type, gentle fade-in */
+  .eyebrow{font-family:var(--latin);font-style:italic;font-size:1.05rem;letter-spacing:.18em;color:var(--gold-text);display:inline-flex;align-items:center;gap:14px}
+  .eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:var(--gold)}
+  .hero h1{font-weight:600;font-size:clamp(1.6rem,6.7vw,3.7rem)}
+  @media (max-width:599px){.hero h1{font-size:clamp(1.2rem,5.3vw,1.95rem)}}
+  .hero h1 em{color:var(--ink)}
+  .scribble{background:linear-gradient(transparent 86%,var(--gold) 86%,var(--gold) 90%,transparent 90%)}
+  .hero p.lead{font-family:"LXGW WenKai TC","Kaiti TC","DFKai-SB","BiauKai",var(--serif);font-weight:400;color:var(--sea);letter-spacing:.06em}
+  @media (max-width:599px){.hero p.lead{letter-spacing:.02em}}
+  .hero .wrap>div>*{animation:luxIn 1.1s cubic-bezier(.2,.7,.2,1) both}
+  .hero .wrap>div>*:nth-child(2){animation-delay:.12s}
+  .hero .wrap>div>*:nth-child(3){animation-delay:.24s}
+  .hero .wrap>div>*:nth-child(4){animation-delay:.36s}
+  .hero .wrap>div>*:nth-child(5){animation-delay:.48s}
+  .hero-pic{animation:luxIn 1.4s .3s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes luxIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  /* buttons: slim, tailored */
+  .btn{border-radius:2px;border-color:var(--ink);letter-spacing:.24em;font-weight:400;transition:transform .3s,background-color .35s,color .35s,border-color .35s,box-shadow .35s}
+  .btn:hover{background:var(--ink);color:var(--paper);box-shadow:0 14px 28px -18px rgba(36,33,29,.6)}
+  .btn-vid{background:var(--ink);color:var(--paper)}
+  .btn-vid:hover{background:var(--gold-text);border-color:var(--gold-text);color:#fff}
+
+  /* photo frames: champagne tape, softer shadow */
+  .stamp{background:var(--card);box-shadow:0 1px 2px rgba(36,33,29,.06),0 28px 50px -30px rgba(36,33,29,.45)}
+  .stamp::before{background:rgba(184,153,106,.32);width:96px;height:22px}
+  .stamp figcaption{font-family:var(--serif);letter-spacing:.12em}
+  .shadow{background:rgba(36,33,29,.10)}
+  .float-heart{color:var(--gold)}
+
+  /* sections: more air, gold hairline titles */
+  section{border-top:0;position:relative}
+  section::before{content:"";position:absolute;top:0;left:50%;width:min(1040px,calc(100% - 36px));transform:translateX(-50%);height:1px;background:linear-gradient(90deg,transparent,var(--line) 15%,var(--line) 85%,transparent)}
+  section{padding:68px 0}
+  .sec-head{align-items:flex-end}
+  .sec-head h2{font-weight:500;letter-spacing:.22em;padding-bottom:14px}
+  .sec-head h2::after{width:40px;height:1px;border-radius:0;background:var(--gold)}
+  .sec-head small{font-family:var(--serif);color:var(--muted);letter-spacing:.12em}
+
+  /* filters & tabs: outline pills, ink when chosen */
+  .filters button,.gfilters button{border-color:var(--line);letter-spacing:.1em;background:transparent}
+  .filters button:hover,.gfilters button:hover{border-color:var(--gold);color:var(--ink)}
+  .filters button.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+  .gfilters button.on{border-color:var(--gold);color:var(--gold-text)}
+  .subtabs button{background:transparent}
+  .subtabs button.on{background:var(--sea);border-color:var(--sea);color:#fff}
+
+  /* cards: borderless, framed photo, quiet depth */
+  .card{border:1px solid transparent;border-radius:14px;background:var(--card);box-shadow:0 1px 2px rgba(36,33,29,.04),0 18px 36px -28px rgba(36,33,29,.35)}
+  .card:hover{transform:translateY(-6px);border-color:rgba(184,153,106,.35);box-shadow:0 2px 6px rgba(36,33,29,.05),0 30px 50px -30px rgba(36,33,29,.45)}
+  .card .pic{margin:10px 10px 0;border-radius:9px}
+  .card .pic img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .pic img{transform:scale(1.04)}
+  .card .body{padding:18px 20px 24px}
+  .card .meta{color:var(--gold-text);letter-spacing:.2em;font-size:.74rem}
+  .card h3{font-weight:500;letter-spacing:.06em}
+  .piclink::after{background:rgba(36,33,29,.62);backdrop-filter:blur(4px);letter-spacing:.08em}
+
+  /* notes, list, about */
+  .quote{font-weight:400;border-left:1px solid var(--gold);padding-left:24px;letter-spacing:.06em}
+  .quote cite{font-family:var(--latin);font-style:italic;letter-spacing:.08em}
+  .list li{border-bottom:1px solid var(--line)}
+  .list li span:last-child{font-family:var(--serif);color:var(--gold-text);letter-spacing:.08em}
+  .role{background:transparent;border:1px solid var(--gold);color:var(--gold-text);border-radius:2px;letter-spacing:.16em}
+  .avatar{filter:drop-shadow(0 14px 22px rgba(36,33,29,.16))}
+  .fb{border-radius:2px;letter-spacing:.12em}
+  .social-h{color:var(--gold-text);letter-spacing:.26em}
+  .social a{background:transparent}
+  .social a:hover{border-color:var(--gold);color:var(--ink)}
+
+  /* FAQ & form */
+  .faq details{border-radius:4px;border-color:var(--line);background:var(--card)}
+  .faq details[open]{border-color:var(--gold)}
+  .faq summary{font-weight:500;letter-spacing:.04em}
+  .faq summary::after{color:var(--gold-text);font-weight:300}
+  input,textarea{background:transparent;border:0;border-bottom:1px solid var(--line);padding:12px 2px;transition:border-color .3s}
+  input:focus,textarea:focus{border-color:var(--gold)}
+  form button{border-radius:2px;letter-spacing:.3em;transition:background-color .35s}
+  form button:hover{background:var(--gold-text)}
+
+  /* gallery, modal, lightbox, video, music */
+  .gallery figure{border-radius:6px;padding:5px;background:var(--card);box-shadow:0 10px 24px -18px rgba(36,33,29,.4)}
+  .gallery figcaption{font-family:var(--serif)}
+  .modal{background:rgba(36,33,29,.5);backdrop-filter:blur(3px)}
+  .modal h3{font-weight:500;letter-spacing:.06em}
+  .modal .box{animation:luxUp .45s cubic-bezier(.2,.7,.2,1)}
+  @keyframes luxUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  .lb img{border:0;border-radius:4px;box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
+  .lb .cap{font-family:var(--serif)}
+  .vid-inner video{border:0;border-radius:10px;outline:1px solid rgba(184,153,106,.55);outline-offset:6px}
+  .music-btn{border-color:rgba(184,153,106,.45);background:var(--card);letter-spacing:.08em}
+  .music-btn .note{color:var(--gold-text)}
+  .music-menu{border-radius:12px;border-color:var(--line)}
+  .music-menu .mm-h{color:var(--gold-text)}
+  footer{border-top:0;position:relative;letter-spacing:.14em}
+  footer::before{content:"";position:absolute;top:0;left:50%;width:120px;transform:translateX(-50%);height:1px;background:var(--gold)}
+  .reveal{transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+
+  @media (min-width:600px){
+    .hero h1{letter-spacing:.1em}
+  }
+  @media (min-width:820px){
+    section{padding:112px 0}
+    .sec-head{margin-bottom:52px}
+    .hero{padding:112px 0 96px}
+    .grid{gap:32px}
+  }
+  @media (max-width:599px){
+    .eyebrow{font-size:.95rem;gap:10px}
+    .eyebrow::before,.eyebrow::after{width:18px}
+    .card .pic{margin:8px 8px 0}
+    .logo{letter-spacing:.12em}
+    nav ul a{letter-spacing:0}
+    nav ul a::after{display:none}
+  }
+  @media (hover:none){.card:hover .pic img{transform:none}}
+  @media (prefers-reduced-motion:reduce){.hero .wrap>div>*,.hero-pic,.modal .box{animation:none}.card:hover .pic img{transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">小<span>旅</span></a>
+    <ul>
+      <li><a href="#stories">旅記</a></li>
+      <li><a href="#notes">筆記</a></li>
+      <li><a href="#about">關於</a></li>
+      <li><a href="#contact">聯絡</a></li>
+    </ul>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="切換莫蘭迪綠配色" title="切換配色">🌿</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">A SMALL JOURNEY</div>
+      <h1>走一小段路，<br>看見<em class="scribble">一整片</em>風景。</h1>
+      <p class="lead">「小旅」記錄我和先生傑克一起嘗試的新體驗</p>
+      <p>一班區間車、一碗路邊的麵、一個轉角遇見的海，也學著出國自由行。<br><span style="white-space:nowrap">慢慢走，慢慢寫。</span></p>
+      <div class="hero-cta">
+        <a href="#stories" class="btn">開始閱讀</a>
+        <button type="button" class="btn btn-vid" id="vidOpen">▶ 看小旅影片</button>
+      </div>
+    </div>
+    <a class="hero-pic" id="heroPic" href="https://img.ai365.fans/artworks/8f2437ab-ae5f-4bca-b6bc-31ca97cd17dd/vf05bpzsb3.jpg" target="_blank" rel="noopener" title="看首頁插畫大圖">
+    <div class="shadow"></div>
+    <figure class="stamp">
+      <img src="https://img.ai365.fans/artworks/8f2437ab-ae5f-4bca-b6bc-31ca97cd17dd/vf05bpzsb3.jpg" alt="敏敏和傑克，出發囉" onerror="this.onerror=null;this.src='minmin.jpg'">
+      <figcaption>敏敏 & 傑克，出發囉 ♥</figcaption>
+    </figure>
+    </a>
+    
+  </div>
+</header>
+
+<main id="main">
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>旅記</h2>
+      <div class="filters" id="filters">
+        <button class="on" data-f="all">全部</button>
+        <button data-f="海">海邊</button>
+        <button data-f="山">山裡</button>
+        <button data-f="城">小城</button>
+        <button data-f="餐">一日三餐</button>
+        <button data-f="外">出國 ✈</button>
+      </div>
+    </div>
+    <div id="sgalbum" hidden>
+      <div class="sec-head" style="margin:56px 0 20px"><h2 style="font-size:1.5rem">新加坡精選 28 張</h2><small>新加坡 ✈ 2026.7.16 – 7.19</small></div>
+      <div class="gallery" id="sggallery"></div>
+    </div>
+    <div class="subtabs" id="subtabs" hidden><span>出國 ›</span><button class="on" data-city="all">全部</button><button data-city="曼谷">🇹🇭 曼谷</button><button data-city="新加坡">🇸🇬 新加坡</button><button data-city="峴港">🇻🇳 峴港</button><button data-city="沖繩">🇯🇵 沖繩</button><button data-city="胡志明">🇻🇳 胡志明</button><button data-city="澳門">🇲🇴 澳門</button></div>
+    <div class="grid" id="grid"></div>
+    <div id="bangkok" class="bkk-box" hidden>
+      <div class="sec-head" style="margin:56px 0 20px"><h2 style="font-size:1.5rem">曼谷精選 30 張</h2><small>泰國 · 曼谷 ✈ 2026.8.31 – 9.5</small></div>
+      <div class="gfilters" id="gfilters"></div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </div>
+</section>
+
+<section id="notes">
+  <div class="wrap notes">
+    <div>
+      <div class="sec-head"><h2>旅行筆記</h2></div>
+      <blockquote class="quote">
+        旅行不在於去了多遠，<br>而在於回來時，眼睛有沒有變得溫柔一點。
+        <cite>— 寫在某次回程的火車上</cite>
+      </blockquote>
+      <figure class="stamp polaroid2" id="thaiPhoto" title="點我看曼谷旅記和相簿" style="cursor:pointer">
+        <img src="together.jpg" alt="敏敏和傑克在機場準備出發去泰國">
+        <figcaption>泰國，我們來了！✈ 點我看曼谷相簿</figcaption>
+      </figure>
+    </div>
+    <div>
+      <div class="sec-head"><h2>下一站</h2><small>想去清單</small></div>
+      <ul class="list">
+        <li><span>花蓮 · 七星潭看日出</span><span>預計春天</span></li>
+        <li><span>台南 · 巷弄早餐巡禮</span><span>週末小旅</span></li>
+        <li><span>南投 · 日月潭環湖單車</span><span>等天氣好</span></li>
+        <li><span>屏東 · 小琉球浮潛</span><span>夏天</span></li>
+        <li><span>新竹 · 內灣老街與老火車</span><span>隨時出發</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <img class="avatar" src="avatar.png" alt="敏敏">
+    <div>
+      <div class="sec-head"><h2>關於小旅</h2></div>
+      <p class="role">min min ・ AI 生活藝術體驗者</p>
+      <p>嗨，我是<b>敏敏</b>（min min），一位 <b>AI 生活藝術體驗者</b>，喜歡用 AI 把生活裡的小日子變成插畫、歌和故事。也喜歡搭慢車、在陌生的街上迷路，然後找一間小店坐下來寫字。大部分的旅程，身邊都有我先生<b>傑克</b>一起笑、一起迷路。</p>
+      <p>這個網站收集我走過的小旅程，希望你看完，也會想在下個週末出門走走。</p>
+      <a class="fb" href="https://www.facebook.com/share/p/1DXNh5dUdR/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H7.5v3.5H10V22h4V11.5h2.8l.5-3.5H14z"/></svg>
+        在 Facebook 看更多小旅
+      </a>
+      <div class="social-h">追蹤敏敏</div>
+      <ul class="social social-about"><li><a href="https://OOOOOOOO" target="_blank" rel="noopener" aria-label="網站" title="網站"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>網站</span></a></li><li><a href="https://www.facebook.com/OOOOOOOO" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H7.5v3.5H10V22h4V11.5h2.8l.5-3.5H14z"/></svg><span>Facebook</span></a></li><li><a href="https://www.instagram.com/OOOOOOOO" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span>Instagram</span></a></li><li><a href="https://www.linkedin.com/in/OOOOOOOO" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20h-3z"/></svg><span>LinkedIn</span></a></li><li><a href="https://line.me/ti/p/OOOOOOOO" target="_blank" rel="noopener" aria-label="LINE" title="LINE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.8 3 2.6 6.4 2.6 10.6c0 3.8 3.3 6.9 7.8 7.5.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.4-3.2 7.4-5.5c1.4-1.5 2-3 2-4.6C21.4 6.4 17.2 3 12 3Zm-3.9 9.9H6.2c-.3 0-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.1h1.4c.3 0 .5.2.5.5s-.2.5-.5.5Zm1.9-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.6Zm4.3 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-1.9-2.5v2.2c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.8c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l1.9 2.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.6Zm3-2.3c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5h1.9c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4Z"/></svg><span>LINE</span></a></li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="faq-h">常見問題</h2><small>關於小旅的一些小問答</small></div>
+    <div class="faq">
+      <details><summary>「小旅」是什麼樣的網站？</summary><p>「小旅」是敏敏（min min）和先生傑克的旅行手帳網站，記錄兩人 2020 到 2026 年間的 17 趟旅程，包括台灣的一日小旅行、在地小吃，以及 6 趟出國自由行，每趟都有精選照片和簡短遊記。</p></details>
+      <details><summary>網站的作者敏敏是誰？</summary><p>敏敏（min min）是一位 AI 生活藝術體驗者，喜歡用 AI 把生活裡的小日子變成插畫、歌和故事，大部分旅程都和先生傑克一起出發。</p></details>
+      <details><summary>「小旅」記錄了哪些出國自由行？</summary><p>目前有 6 趟：泰國曼谷（2026）、新加坡（2026）、越南胡志明市（2026）、越南中部峴港・會安・順化（2025）、日本沖繩（2025）和澳門蜜月自由行（2023）。</p></details>
+      <details><summary>台灣有哪些「小旅」推薦的一日小旅行？</summary><p>網站收錄了日月潭環湖、十分瀑布、九份老街、淡水、北投、榕錦時光、大溝溪親水步道、基隆潮境公園與忘憂谷，還有台南十鼓糖廠和高雄旗津等行程。</p></details>
+      <details><summary>網站有提供交通資訊嗎？</summary><p>有。曼谷、新加坡和台北榕錦時光的遊記附有簡單的捷運或交通示意圖，標出這趟會用到的車站與出口。</p></details>
+    </div>
+    <noscript><h3>小旅旅程列表</h3><ul><li><strong>曼谷，我們來了！</strong>（泰國 曼谷，2026.8.31 – 9.5）：逛展覽、吃遍泰式美食、走唐人街、喝 Chang 啤酒，一趟滿滿的曼谷行。</li><li><strong>新加坡，花園城市散步</strong>（新加坡，2026.7.16 – 7.19）：超級樹的夜光、金沙酒店、魚尾獅和老巴剎的沙嗲，一趟綠意滿滿的新加坡小旅。</li><li><strong>與 Boss 去胡志明</strong>（越南 胡志明市，2026.3.22 – 3.26）：粉紅教堂、天后宮、湄公河水椰林裡划小船，晚上在頂樓看整座城市的燈火。</li><li><strong>越南中部・峴港、會安到順化</strong>（越南 峴港，2025.10.23）：粉紅教堂、會安燈籠、竹籃船、雲霧裡的黃金佛手橋，還有順化皇城，一路吃遍越南中部。</li><li><strong>悠閒遊沖繩</strong>（日本 沖繩，2025.3.31）：搭單軌電車慢慢晃，走上首里城、看美麗海的鯨鯊、吹古宇利島的海風，再吃一碗滿出來的海鮮丼。</li><li><strong>澳門蜜月自由行</strong>（澳門，2023.11.19 – 11.21）：大三巴的夜色、威尼斯人的運河、巴黎鐵塔和大笨鐘，還有吃不完的燒鵝、雲吞麵和蛋撻。</li><li><strong>城市不無聊・大溝溪親水步道</strong>（台北 內湖，2026.10.10）：搭捷運到大湖公園，順著溪畔步道走進綠意，一路走到圓覺瀑布。</li><li><strong>吃飽去浪・北投一日遊</strong>（台北 北投，2026 · 10 · 09）：日子不只要過，還要出去玩！蛋腸粉、仙草蜜紅茶，再散步去泡泡溫泉。</li><li><strong>高雄三日・水豚、港灣與咖啡</strong>（高雄，2026.4.30 – 5.2）：吃牛排、和水豚羊駝鸚鵡玩成一片、走上大港橋，最後在左營喝杯咖啡。</li><li><strong>十鼓糖廠文創園區・旗津吃海鮮</strong>（台南 仁德・高雄 旗津，2026.4.2 – 4.4）：兩個人先到台南逛老街、看一場震撼的十鼓擊樂表演，再回高雄和爸爸媽媽吃牛排、搭渡輪到旗津吃海鮮。</li><li><strong>潮境公園・忘憂谷・基隆廟口</strong>（基隆，2024.10.26）：沿著海岸走到忘憂谷，看基隆嶼浮在海上，黃昏後再到廟口吃鼎邊趖。</li><li><strong>南雅夜市・蚵仔之家</strong>（新北 板橋，2024.5.19）：一碗滿是鮮蚵的湯麵、一盤蚵仔煎，夜市裡的小幸福。</li><li><strong>九份老街・雲霧山城</strong>（新北 九份，2023.10.8 – 10.9）：上九份看雲霧繚繞的山城，鑽進掛滿紅燈籠的老街吃芋圓。</li><li><strong>榕錦時光・日式老宅散步</strong>（台北 大安，2023.4.14）：走進金華街上的日式老屋群，在老榕樹、木造長廊和百年石牆之間，慢慢感受舊時光。</li><li><strong>十分瀑布</strong>（新北 平溪，2023.1.1）：雲霧裡的台灣尼加拉瀑布，水氣撲面而來，聲音大到聽不見彼此說話。</li><li><strong>淡水輕旅行・多田榮吉故居與河岸夕陽</strong>（新北 淡水，2021.10.29）：吃阿給、逛日式老宅、沿著淡水河散步，最後等一場觀音山旁的夕陽。</li><li><strong>日月潭環湖</strong>（南投 魚池，2020.2.1）：藍得透亮的湖水、冬天的落羽松，還有清水模的向山，兩個人慢慢走一圈日月潭。</li></ul></noscript>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><h2>寫信給我</h2><small>推薦景點、一起出遊，都歡迎</small></div>
+    <form id="form" novalidate>
+      <label class="sr" for="f-name">你的名字</label>
+      <input id="f-name" name="name" required maxlength="50" autocomplete="name" placeholder="你的名字">
+      <label class="sr" for="f-email">Email</label>
+      <input id="f-email" name="email" required type="email" maxlength="100" autocomplete="email" placeholder="Email">
+      <label class="sr" for="f-msg">想說的話</label>
+      <textarea id="f-msg" name="message" required maxlength="2000" rows="4" placeholder="想說的話"></textarea>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" id="f-btn">送出</button>
+      <p class="ok" id="ok" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer><ul class="social social-foot"><li><a href="https://OOOOOOOO" target="_blank" rel="noopener" aria-label="網站" title="網站"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>網站</span></a></li><li><a href="https://www.facebook.com/OOOOOOOO" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H7.5v3.5H10V22h4V11.5h2.8l.5-3.5H14z"/></svg><span>Facebook</span></a></li><li><a href="https://www.instagram.com/OOOOOOOO" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span>Instagram</span></a></li><li><a href="https://www.linkedin.com/in/OOOOOOOO" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20h-3z"/></svg><span>LinkedIn</span></a></li><li><a href="https://line.me/ti/p/OOOOOOOO" target="_blank" rel="noopener" aria-label="LINE" title="LINE"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.8 3 2.6 6.4 2.6 10.6c0 3.8 3.3 6.9 7.8 7.5.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.4-3.2 7.4-5.5c1.4-1.5 2-3 2-4.6C21.4 6.4 17.2 3 12 3Zm-3.9 9.9H6.2c-.3 0-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.1h1.4c.3 0 .5.2.5.5s-.2.5-.5.5Zm1.9-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.6Zm4.3 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-1.9-2.5v2.2c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.8c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l1.9 2.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.6Zm3-2.3c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5h1.9c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4Z"/></svg><span>LINE</span></a></li></ul><div>© 2026 小旅 · 敏敏 & 傑克 · 慢慢走，慢慢寫 ♥</div></footer>
+
+<div class="modal" id="modal">
+  <div class="box">
+    <button class="close" id="close" aria-label="關閉">×</button>
+    <div class="meta" id="m-meta"></div>
+    <h3 id="m-title"></h3>
+    <div id="m-body"></div>
+  </div>
+</div>
+
+<button class="music-btn" id="musicBtn" aria-label="播放音樂"><span class="note">♪</span><span id="musicLabel">播放音樂</span></button>
+<div class="vid-box" id="vidBox" hidden><div class="vid-inner"><button type="button" class="vid-x" id="vidClose" aria-label="關閉">×</button><video id="vidEl" src="video/xiaolu.mp4" poster="video/poster.jpg" controls playsinline preload="none"></video><p>小旅・2020 — 2026 旅行回顧</p></div></div>
+<div class="music-menu" id="musicMenu" hidden><div class="mm-h">換一首背景音樂</div><button type="button" data-song="e">🌴 Sip Beneath the Canopy<small>minda 的原創歌</small></button><button type="button" data-song="b">🎻 英文老歌<small>My Bonnie Lies over the Ocean・鋼琴版</small></button><button type="button" data-song="a">🎵 輕快小旅<small>原創輕快小調</small></button><button type="button" data-stop hidden class="mm-stop">■ 停止播放</button></div>
+
+<div class="lb" id="lb">
+  <button class="x" id="lbx" aria-label="關閉">×</button>
+  <button class="prev" id="lbp" aria-label="上一張">‹</button>
+  <img id="lbimg" alt="">
+  <button class="next" id="lbn" aria-label="下一張">›</button>
+  <div class="cap" id="lbcap"></div>
+</div>
+
+<script>
+const scenes = {
+  餐: (a,b)=>`<rect width="400" height="300" fill="${a}"/><ellipse cx="200" cy="190" rx="130" ry="70" fill="#fff"/><ellipse cx="200" cy="185" rx="100" ry="50" fill="${b}" opacity=".85"/><circle cx="170" cy="175" r="16" fill="#f3d1a8"/><circle cx="215" cy="170" r="12" fill="#8fb37a"/><circle cx="235" cy="195" r="14" fill="#d9442f" opacity=".8"/><path d="M60 110 v110 M52 110 v30 M68 110 v30 M340 110 q16 30 0 60 v50" stroke="#7d766a" stroke-width="5" stroke-linecap="round" fill="none"/>`,
+  外: (a,b)=>`<rect width="400" height="300" fill="${a}"/><circle cx="320" cy="70" r="30" fill="#f3d1a8"/><g fill="#fff" opacity=".9"><ellipse cx="90" cy="90" rx="50" ry="16"/><ellipse cx="250" cy="150" rx="60" ry="18"/></g><g transform="translate(150 95) rotate(-12)" fill="${b}"><path d="M0 18 L110 10 Q125 10 125 18 Q125 26 110 26 L0 18Z"/><path d="M55 16 L35 -18 L48 -18 L78 16Z"/><path d="M55 22 L35 52 L48 52 L78 22Z"/><path d="M8 18 L-4 2 L6 2 L20 16Z"/></g><path d="M40 260 h320" stroke="${b}" stroke-width="2" stroke-dasharray="8 8" opacity=".5"/>`,
+  海: (a,b)=>`<rect width="400" height="300" fill="${a}"/><circle cx="300" cy="90" r="34" fill="#f3d1a8"/><rect y="170" width="400" height="130" fill="${b}"/><path d="M20 200h80M160 225h100M290 205h80M60 260h120" stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round"/>`,
+  山: (a,b)=>`<rect width="400" height="300" fill="${a}"/><circle cx="90" cy="80" r="26" fill="#f6e7c8"/><path d="M0 300 L120 110 L210 230 L290 130 L400 300Z" fill="${b}"/><path d="M120 110 l-22 36 h44z M290 130 l-18 28 h36z" fill="#f5efe4" opacity=".8"/>`,
+  城: (a,b)=>`<rect width="400" height="300" fill="${a}"/><g fill="${b}"><rect x="30" y="140" width="70" height="160"/><rect x="110" y="100" width="60" height="200"/><rect x="180" y="160" width="90" height="140"/><rect x="280" y="120" width="80" height="180"/></g><g fill="#f3d1a8" opacity=".85"><rect x="45" y="160" width="12" height="14"/><rect x="72" y="190" width="12" height="14"/><rect x="125" y="130" width="12" height="14"/><rect x="200" y="185" width="12" height="14"/><rect x="235" y="215" width="12" height="14"/><rect x="300" y="150" width="12" height="14"/><rect x="330" y="200" width="12" height="14"/></g>`
+};
+const stories = [
+  {t:"山",title:"日月潭環湖",date:"2020.2.1",place:"南投 魚池",img:"ym/19.jpg",groups:[{"name": "日月潭湖畔", "items": [{"src": "ym/1.jpg", "t": "ym/1.jpg", "cap": "刻著「日月潭」的大石頭", "r": 0.75}, {"src": "ym/2.jpg", "t": "ym/2.jpg", "cap": "湖畔棧道上的合照", "r": 0.75}, {"src": "ym/3.jpg", "t": "ym/3.jpg", "cap": "碼頭邊，背後是湖光與飯店", "r": 0.75}, {"src": "ym/4.jpg", "t": "ym/4.jpg", "cap": "湖面上閃閃的波光", "r": 0.562}, {"src": "ym/5.jpg", "t": "ym/5.jpg", "cap": "坐在湖邊欄杆前的傑克", "r": 1.778}, {"src": "ym/6.jpg", "t": "ym/6.jpg", "cap": "傑克牽著敏敏的手", "r": 1.333}, {"src": "ym/7.jpg", "t": "ym/7.jpg", "cap": "山與湖之間的合照", "r": 0.75}, {"src": "ym/8.jpg", "t": "ym/8.jpg", "cap": "遠山層層的湖景", "r": 0.562}, {"src": "ym/19.jpg", "t": "ym/19.jpg", "cap": "湖畔飯店與湖灣", "r": 0.562}, {"src": "ym/20.jpg", "t": "ym/20.jpg", "cap": "雲層下的湖面與遠山", "r": 0.562}, {"src": "ym/21.jpg", "t": "ym/21.jpg", "cap": "草坡外的湖光山色", "r": 0.562}]}, {"name": "落羽松步道", "items": [{"src": "ym/9.jpg", "t": "ym/9.jpg", "cap": "傑克抱著落羽松比讚", "r": 1.778}, {"src": "ym/10.jpg", "t": "ym/10.jpg", "cap": "湖灣的藍天綠樹", "r": 0.562}, {"src": "ym/11.jpg", "t": "ym/11.jpg", "cap": "落羽松下的合照", "r": 1.333}, {"src": "ym/12.jpg", "t": "ym/12.jpg", "cap": "湖畔的傑克", "r": 1.778}, {"src": "ym/13.jpg", "t": "ym/13.jpg", "cap": "落羽松與愛心花圃", "r": 0.562}]}, {"name": "向山遊客中心", "items": [{"src": "ym/14.jpg", "t": "ym/14.jpg", "cap": "清水模屋簷下的合照", "r": 0.75}, {"src": "ym/15.jpg", "t": "ym/15.jpg", "cap": "水池邊的傑克", "r": 0.562}, {"src": "ym/16.jpg", "t": "ym/16.jpg", "cap": "陽光下的合照", "r": 1.333}, {"src": "ym/17.jpg", "t": "ym/17.jpg", "cap": "向山遊客中心裡的自拍", "r": 1.333}, {"src": "ym/18.jpg", "t": "ym/18.jpg", "cap": "落地窗旁的合照", "r": 1.333}, {"src": "ym/22.jpg", "t": "ym/22.jpg", "cap": "向山清水模的大屋簷", "r": 0.562}]}],
+   sum:"藍得透亮的湖水、冬天的落羽松，還有清水模的向山，兩個人慢慢走一圈日月潭。",body:["2020 年 2 月 1 日，和傑克一起到南投日月潭環湖，晴朗的好天氣，湖水藍得發亮。","<b>湖畔散步</b>：從刻著「日月潭」的大石頭出發，沿著湖邊棧道走走停停，遠山一層一層。","<b>落羽松步道</b>：冬天的落羽松枝枒疏疏落落，配上湖水和藍天，怎麼拍都好看。","<b>向山遊客中心</b>：清水模建築和倒映山景的水池，很適合坐下來休息、喝杯飲料。","↓ 往下看 22 張"]},
+  {t:"餐",title:"南雅夜市・蚵仔之家",date:"2024.5.19",place:"新北 板橋",img:"ny/1.jpg",groups:[{"name":"南雅夜市・蚵仔之家","items":[{"src":"ny/3.jpg","t":"ny/3.jpg","cap":"蚵仔之家的合照","r":1.333},{"src":"ny/1.jpg","t":"ny/1.jpg","cap":"滿滿鮮蚵的蚵仔湯麵","r":0.75},{"src":"ny/2.jpg","t":"ny/2.jpg","cap":"淋上醬汁的蚵仔煎","r":0.75}]}],
+   sum:"一碗滿是鮮蚵的湯麵、一盤蚵仔煎，夜市裡的小幸福。",body:["2024 年 5 月 19 日，敏敏和傑克來到板橋南雅夜市的「蚵仔之家」。","<b>蚵仔湯麵</b>：碗裡鋪滿肥美的鮮蚵，配上青菜和細麵，湯頭鮮甜。","<b>蚵仔煎</b>：煎得香香的蚵仔煎，淋上甜甜的醬汁，夜市必點。","↓ 往下看 3 張"]},
+  {t:"外",city:"胡志明",title:"與 Boss 去胡志明",date:"2026.3.22 – 3.26",place:"越南 胡志明市",img:"hcm/18.jpg",full:"562/600",groups:[{"name":"出發囉","items":[{"src":"hcm/1.jpg","t":"hcm/1.jpg","cap":"機場 D12 登機門，出發！","r":1.333}]},{"name":"參訪福懋越南廠","items":[{"src":"hcm/39.jpg","t":"hcm/39.jpg","cap":"台灣區製傘工業同業公會越南參訪團","r":0.75}]},{"name":"胡志明市區散步","items":[{"src":"hcm/2.jpg","t":"hcm/2.jpg","cap":"OZ Coffee House 門口","r":1.333},{"src":"hcm/3.jpg","t":"hcm/3.jpg","cap":"掛著越南國旗的小巷","r":1.333},{"src":"hcm/46.jpg","t":"hcm/46.jpg","cap":"中央郵局的拱形鐵架屋頂","r":1.333},{"src":"hcm/45.jpg","t":"hcm/45.jpg","cap":"爬牆的大橘貓咖啡館","r":1.333}]},{"name":"統一宮","items":[{"src":"hcm/42.jpg","t":"hcm/42.jpg","cap":"統一宮前的參訪團大合照","r":0.75},{"src":"hcm/47.jpg","t":"hcm/47.jpg","cap":"統一宮裡的漆畫會客廳","r":0.75}]},{"name":"新定粉紅教堂","items":[{"src":"hcm/4.jpg","t":"hcm/4.jpg","cap":"粉紅教堂前合照","r":0.75}]},{"name":"天后宮","items":[{"src":"hcm/6.jpg","t":"hcm/6.jpg","cap":"天后宮前自拍","r":1.333},{"src":"hcm/7.jpg","t":"hcm/7.jpg","cap":"屋頂滿是雕塑的天后宮","r":1.334}]},{"name":"美托・永長寺與鳳凰島","items":[{"src":"hcm/43.jpg","t":"hcm/43.jpg","cap":"永長寺的中西合璧建築","r":0.75},{"src":"hcm/44.jpg","t":"hcm/44.jpg","cap":"永長寺的白色彌勒大佛","r":1.333},{"src":"hcm/37.jpg","t":"hcm/37.jpg","cap":"美托碼頭的藍色小船","r":0.75},{"src":"hcm/34.jpg","t":"hcm/34.jpg","cap":"鳳凰島 Cồn Phụng 的肌肉招財貓","r":0.75},{"src":"hcm/38.jpg","t":"hcm/38.jpg","cap":"掛滿國旗的紀念品小路","r":1.333},{"src":"hcm/41.jpg","t":"hcm/41.jpg","cap":"穿奧黛的導覽姊姊請我們吃水果","r":1.333}]},{"name":"湄公河叢林小船","items":[{"src":"hcm/17.jpg","t":"hcm/17.jpg","cap":"從上往下看，整船人一起比讚","r":1.333},{"src":"hcm/18.jpg","t":"hcm/18.jpg","cap":"Ho Chi Minh 小船合照（插畫版）","r":1.068},{"src":"hcm/10.jpg","t":"hcm/10.jpg","cap":"一船人出發","r":1.334},{"src":"hcm/11.jpg","t":"hcm/11.jpg","cap":"穿過水椰隧道","r":0.75},{"src":"hcm/12.jpg","t":"hcm/12.jpg","cap":"比個 YA！","r":1.334},{"src":"hcm/13.jpg","t":"hcm/13.jpg","cap":"戴上越南斗笠","r":1.334},{"src":"hcm/14.jpg","t":"hcm/14.jpg","cap":"小船上比讚","r":0.75},{"src":"hcm/15.jpg","t":"hcm/15.jpg","cap":"鱷魚大嘴巴","r":0.75}]},{"name":"高樓夜景","items":[{"src":"hcm/16.jpg","t":"hcm/16.jpg","cap":"頂樓泳池看胡志明市夜景","r":0.75},{"src":"hcm/40.jpg","t":"hcm/40.jpg","cap":"頂樓無邊際泳池旁喝 Corona","r":0.75}]},{"name":"古芝 Sol 餐廳","items":[{"src":"hcm/49.jpg","t":"hcm/49.jpg","cap":"掛滿燈籠的 Sol Cu Chi 餐廳","r":0.75},{"src":"hcm/48.jpg","t":"hcm/48.jpg","cap":"黃梅花與拱窗","r":0.75},{"src":"hcm/50.jpg","t":"hcm/50.jpg","cap":"燈籠下的花園走道","r":1.333}]},{"name":"Home Saigon 越南料理","items":[{"src":"hcm/21.jpg","t":"hcm/21.jpg","cap":"掛滿彩色燈籠的餐廳大門","r":0.75},{"src":"hcm/19.jpg","t":"hcm/19.jpg","cap":"黃色法式老洋房","r":1.333},{"src":"hcm/20.jpg","t":"hcm/20.jpg","cap":"紅燈籠下的小提琴與鋼琴","r":1.333},{"src":"hcm/22.jpg","t":"hcm/22.jpg","cap":"雞肉捲","r":0.75},{"src":"hcm/23.jpg","t":"hcm/23.jpg","cap":"酥炸椒鹽小菜","r":0.75},{"src":"hcm/24.jpg","t":"hcm/24.jpg","cap":"越式雞肉涼拌","r":0.75}]},{"name":"飯店自助晚餐","items":[{"src":"hcm/28.jpg","t":"hcm/28.jpg","cap":"滿滿的壽司生魚片","r":0.75},{"src":"hcm/31.jpg","t":"hcm/31.jpg","cap":"整桶冰鎮大蝦","r":0.75},{"src":"hcm/26.jpg","t":"hcm/26.jpg","cap":"冰上的龍蝦","r":0.75},{"src":"hcm/32.jpg","t":"hcm/32.jpg","cap":"龍蝦水果沙拉","r":1.333},{"src":"hcm/27.jpg","t":"hcm/27.jpg","cap":"烤羊腿配玉米","r":0.75},{"src":"hcm/30.jpg","t":"hcm/30.jpg","cap":"紅毛丹和龍眼","r":0.75}]}],
+   sum:"粉紅教堂、天后宮、湄公河水椰林裡划小船，晚上在頂樓看整座城市的燈火。",body:["2026 年 3 月 22 日到 26 日，與 Boss 一起去越南胡志明市。","<b>市區散步</b>：在街角的咖啡館前自拍，走進掛著越南國旗的小巷。","<b>新定粉紅教堂與天后宮</b>：粉紅色的教堂超好拍；天后宮屋頂滿滿的雕塑，看得目不轉睛。","<b>湄公河叢林小船</b>：一群人擠上小船，在水椰林隧道裡穿梭，大家笑得好開心，最後還和鱷魚雕像拍了一張。","<b>高樓夜景</b>：晚上到頂樓泳池旁，看胡志明市的燈火。","<b>參訪團</b>：跟著台灣區製傘工業同業公會越南參訪團，參觀福懋越南廠，再到統一宮和中央郵局走走。","<b>美托</b>：參觀中西合璧的永長寺和笑咪咪的白色彌勒大佛，搭藍色小船到鳳凰島，穿奧黛的姊姊請大家吃水果，島上還有兩隻秀肌肉的招財貓。","<b>古芝 Sol 餐廳</b>：橘黃色牆面掛滿燈籠和黃梅花，好有越南過年的氣氛。","<b>吃好吃滿</b>：在掛滿燈籠的 Home Saigon 邊聽現場演奏邊吃越南菜；飯店自助餐則有壽司、大蝦、生蠔和龍蝦。","↓ 往下看胡志明 42 張"]},
+  {t:"外",city:"沖繩",title:"悠閒遊沖繩",date:"2025.3.31",place:"日本 沖繩",img:"ok/20.jpg",groups:[{"name":"抵達沖繩・交通","items":[{"src":"ok/19.jpg","t":"ok/19.jpg","cap":"Welcome to OKINAWA！四人合照","r":0.75},{"src":"ok/20.jpg","t":"ok/20.jpg","cap":"Welcome to OKINAWA（羊毛氈風）","r":0.75},{"src":"ok/1.jpg","t":"ok/1.jpg","cap":"那霸機場，出發囉","r":0.75},{"src":"ok/2.jpg","t":"ok/2.jpg","cap":"赤嶺站的單軌電車票價表","r":0.75},{"src":"ok/3.jpg","t":"ok/3.jpg","cap":"單軌電車・県庁前站","r":1.333},{"src":"ok/21.jpg","t":"ok/21.jpg","cap":"美食街裡歇歇腳","r":0.45},{"src":"ok/40.jpg","t":"ok/40.jpg","cap":"搭巴士出發","r":1.333}]},{"name":"首里城","items":[{"src":"ok/4.jpg","t":"ok/4.jpg","cap":"守禮門前合照","r":0.75},{"src":"ok/5.jpg","t":"ok/5.jpg","cap":"守禮門下的兩人","r":1.333},{"src":"ok/6.jpg","t":"ok/6.jpg","cap":"石階上的漏刻門","r":1.333},{"src":"ok/7.jpg","t":"ok/7.jpg","cap":"首里城公園導覽圖","r":0.75}]},{"name":"美麗海水族館・古宇利島","items":[{"src":"ok/22.jpg","t":"ok/22.jpg","cap":"美麗海水族館門票（3/31）","r":0.75},{"src":"ok/23.jpg","t":"ok/23.jpg","cap":"黑潮之海的鯨鯊","r":0.75},{"src":"ok/30.jpg","t":"ok/30.jpg","cap":"鯨鯊和魟魚一起游","r":0.75},{"src":"ok/31.jpg","t":"ok/31.jpg","cap":"兩隻海馬","r":0.934},{"src":"ok/32.jpg","t":"ok/32.jpg","cap":"像花一樣的珊瑚","r":0.75},{"src":"ok/33.jpg","t":"ok/33.jpg","cap":"發光的海月水母","r":1.333},{"src":"ok/34.jpg","t":"ok/34.jpg","cap":"鯨鯊雕像前合照","r":0.75},{"src":"ok/35.jpg","t":"ok/35.jpg","cap":"海洋博公園看海","r":1.333},{"src":"ok/24.jpg","t":"ok/24.jpg","cap":"古宇利大橋旁的沙灘合照","r":0.75},{"src":"ok/36.jpg","t":"ok/36.jpg","cap":"遠眺古宇利大橋的海灣","r":0.75}]},{"name":"萬座毛","items":[{"src":"ok/37.jpg","t":"ok/37.jpg","cap":"萬座毛遊客中心","r":1.333},{"src":"ok/38.jpg","t":"ok/38.jpg","cap":"萬座毛園區合照","r":1.333},{"src":"ok/39.jpg","t":"ok/39.jpg","cap":"象鼻岩旁的海崖","r":0.75}]},{"name":"國際通・散步逛街","items":[{"src":"ok/8.jpg","t":"ok/8.jpg","cap":"國際通的大風獅爺","r":0.75},{"src":"ok/9.jpg","t":"ok/9.jpg","cap":"逛商店街","r":1.333},{"src":"ok/10.jpg","t":"ok/10.jpg","cap":"拿著 Orion 啤酒的風獅爺","r":0.75},{"src":"ok/11.jpg","t":"ok/11.jpg","cap":"手作島辣椒","r":0.75},{"src":"ok/12.jpg","t":"ok/12.jpg","cap":"Calbee 現炸薯條","r":0.75},{"src":"ok/47.jpg","t":"ok/47.jpg","cap":"傑克在伴手禮店","r":1.333},{"src":"ok/48.jpg","t":"ok/48.jpg","cap":"雨中的島唄與沖繩料理店","r":0.75}]},{"name":"飯店早餐","items":[{"src":"ok/41.jpg","t":"ok/41.jpg","cap":"滿滿一盤飯店早餐","r":0.75},{"src":"ok/42.jpg","t":"ok/42.jpg","cap":"燒賣、厚蛋燒和午餐肉","r":0.75},{"src":"ok/43.jpg","t":"ok/43.jpg","cap":"海藻沙拉","r":0.75},{"src":"ok/44.jpg","t":"ok/44.jpg","cap":"第二天的早餐","r":0.75},{"src":"ok/45.jpg","t":"ok/45.jpg","cap":"烤鮭魚","r":0.75},{"src":"ok/46.jpg","t":"ok/46.jpg","cap":"厚燒玉子","r":0.75},{"src":"ok/28.jpg","t":"ok/28.jpg","cap":"黑糖蕨餅和小蛋糕","r":0.75}]},{"name":"沖繩美食","items":[{"src":"ok/13.jpg","t":"ok/13.jpg","cap":"魚屋直營食堂 魚まる","r":0.75},{"src":"ok/14.jpg","t":"ok/14.jpg","cap":"魚まる門口合照","r":0.75},{"src":"ok/15.jpg","t":"ok/15.jpg","cap":"澎湃的海鮮丼","r":0.75},{"src":"ok/16.jpg","t":"ok/16.jpg","cap":"滿滿的海鮮丼","r":0.824},{"src":"ok/17.jpg","t":"ok/17.jpg","cap":"豚骨拉麵","r":0.75},{"src":"ok/18.jpg","t":"ok/18.jpg","cap":"Jumbo Steak HAN'S（動畫風）","r":1.501},{"src":"ok/25.jpg","t":"ok/25.jpg","cap":"居酒屋「串角」","r":1.333},{"src":"ok/26.jpg","t":"ok/26.jpg","cap":"一整排串燒","r":1.333},{"src":"ok/27.jpg","t":"ok/27.jpg","cap":"四個人的火鍋晚餐","r":0.75},{"src":"ok/29.jpg","t":"ok/29.jpg","cap":"沖繩限定・朝そば泡麵","r":1.333}]}],
+   sum:"搭單軌電車慢慢晃，走上首里城、看美麗海的鯨鯊、吹古宇利島的海風，再吃一碗滿出來的海鮮丼。",body:["2025 年 3 月 31 日，敏敏和傑克約了兩位好朋友，四個人一起悠閒遊沖繩，不趕行程，想去哪就去哪。","<b>首里城</b>：在守禮門前合照，沿著石階走到漏刻門，看看琉球王朝的城牆。","<b>美麗海水族館・古宇利島</b>：拿著鯨鯊門票進場，站在巨大的水槽前看鯨鯊慢慢游過，還有海馬、珊瑚和發光的水母；再到古宇利大橋旁的沙灘吹海風。","<b>萬座毛</b>：站在海崖邊吹海風，看象鼻岩和整片太平洋。","<b>國際通</b>：和超大的風獅爺拍照，逛商店街、買島辣椒，邊走邊吃 Calbee 現炸薯條。","<b>吃好吃滿</b>：魚屋直營的「魚まる」海鮮丼多到滿出來，晚上到居酒屋「串角」吃串燒、圍著火鍋聊天；飯店早餐的燒賣、午餐肉和黑糖蕨餅也很好吃。","↓ 往下看沖繩 48 張"]},
+  {t:"外",city:"澳門",pack:"mo/pack",title:"澳門蜜月自由行",date:"2023.11.19 – 11.21",place:"澳門",img:"mo/felt.jpg",full:"1254/1254",groups:[{"name":"出發去澳門","items":[{"src":"mo/365.jpg","t":"mo/365.jpg","cap":"出發前的合照","r":0.45},{"src":"mo/1.jpg","t":"mo/1.jpg","cap":"澳門航空，登機囉","r":0.75},{"src":"mo/3.jpg","t":"mo/3.jpg","cap":"飛機上的咖哩飯","r":0.45}]},{"name":"路氹的酒店巡禮","items":[{"src":"mo/10.jpg","t":"mo/10.jpg","cap":"美獅美高梅","r":0.45},{"src":"mo/15.jpg","t":"mo/15.jpg","cap":"永利皇宮","r":0.45},{"src":"mo/125.jpg","t":"mo/125.jpg","cap":"永利皇宮夜景前合照","r":0.75},{"src":"mo/141.jpg","t":"mo/141.jpg","cap":"夜晚的水舞表演","r":0.75},{"src":"mo/n4.jpg","t":"mo/n4.jpg","cap":"永利皇宮的花卉熱氣球","r":1.317},{"src":"mo/n5.jpg","t":"mo/n5.jpg","cap":"美獅美高梅夜景","r":0.75},{"src":"mo/n3.jpg","t":"mo/n3.jpg","cap":"葡京人的「澳門皇宮」夜景","r":0.75},{"src":"mo/n2.jpg","t":"mo/n2.jpg","cap":"掛著老澳門壁畫的飯店大廳","r":0.519},{"src":"mo/83.jpg","t":"mo/83.jpg","cap":"新葡京前的合照","r":1.333}]},{"name":"大三巴與澳門夜色","items":[{"src":"mo/felt.jpg","t":"mo/felt.jpg","cap":"大三巴前的合照（羊毛氈版）","r":1.0},{"src":"mo/113.jpg","t":"mo/113.jpg","cap":"大三巴下的兩人","r":0.75},{"src":"mo/104.jpg","t":"mo/104.jpg","cap":"夜晚老城區的自拍","r":0.75},{"src":"mo/118.jpg","t":"mo/118.jpg","cap":"黃色老建築前合照","r":0.75}]},{"name":"LINE FRIENDS 主題","items":[{"src":"mo/33.jpg","t":"mo/33.jpg","cap":"和 LINE 熊大兔兔合照","r":0.75},{"src":"mo/145.jpg","t":"mo/145.jpg","cap":"熊大陪我們吃早餐","r":0.75},{"src":"mo/41.jpg","t":"mo/41.jpg","cap":"傑克和 LINE 人偶","r":1.333}]},{"name":"氹仔老街・廟宇","items":[{"src":"mo/180.jpg","t":"mo/180.jpg","cap":"氹仔老街的街景","r":1.333},{"src":"mo/184.jpg","t":"mo/184.jpg","cap":"老街上的合照","r":0.75},{"src":"mo/190.jpg","t":"mo/190.jpg","cap":"葡式公雞擺飾","r":0.75},{"src":"mo/175.jpg","t":"mo/175.jpg","cap":"廟裡的大盤香","r":1.333},{"src":"mo/170.jpg","t":"mo/170.jpg","cap":"粉彩色的老街小屋","r":0.75},{"src":"mo/199.jpg","t":"mo/199.jpg","cap":"老街的大樹","r":0.75},{"src":"mo/171.jpg","t":"mo/171.jpg","cap":"掛滿盤香的廟門","r":0.75}]},{"name":"威尼斯人・倫敦人・巴黎人","items":[{"src":"mo/251.jpg","t":"mo/251.jpg","cap":"運河旁的合照","r":1.333},{"src":"mo/276.jpg","t":"mo/276.jpg","cap":"大笨鐘前合照","r":0.75},{"src":"mo/270.jpg","t":"mo/270.jpg","cap":"艾菲爾鐵塔前自拍","r":1.333},{"src":"mo/250.jpg","t":"mo/250.jpg","cap":"運河與小橋","r":0.75},{"src":"mo/257.jpg","t":"mo/257.jpg","cap":"倫敦人前合照","r":0.75},{"src":"mo/274.jpg","t":"mo/274.jpg","cap":"聖誕樹前的合照","r":0.75}]},{"name":"澳門美食","items":[{"src":"mo/0.jpg","t":"mo/0.jpg","cap":"美高梅的珍珠奶茶","r":1.333},{"src":"mo/90.jpg","t":"mo/90.jpg","cap":"陳光記燒鵝飯","r":0.75},{"src":"mo/320.jpg","t":"mo/320.jpg","cap":"雲吞湯麵","r":0.75},{"src":"mo/225.jpg","t":"mo/225.jpg","cap":"葡式蛋撻","r":0.75},{"src":"mo/237.jpg","t":"mo/237.jpg","cap":"港式點心","r":1.333},{"src":"mo/350.jpg","t":"mo/350.jpg","cap":"現烤杏仁餅","r":0.75},{"src":"mo/12.jpg","t":"mo/12.jpg","cap":"港式早餐","r":1.333},{"src":"mo/n1.jpg","t":"mo/n1.jpg","cap":"飯店自助早餐配澳門日報","r":0.75},{"src":"mo/236.jpg","t":"mo/236.jpg","cap":"點心早茶","r":0.75},{"src":"mo/238.jpg","t":"mo/238.jpg","cap":"燒賣","r":1.333},{"src":"mo/321.jpg","t":"mo/321.jpg","cap":"金蟹黃撈麵","r":0.75},{"src":"mo/353.jpg","t":"mo/353.jpg","cap":"老字號餅家","r":1.333}]},{"name":"海邊夕陽","items":[{"src":"mo/307.jpg","t":"mo/307.jpg","cap":"海邊的夕陽","r":0.75}]}],
+   sum:"大三巴的夜色、威尼斯人的運河、巴黎鐵塔和大笨鐘，還有吃不完的燒鵝、雲吞麵和蛋撻。",body:["2023 年 11 月 19 日到 21 日，敏敏和傑克的蜜月旅行，三天兩夜的澳門自由行。","<b>路氹酒店巡禮</b>：美獅美高梅、永利皇宮、新葡京，一間比一間華麗，晚上還看了水舞表演。","<b>大三巴</b>：夜晚的大三巴牌坊點起燈，站在階梯上拍了好多合照。","<b>氹仔老街</b>：彩色的葡式小屋和巷弄，邊走邊逛，還看到廟裡一圈圈的大盤香。","<b>威尼斯人・倫敦人・巴黎人</b>：坐看運河、和大笨鐘合照，再到艾菲爾鐵塔前自拍，一天就像走遍歐洲。","<b>吃好吃滿</b>：陳光記燒鵝飯、雲吞麵、葡式蛋撻、港式點心，最後帶著杏仁餅回家。","<b>景點在哪裡</b>：大三巴和新葡京在澳門半島；過橋到氹仔就是氹仔老街；再往南是路氹城，威尼斯人、巴黎人、倫敦人沿著路氹金光大道排開，永利皇宮和美獅美高梅在東北側；跟熊大兔兔合照的 LINE FRIENDS 主題酒店在「葡京人」，再往東一點，離機場很近。","<figure style='margin:14px auto;max-width:560px;background:#fff;border:1px solid var(--line);padding:8px'><svg viewBox='0 0 640 560' style='width:100%;display:block'><rect width='640' height='560' fill='#dcebf2'/><path d='M110 40 C180 20 260 50 282 110 C292 160 262 200 200 206 C150 208 110 172 100 122 C96 90 100 55 110 40 Z' fill='#f3ead8' stroke='#d8cbb0'/><path d='M200 268 C262 244 422 246 500 276 C512 360 510 450 498 522 C420 544 262 544 190 512 C172 430 178 330 200 268 Z' fill='#f3ead8' stroke='#d8cbb0'/><rect x='538' y='250' width='42' height='200' rx='10' fill='#ece4d2' stroke='#d8cbb0'/><path d='M559 262 V438' stroke='#bdb3a0' stroke-width='3' stroke-dasharray='10 7'/><path d='M215 203 L240 266 M245 205 L290 262 M268 195 L350 254' stroke='#a99f8c' stroke-width='3' stroke-linecap='round'/><path d='M290 352 V522' stroke='#c9a96a' stroke-width='3' stroke-dasharray='6 5'/><text transform='translate(298 372) rotate(90)' font-size='9' fill='#a07b33'>路氹金光大道</text><text x='112' y='152' font-size='12' fill='#9a917f' letter-spacing='2'>澳門半島</text><text x='330' y='292' font-size='12' fill='#9a917f' letter-spacing='2'>氹仔</text><text x='334' y='420' font-size='12' fill='#9a917f' text-anchor='middle' letter-spacing='2'>路氹城</text><text x='610' y='32' font-size='11' fill='#2b2a26' text-anchor='end'>N ↑</text><g font-size='10' fill='#2b2a26'><circle cx='170' cy='90' r='9' fill='#d9442f'/><text x='170' y='94' fill='#fff' text-anchor='middle' font-weight='700'>1</text><text x='184' y='88' font-weight='700'>大三巴牌坊</text><text x='184' y='103' font-size='9.5' fill='#d9442f'>夜景・老城區散步</text><circle cx='230' cy='160' r='9' fill='#d9442f'/><text x='230' y='164' fill='#fff' text-anchor='middle' font-weight='700'>2</text><text x='244' y='158' font-weight='700'>新葡京</text><text x='244' y='173' font-size='9.5' fill='#d9442f'>葡京大樓下自拍</text><circle cx='262' cy='318' r='9' fill='#d9442f'/><text x='262' y='322' fill='#fff' text-anchor='middle' font-weight='700'>3</text><text x='248' y='316' text-anchor='end' font-weight='700'>氹仔老街</text><text x='248' y='331' text-anchor='end' font-size='9.5' fill='#d9442f'>葡式小屋・盤香廟</text><circle cx='232' cy='398' r='9' fill='#2f4f7f'/><text x='232' y='402' fill='#fff' text-anchor='middle' font-weight='700'>4</text><text x='218' y='396' text-anchor='end' font-weight='700'>威尼斯人</text><text x='218' y='411' text-anchor='end' font-size='9.5' fill='#2f4f7f'>室內運河</text><circle cx='248' cy='458' r='9' fill='#2f4f7f'/><text x='248' y='462' fill='#fff' text-anchor='middle' font-weight='700'>5</text><text x='234' y='456' text-anchor='end' font-weight='700'>巴黎人</text><text x='234' y='471' text-anchor='end' font-size='9.5' fill='#2f4f7f'>艾菲爾鐵塔</text><circle cx='330' cy='490' r='9' fill='#2f4f7f'/><text x='330' y='494' fill='#fff' text-anchor='middle' font-weight='700'>6</text><text x='344' y='488' font-weight='700'>倫敦人</text><text x='344' y='503' font-size='9.5' fill='#2f4f7f'>大笨鐘・紅色電話亭</text><circle cx='392' cy='448' r='9' fill='#2f4f7f'/><text x='392' y='452' fill='#fff' text-anchor='middle' font-weight='700'>7</text><text x='406' y='452' font-weight='700'>美獅美高梅</text><circle cx='415' cy='386' r='9' fill='#2f4f7f'/><text x='415' y='390' fill='#fff' text-anchor='middle' font-weight='700'>8</text><text x='429' y='384' font-weight='700'>永利皇宮</text><text x='429' y='399' font-size='9.5' fill='#2f4f7f'>水舞・觀光纜車</text><circle cx='455' cy='330' r='9' fill='#06c755'/><text x='455' y='334' fill='#fff' text-anchor='middle' font-weight='700'>L</text><text x='441' y='326' text-anchor='end' font-weight='700'>葡京人</text><text x='441' y='341' text-anchor='end' font-size='9.5' fill='#05a346'>LINE FRIENDS 主題酒店</text><circle cx='559' cy='350' r='10' fill='#ffd84d' stroke='#2b2a26' stroke-width='2'/><text x='559' y='354' text-anchor='middle' font-weight='700'>✈</text><text x='559' y='474' text-anchor='middle' font-weight='700'>澳門機場</text><text x='559' y='488' text-anchor='middle' font-size='9.5' fill='#7d766a'>搭澳門航空抵達</text></g><g font-size='9.5' fill='#2b2a26'><circle cx='40' cy='500' r='6' fill='#d9442f'/><text x='52' y='504'>老城區景點</text><circle cx='40' cy='520' r='6' fill='#2f4f7f'/><text x='52' y='524'>路氹酒店</text><path d='M34 540 H48' stroke='#a99f8c' stroke-width='3'/><text x='52' y='544'>跨海大橋</text></g></svg><figcaption style='font-size:.62rem;color:var(--muted);margin-top:4px;text-align:center'>澳門景點示意圖・只標出大略相對位置，非實際比例</figcaption></figure>","↓ 往下看澳門 45 張"]},
+  {t:"外",city:"峴港",title:"越南中部・峴港、會安到順化",date:"2025.10.23",place:"越南 峴港",img:"vn/felt.jpg",full:"1254/1254",groups:[{"name":"峴港市區與美溪海灘","items":[{"src":"vn/469.jpg","t":"vn/469.jpg","cap":"拿著登機證，準備出發去峴港","r":1.333},{"src":"vn/felt.jpg","t":"vn/felt.jpg","cap":"拿著登機證出發（羊毛氈版）","r":1.0},{"src":"vn/15.jpg","t":"vn/15.jpg","cap":"粉紅教堂前合照","r":1.481},{"src":"vn/41.jpg","t":"vn/41.jpg","cap":"峴港粉紅教堂","r":1.333},{"src":"vn/45.jpg","t":"vn/45.jpg","cap":"教堂迴廊下合照","r":1.333},{"src":"vn/39.jpg","t":"vn/39.jpg","cap":"花市的繽紛花束","r":0.75},{"src":"vn/54.jpg","t":"vn/54.jpg","cap":"飯店的無邊際泳池","r":0.75},{"src":"vn/57.jpg","t":"vn/57.jpg","cap":"泳池邊合照","r":1.333},{"src":"vn/84.jpg","t":"vn/84.jpg","cap":"敏敏在美溪海灘自拍","r":1.333},{"src":"vn/79.jpg","t":"vn/79.jpg","cap":"在海灘上歡呼","r":1.333}]},{"name":"山茶半島・靈應寺","items":[{"src":"vn/106.jpg","t":"vn/106.jpg","cap":"穿雨衣也要合照","r":1.333},{"src":"vn/109.jpg","t":"vn/109.jpg","cap":"雨中的白色觀音像","r":1.333},{"src":"vn/112.jpg","t":"vn/112.jpg","cap":"靈應寺庭院","r":0.75},{"src":"vn/116.jpg","t":"vn/116.jpg","cap":"雨衣合照","r":1.333}]},{"name":"會安古城","items":[{"src":"vn/130.jpg","t":"vn/130.jpg","cap":"夜晚的日本橋","r":0.75},{"src":"vn/156.jpg","t":"vn/156.jpg","cap":"會安咖啡","r":0.75},{"src":"vn/159.jpg","t":"vn/159.jpg","cap":"掛滿燈籠的街道","r":0.75},{"src":"vn/164.jpg","t":"vn/164.jpg","cap":"古城裡的合照","r":1.333},{"src":"vn/167.jpg","t":"vn/167.jpg","cap":"燈籠下合照","r":1.333},{"src":"vn/173.jpg","t":"vn/173.jpg","cap":"秋盆河上的燈籠","r":0.75},{"src":"vn/176.jpg","t":"vn/176.jpg","cap":"夜遊合照","r":1.333},{"src":"vn/177.jpg","t":"vn/177.jpg","cap":"會安高樓麵","r":0.75}]},{"name":"椰林竹籃船","items":[{"src":"vn/194.jpg","t":"vn/194.jpg","cap":"戴斗笠、穿救生衣","r":1.333},{"src":"vn/197.jpg","t":"vn/197.jpg","cap":"椰林水道","r":1.333},{"src":"vn/188.jpg","t":"vn/188.jpg","cap":"轉竹籃船表演","r":1.333}]},{"name":"會安印象樂園","items":[{"src":"vn/236.jpg","t":"vn/236.jpg","cap":"樂園大門前合照","r":1.333},{"src":"vn/233.jpg","t":"vn/233.jpg","cap":"夜晚的水上表演","r":0.75}]},{"name":"巴拿山・黃金佛手橋","items":[{"src":"vn/290.jpg","t":"vn/290.jpg","cap":"和小豬廚師合照","r":1.333},{"src":"vn/284.jpg","t":"vn/284.jpg","cap":"哥德教堂前合照","r":1.333},{"src":"vn/294.jpg","t":"vn/294.jpg","cap":"啤酒屋乾杯","r":1.333},{"src":"vn/303.jpg","t":"vn/303.jpg","cap":"登山小火車","r":1.333},{"src":"vn/327.jpg","t":"vn/327.jpg","cap":"花園裡的合照","r":0.75},{"src":"vn/345.jpg","t":"vn/345.jpg","cap":"雲霧中的黃金佛手橋","r":1.333},{"src":"vn/353.jpg","t":"vn/353.jpg","cap":"傑克在佛手前","r":1.333},{"src":"vn/359.jpg","t":"vn/359.jpg","cap":"佛手前的合照","r":1.333}]},{"name":"順化皇城與線香村","items":[{"src":"vn/400.jpg","t":"vn/400.jpg","cap":"香江上的龍船","r":0.75},{"src":"vn/408.jpg","t":"vn/408.jpg","cap":"天姥寺福緣塔","r":1.333},{"src":"vn/414.jpg","t":"vn/414.jpg","cap":"順化皇城午門","r":0.75},{"src":"vn/415.jpg","t":"vn/415.jpg","cap":"午門前合照","r":1.333},{"src":"vn/427.jpg","t":"vn/427.jpg","cap":"麒麟雕像旁","r":1.333},{"src":"vn/441.jpg","t":"vn/441.jpg","cap":"線香村的彩色線香","r":0.75},{"src":"vn/453.jpg","t":"vn/453.jpg","cap":"宮廷料理的雕花","r":0.75},{"src":"vn/460.jpg","t":"vn/460.jpg","cap":"傑克坐上龍椅","r":1.333}]},{"name":"越南美食","items":[{"src":"vn/99.jpg","t":"vn/99.jpg","cap":"越南生春捲","r":1.203},{"src":"vn/100.jpg","t":"vn/100.jpg","cap":"越式烤雞","r":0.75},{"src":"vn/205.jpg","t":"vn/205.jpg","cap":"龍蝦大餐","r":1.333},{"src":"vn/241.jpg","t":"vn/241.jpg","cap":"滿桌海鮮","r":0.75},{"src":"vn/473.jpg","t":"vn/473.jpg","cap":"鮮蝦拌麵","r":0.75},{"src":"vn/412.jpg","t":"vn/412.jpg","cap":"甜品","r":0.75}]},{"name":"回程","items":[{"src":"vn/11.jpg","t":"vn/11.jpg","cap":"回家前在峴港機場吃法國麵包","r":1.333},{"src":"vn/7.jpg","t":"vn/7.jpg","cap":"峴港機場，準備回家","r":1.333}]}],
+   sum:"粉紅教堂、會安燈籠、竹籃船、雲霧裡的黃金佛手橋，還有順化皇城，一路吃遍越南中部。",body:["2025 年 10 月 23 日出發，敏敏和傑克一起飛到越南中部，從峴港玩到會安和順化。","<b>峴港</b>：粉紅教堂前拍照、逛花市，在飯店的無邊際泳池看海，再到美溪海灘吹海風。","<b>會安古城</b>：夜晚的日本橋和滿街燈籠，在秋盆河上看著燈籠漂流；白天去椰林坐竹籃船，戴上斗笠超有越南味。","<b>巴拿山</b>：搭纜車上山，雲霧中的黃金佛手橋好夢幻，還在啤酒屋乾了一杯。","<b>順化</b>：走進順化皇城午門、看天姥寺古塔，在線香村拍彩色線香，最後吃一頓雕花精緻的宮廷料理。","↓ 往下看越南精選 51 張"]},
+  {t:"外",city:"新加坡",title:"新加坡，花園城市散步",date:"2026.7.16 – 7.19",place:"新加坡",img:"sg/cover13.jpg",link:"https://img.ai365.fans/artworks/8f2437ab-ae5f-4bca-b6bc-31ca97cd17dd/t9ko6nl4p4.jpg",linkLabel:"",groups:[{"name":"濱海灣夜景","items":[{"src":"sg/7.jpg","t":"sg/7.jpg","cap":"夜晚的濱海灣金沙前合照","r":1.333},{"src":"sg/8.jpg","t":"sg/8.jpg","cap":"點燈的濱海灣金沙酒店","r":0.75},{"src":"sg/13.jpg","t":"sg/13.jpg","cap":"濱海灣花園・超級樹夜景","r":0.75},{"src":"sg/16.jpg","t":"sg/16.jpg","cap":"在超級樹下自拍","r":1.333},{"src":"sg/19.jpg","t":"sg/19.jpg","cap":"濱海灣的水舞燈光秀","r":0.75},{"src":"sg/18.jpg","t":"sg/18.jpg","cap":"金沙購物中心的雨幕漏斗","r":1.45}]},{"name":"濱海灣・魚尾獅","items":[{"src":"sg/50.jpg","t":"sg/50.jpg","cap":"魚尾獅前的合照","r":1.333},{"src":"sg/59.jpg","t":"sg/59.jpg","cap":"濱海灣步道上的兩人","r":1.333},{"src":"sg/66.jpg","t":"sg/66.jpg","cap":"草地上和金沙酒店合影","r":0.75}]},{"name":"老巴剎與在地美食","items":[{"src":"sg/2.jpg","t":"sg/2.jpg","cap":"老巴剎乾杯！","r":0.75},{"src":"sg/73.jpg","t":"sg/73.jpg","cap":"老巴剎的維多利亞式鐵架","r":1.333},{"src":"sg/3.jpg","t":"sg/3.jpg","cap":"一大盤沙嗲串","r":0.75},{"src":"sg/72.jpg?v=2","t":"sg/72.jpg?v=2","cap":"老巴剎的烤雞攤","r":1.333},{"src":"sg/92.jpg?v=2","t":"sg/92.jpg?v=2","cap":"永平西刀魚丸麵","r":0.75},{"src":"sg/171.jpg","t":"sg/171.jpg","cap":"在地小吃・滷鴨飯","r":1.333}]},{"name":"花園城市・建築","items":[{"src":"sg/36.jpg","t":"sg/36.jpg","cap":"層層綠意的空中花園飯店","r":0.75},{"src":"sg/31.jpg?v=2","t":"sg/31.jpg?v=2","cap":"三人在 Parkroyal 飯店前合照","r":1.333},{"src":"sg/144.jpg","t":"sg/144.jpg","cap":"城市裡的綠色大樓","r":1.333},{"src":"sg/38.jpg?v=2","t":"sg/38.jpg?v=2","cap":"層層綠意的 Parkroyal 飯店","r":1.129},{"src":"sg/104.jpg?v=2","t":"sg/104.jpg?v=2","cap":"凱德Spring 的曲線花園","r":0.75},{"src":"sg/113.jpg?v=2","t":"sg/113.jpg?v=2","cap":"大樓間垂落的雨幕瀑布","r":1.673},{"src":"sg/122.jpg?v=2","t":"sg/122.jpg?v=2","cap":"長滿植物的綠色高樓","r":1.333},{"src":"sg/135.jpg?v=2","t":"sg/135.jpg?v=2","cap":"藍色玻璃摩天大樓","r":1.333},{"src":"sg/132.jpg","t":"sg/132.jpg","cap":"高樓間的水上花園","r":1.333},{"src":"sg/109.jpg","t":"sg/109.jpg","cap":"高樓間落下的雨簾瀑布","r":0.75},{"src":"sg/181.jpg","t":"sg/181.jpg","cap":"在瀑布前的合照","r":1.333}]},{"name":"Palais・烏節路","items":[{"src":"sg/86.jpg","t":"sg/86.jpg","cap":"Palais 的綠色拱窗","r":1.333},{"src":"sg/158.jpg","t":"sg/158.jpg","cap":"烏節路 ION 購物中心","r":0.75}]}],
+   sum:"超級樹的夜光、金沙酒店、魚尾獅和老巴剎的沙嗲，一趟綠意滿滿的新加坡小旅。",body:["2026 年 7 月 16 日到 19 日，和好朋友一起飛到新加坡，敏敏和傑克走進這座到處都是綠意的花園城市。","<b>濱海灣的夜晚</b>：金沙酒店點起燈，濱海灣花園的超級樹一棵棵發光，還看了一場水舞燈光秀。","<b>魚尾獅與海灣步道</b>：白天沿著濱海灣散步，和魚尾獅、金沙酒店拍了好多合照。","<b>老巴剎吃宵夜</b>：在老巴剎的鐵架屋頂下，一大盤沙嗲配上冰啤酒，乾杯！","<b>城市裡的綠洲</b>：長滿植物的大樓、高樓間落下的雨簾瀑布，走到哪裡都像在逛花園。","<b>怎麼搭捷運</b>：從樟宜機場搭東西線（綠線）到丹那美拉站轉車往市區；萊佛士坊站出來走幾分鐘就到魚尾獅、老巴剎和凱德Spring；在濱海灣站轉環線（橘線）坐一站到海灣舫站，出來就是金沙酒店和濱海灣花園；想逛 ION 和 Palais，就在政府大廈站轉南北線（紅線）到烏節站。","<figure style='margin:14px auto;max-width:600px;background:#fff;border:1px solid var(--line);padding:8px'><svg viewBox='0 0 640 360' style='width:100%;display:block'><rect width='640' height='360' fill='#fbf8f1'/><path d='M100 80 H200 L254 134 V226 L310 282' stroke='#d42e12' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M540 150 H266 V220' stroke='#009645' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M540 150 L600 210 V260' stroke='#009645' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M310 282 H420' stroke='#fa9e0d' stroke-width='6' fill='none' stroke-linecap='round'/><circle cx='100' cy='80' r='8' fill='#ffd84d' stroke='#d42e12' stroke-width='3'/><text x='100' y='60' font-size='10' fill='#2b2a26' text-anchor='middle' font-weight='700'>NS22 烏節 Orchard</text><text x='100' y='104' font-size='9.5' fill='#d9442f' text-anchor='middle'>ION・Palais・烏節路</text><rect x='244' y='141' width='32' height='18' rx='9' fill='#fff' stroke='#2b2a26' stroke-width='2.5'/><text x='288' y='138' font-size='10' fill='#2b2a26' text-anchor='start' font-weight='700'>EW13/NS25 政府大廈 City Hall</text><text x='288' y='172' font-size='9.5' fill='#b52a12' text-anchor='start'>轉南北線往烏節</text><rect x='244' y='211' width='32' height='18' rx='9' fill='#ffd84d' stroke='#2b2a26' stroke-width='2.5'/><text x='232' y='216' font-size='10' fill='#2b2a26' text-anchor='end' font-weight='700'>EW14/NS26 萊佛士坊 Raffles Place</text><text x='232' y='231' font-size='9.5' fill='#d9442f' text-anchor='end'>魚尾獅・老巴剎・凱德Spring</text><circle cx='310' cy='282' r='7' fill='#fff' stroke='#2b2a26' stroke-width='3'/><text x='296' y='304' font-size='10' fill='#2b2a26' text-anchor='end' font-weight='700'>NS27/CE2 濱海灣 Marina Bay</text><text x='296' y='319' font-size='9.5' fill='#c07a00' text-anchor='end'>轉環線坐 1 站</text><circle cx='420' cy='282' r='8' fill='#ffd84d' stroke='#fa9e0d' stroke-width='3'/><text x='420' y='306' font-size='10' fill='#2b2a26' text-anchor='middle' font-weight='700'>CE1 海灣舫 Bayfront</text><text x='420' y='321' font-size='9.5' fill='#d9442f' text-anchor='middle'>金沙酒店・濱海灣花園</text><circle cx='540' cy='150' r='7' fill='#fff' stroke='#009645' stroke-width='3'/><text x='540' y='132' font-size='10' fill='#2b2a26' text-anchor='middle' font-weight='700'>EW4 丹那美拉 Tanah Merah</text><text x='528' y='172' font-size='9.5' fill='#00753a' text-anchor='end'>機場線在這站轉車</text><circle cx='600' cy='260' r='8' fill='#ffd84d' stroke='#009645' stroke-width='3'/><text x='600' y='286' font-size='10' fill='#2b2a26' text-anchor='middle' font-weight='700'>樟宜機場</text><text x='630' y='300' font-size='9.5' fill='#7d766a' text-anchor='end'>CG2 Changi Airport</text><path d='M440 26 H465' stroke='#d42e12' stroke-width='5' stroke-linecap='round'/><text x='472' y='30' font-size='10' fill='#2b2a26'>南北線 NSL（紅）</text><path d='M440 44 H465' stroke='#009645' stroke-width='5' stroke-linecap='round'/><text x='472' y='48' font-size='10' fill='#2b2a26'>東西線 EWL（綠）</text><path d='M440 62 H465' stroke='#fa9e0d' stroke-width='5' stroke-linecap='round'/><text x='472' y='66' font-size='10' fill='#2b2a26'>環線 CCL（橘）</text><circle cx='452' cy='80' r='7' fill='#ffd84d' stroke='#2b2a26' stroke-width='3'/><text x='472' y='84' font-size='10' fill='#2b2a26'>我們去過的地方</text></svg><figcaption style='font-size:.62rem;color:var(--muted);margin-top:4px;text-align:center'>新加坡捷運示意圖・只畫出和這趟有關的站，非實際比例</figcaption></figure>","↓ 往下看新加坡精選 28 張"]},
+  {t:"外",title:"曼谷，我們來了！",date:"2026.8.31 – 9.5",place:"泰國 曼谷",city:"曼谷",img:"together.jpg",link:"https://img.ai365.fans/artworks/8f2437ab-ae5f-4bca-b6bc-31ca97cd17dd/ly6zqhcsg1h.jpg",linkLabel:"",groups:[{"name":"機場航程","items":[{"src":"bkk/28.jpg","t":"bkk/28.jpg?v=5","cap":"蘇凡納布機場合照","r":1.333},{"src":"bkk/222.jpg","t":"bkk/222.jpg?v=5","cap":"機場走廊的自拍","r":1.333}]},{"name":"班嘉奇蒂公園 Benjakitti Park","items":[{"src":"bkk/3.jpg","t":"bkk/3.jpg?v=5","cap":"湖邊的九重葛與高樓","r":0.75},{"src":"bkk/16.jpg","t":"bkk/16.jpg?v=5","cap":"綠意滿滿的自行車道","r":1.333},{"src":"bkk/20.jpg","t":"bkk/20.jpg?v=5","cap":"湖邊合照","r":0.75}]},{"name":"飯店早餐","items":[{"src":"bkk/11.jpg","t":"bkk/11.jpg?v=5","cap":"飯店早餐時光","r":1.333},{"src":"bkk/12.jpg","t":"bkk/12.jpg?v=5","cap":"班尼迪克蛋早餐","r":1.333}]},{"name":"Vitafoods 展覽","items":[{"src":"bkk/96.jpg","t":"bkk/96.jpg?v=5","cap":"Vitafoods 展覽會場","r":0.75},{"src":"bkk/55.jpg","t":"bkk/55.jpg?v=5","cap":"和熊熊吉祥物合照","r":0.75},{"src":"bkk/104.jpg","t":"bkk/104.jpg?v=5","cap":"紅色大熊前合照","r":0.75}]},{"name":"泰式美食","items":[{"src":"bkk/45.jpg","t":"bkk/45.jpg?v=5","cap":"泰式船麵","r":0.75},{"src":"bkk/54.jpg","t":"bkk/54.jpg?v=5","cap":"豬腳飯","r":0.75},{"src":"bkk/65.jpg","t":"bkk/65.jpg?v=5","cap":"泰式炒泡麵","r":0.75},{"src":"bkk/68.jpg","t":"bkk/68.jpg?v=5","cap":"火山排骨","r":1.333},{"src":"bkk/129.jpg?v=7","t":"bkk/129.jpg?v=7","cap":"Chang 啤酒乾杯","r":1.333},{"src":"bkk/131.jpg","t":"bkk/131.jpg?v=5","cap":"青木瓜沙拉","r":0.75},{"src":"bkk/133.jpg","t":"bkk/133.jpg?v=5","cap":"冬蔭功","r":0.75},{"src":"bkk/136.jpg","t":"bkk/136.jpg?v=5","cap":"烤豬頸肉","r":0.75},{"src":"bkk/213.jpg","t":"bkk/213.jpg?v=5","cap":"叉燒","r":0.75},{"src":"bkk/139.jpg","t":"bkk/139.jpg?v=5","cap":"粉紅雪花冰","r":1.333}]},{"name":"夜市逛街","items":[{"src":"bkk/79.jpg","t":"bkk/79.jpg?v=5","cap":"繽紛的文創包包","r":1.333},{"src":"bkk/80.jpg","t":"bkk/80.jpg?v=5","cap":"海鮮餐廳霓虹燈","r":0.75},{"src":"bkk/83.jpg","t":"bkk/83.jpg?v=5","cap":"芒果糯米飯","r":0.75},{"src":"bkk/84.jpg","t":"bkk/84.jpg?v=5","cap":"鱷魚肉串","r":1.333}]},{"name":"景點散步","items":[{"src":"bkk/124.jpg?v=3","t":"bkk/124.jpg?v=5","cap":"鄭王廟夜景","r":0.75},{"src":"bkk/wat2.jpg","t":"bkk/wat2.jpg?v=5","cap":"夜晚點燈的鄭王廟","r":1.333},{"src":"bkk/wat3.jpg","t":"bkk/wat3.jpg?v=5","cap":"湄南河對岸的鄭王廟夜景","r":0.75},{"src":"bkk/191.jpg","t":"bkk/191.jpg?v=5","cap":"唐人街自拍","r":1.333},{"src":"bkk/196.jpg","t":"bkk/196.jpg?v=5","cap":"唐人街招牌","r":1.333},{"src":"bkk/201.jpg","t":"bkk/201.jpg?v=5","cap":"彩繪大象合照","r":0.75}]},{"name":"超商伴手禮","items":[{"src":"bkk/40.jpg","t":"bkk/40.jpg?v=5","cap":"杜拜軟餅乾","r":1.333},{"src":"bkk/92.jpg","t":"bkk/92.jpg?v=5","cap":"Chang 啤酒","r":1.333}]}],
+   sum:"逛展覽、吃遍泰式美食、走唐人街、喝 Chang 啤酒，一趟滿滿的曼谷行。",body:["戴上帽子、推著行李，在機場比個讚——Let's Go！2026 年 8 月 31 日到 9 月 5 日，敏敏和傑克一起飛到曼谷，玩了 6 天。","<b>城市裡的綠洲</b>：早上去班嘉奇蒂公園（Benjakitti Park）散步，九重葛開滿湖畔，對岸是一整排高樓的倒影。","<b>Vitafoods 展覽</b>：掛上識別證逛 Vitafoods Asia 保健食品展，還和熊熊吉祥物合照。","<b>吃吃吃</b>：船麵、豬腳飯、青木瓜沙拉、冬蔭功、烤豬頸肉、芒果糯米飯……配上一杯冰涼的 Chang 啤酒。","<b>唐人街與鄭王廟</b>：在唐人街滿滿的中文招牌下自拍，晚上看河對岸點亮的鄭王廟。","<b>怎麼搭捷運</b>：從蘇凡納布機場搭機場快線到碧差汶站轉 MRT 藍線；詩麗吉會議中心站出來就是 Vitafoods 展場和班嘉奇蒂公園；龍蓮寺站走到唐人街；沙南猜站往河邊走，就能看到對岸的鄭王廟。","<figure style=\"margin:14px auto;max-width:600px;background:#fff;border:1px solid var(--line);padding:8px\"><svg viewBox=\"0 0 640 360\" style=\"width:100%;display:block\"><rect width=\"640\" height=\"360\" fill=\"#fbf8f1\"/><path d=\"M40 30 C70 140 30 230 60 350\" stroke=\"#9cc7e3\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"16\" y=\"22\" font-size=\"10\" fill=\"#5b8fb0\" text-anchor=\"start\" font-weight=\"400\">湄南河</text><path d=\"M118 290 H290 L350 250 L400 200 V60\" stroke=\"#1f5fa8\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M400 60 H600\" stroke=\"#b5272d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M330 130 H520\" stroke=\"#6cbe45\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"118\" cy=\"290\" r=\"8\" fill=\"#ffd84d\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"118\" y=\"314\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"middle\" font-weight=\"700\">BL31 沙南猜 Sanam Chai</text><text x=\"118\" y=\"329\" font-size=\"9.5\" fill=\"#d9442f\" text-anchor=\"middle\" font-weight=\"400\">鄭王廟（對岸）</text><circle cx=\"290\" cy=\"290\" r=\"8\" fill=\"#ffd84d\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"290\" y=\"314\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"middle\" font-weight=\"700\">BL29 龍蓮寺 Wat Mangkon</text><text x=\"290\" y=\"329\" font-size=\"9.5\" fill=\"#d9442f\" text-anchor=\"middle\" font-weight=\"400\">唐人街・耀華力路</text><circle cx=\"350\" cy=\"250\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"364\" y=\"262\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"700\">BL28 華藍蓬 Hua Lamphong</text><circle cx=\"400\" cy=\"200\" r=\"8\" fill=\"#ffd84d\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"384\" y=\"190\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"end\" font-weight=\"700\">BL23 詩麗吉會議中心 QSNCC</text><text x=\"384\" y=\"205\" font-size=\"9.5\" fill=\"#d9442f\" text-anchor=\"end\" font-weight=\"400\">Vitafoods・班嘉奇蒂公園</text><circle cx=\"400\" cy=\"130\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"412\" y=\"152\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"700\">BL22 素坤逸 Sukhumvit</text><text x=\"412\" y=\"166\" font-size=\"9.5\" fill=\"#3f7f23\" text-anchor=\"start\" font-weight=\"400\">轉 BTS E4 阿索克站</text><circle cx=\"400\" cy=\"60\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"388\" y=\"52\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"end\" font-weight=\"700\">BL21 碧差汶 Phetchaburi</text><text x=\"388\" y=\"66\" font-size=\"9.5\" fill=\"#b5272d\" text-anchor=\"end\" font-weight=\"400\">轉機場快線 A6 瑪卡山站</text><circle cx=\"600\" cy=\"60\" r=\"8\" fill=\"#ffd84d\" stroke=\"#b5272d\" stroke-width=\"3\"/><text x=\"600\" y=\"40\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"middle\" font-weight=\"700\">蘇凡納布機場</text><text x=\"620\" y=\"84\" font-size=\"9.5\" fill=\"#7d766a\" text-anchor=\"end\" font-weight=\"400\">A1 Suvarnabhumi</text><text x=\"520\" y=\"122\" font-size=\"9.5\" fill=\"#3f7f23\" text-anchor=\"end\" font-weight=\"400\">BTS 素坤逸線</text><path d=\"M110 40 H135\" stroke=\"#1f5fa8\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"142\" y=\"44\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"400\">MRT 藍線</text><path d=\"M110 58 H135\" stroke=\"#b5272d\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"142\" y=\"62\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"400\">機場快線 ARL</text><path d=\"M110 76 H135\" stroke=\"#6cbe45\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"142\" y=\"80\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"400\">BTS 綠線</text><circle cx=\"122\" cy=\"94\" r=\"7\" fill=\"#ffd84d\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"142\" y=\"98\" font-size=\"10\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"400\">我們去過的地方</text></svg><figcaption style=\"font-size:.62rem;color:var(--muted);margin-top:4px;text-align:center\">曼谷捷運示意圖・只畫出和這趟有關的站，非實際比例</figcaption></figure>",'<a href="#bangkok" onclick="document.getElementById(\'bangkok\').scrollIntoView({behavior:\'smooth\'});return false;" style="color:var(--accent);border-bottom:1px solid">↓ 往下看曼谷精選 32 張</a>']},
+  {t:"山",title:"九份老街・雲霧山城",date:"2023.10.8 – 10.9",place:"新北 九份",pack:"tj/pack",img:"tj/cover.jpg",groups:[{"name":"九份山城","items":[{"src":"tj/013.jpg","t":"tj/013.jpg","cap":"雲霧裡的九份山城","r":0.45},{"src":"tj/027.jpg","t":"tj/027.jpg","cap":"遠眺海灣","r":0.45},{"src":"tj/022.jpg","t":"tj/022.jpg","cap":"山壁上的茶樓","r":0.75},{"src":"tj/024.jpg","t":"tj/024.jpg","cap":"山城前的合照","r":0.75},{"src":"tj/014.jpg","t":"tj/014.jpg","cap":"山城與遠方的海","r":0.482},{"src":"tj/028.jpg","t":"tj/028.jpg","cap":"層層疊疊的茶樓","r":2.222},{"src":"tj/017.jpg","t":"tj/017.jpg","cap":"觀景台上的合照","r":0.75}]},{"name":"九份老街","items":[{"src":"tj/012.jpg","t":"tj/012.jpg","cap":"芋仔蕃薯茶館","r":1.333},{"src":"tj/035.jpg","t":"tj/035.jpg","cap":"點燈的阿妹茶樓","r":1.333},{"src":"tj/031.jpg","t":"tj/031.jpg","cap":"掛滿紅燈籠的老街","r":2.222},{"src":"tj/023.jpg","t":"tj/023.jpg","cap":"人潮滿滿的豎崎路","r":1.333},{"src":"tj/029.jpg","t":"tj/029.jpg","cap":"燈籠下的合照","r":1.333},{"src":"tj/037.jpg","t":"tj/037.jpg","cap":"賴阿婆芋圓","r":0.45},{"src":"tj/036.jpg","t":"tj/036.jpg","cap":"熱呼呼的芋圓","r":0.45},{"src":"tj/038.jpg","t":"tj/038.jpg","cap":"肉圓配魚丸湯","r":0.45}]}],
+   sum:"上九份看雲霧繚繞的山城，鑽進掛滿紅燈籠的老街吃芋圓。",body:["2023 年 10 月，敏敏和傑克再訪九份山城。","<b>九份山城</b>：雲霧從山頭飄過，茶樓貼著山壁一層層往上蓋，遠方還看得到海灣。","<b>九份老街</b>：天一暗，阿妹茶樓和整條老街的紅燈籠都亮起來，再吃一碗熱呼呼的芋圓。","↓ 往下看精選 15 張"]},
+  {t:"城",title:"淡水輕旅行・多田榮吉故居與河岸夕陽",date:"2021.10.29",place:"新北 淡水",img:"ts/49.jpg",groups:[{"name":"淡水小吃","items":[{"src":"ts/2.jpg","t":"ts/2.jpg","cap":"魚丸湯配炒麵","r":0.75},{"src":"ts/3.jpg","t":"ts/3.jpg","cap":"邊走邊吃炸物","r":1.333},{"src":"ts/46.jpg","t":"ts/46.jpg","cap":"老街上的阿給店","r":0.75},{"src":"ts/45.jpg","t":"ts/45.jpg","cap":"阿給和魚丸湯","r":0.75}]},{"name":"多田榮吉故居","items":[{"src":"ts/24.jpg","t":"ts/24.jpg","cap":"故居前的合照","r":0.75},{"src":"ts/5.jpg","t":"ts/5.jpg","cap":"木造長廊上自拍","r":1.333},{"src":"ts/9.jpg","t":"ts/9.jpg","cap":"榻榻米和室","r":1.333},{"src":"ts/11.jpg","t":"ts/11.jpg","cap":"木格窗外的綠意","r":0.75},{"src":"ts/13.jpg","t":"ts/13.jpg","cap":"日式枯山水庭園","r":0.75},{"src":"ts/14.jpg","t":"ts/14.jpg","cap":"和室裡的合照","r":0.75},{"src":"ts/19.jpg","t":"ts/19.jpg","cap":"開心的兩人","r":0.75},{"src":"ts/23.jpg","t":"ts/23.jpg","cap":"掛軸與插花","r":1.333}]},{"name":"淡水禮拜堂・河岸散步","items":[{"src":"ts/25.jpg","t":"ts/25.jpg","cap":"淡水禮拜堂","r":0.75},{"src":"ts/26.jpg","t":"ts/26.jpg","cap":"禮拜堂前合照","r":0.75},{"src":"ts/28.jpg","t":"ts/28.jpg","cap":"紅磚小徑","r":0.75},{"src":"ts/29.jpg","t":"ts/29.jpg","cap":"河岸步道上的兩人","r":0.75}]},{"name":"淡水河與觀音山","items":[{"src":"ts/30.jpg","t":"ts/30.jpg","cap":"對岸的觀音山","r":0.75},{"src":"ts/37.jpg","t":"ts/37.jpg","cap":"河邊合照","r":0.75},{"src":"ts/48.jpg","t":"ts/48.jpg","cap":"觀音山前的自拍","r":1.333}]},{"name":"淡水夕陽","items":[{"src":"ts/49.jpg","t":"ts/49.jpg","cap":"夕陽下的淡水河","r":0.75},{"src":"ts/56.jpg","t":"ts/56.jpg","cap":"太陽慢慢落下","r":0.75},{"src":"ts/57.jpg","t":"ts/57.jpg","cap":"黃昏的岸邊","r":0.75}]}],
+   sum:"吃阿給、逛日式老宅、沿著淡水河散步，最後等一場觀音山旁的夕陽。",body:["2021 年 10 月 29 日，第 32 次輕旅行，敏敏和傑克來到淡水。","<b>淡水小吃</b>：先吃一碗魚丸湯和炒麵，再來份阿給，邊走邊吃炸物。","<b>多田榮吉故居</b>：走進百年日式木造老屋，榻榻米和室、木格窗和小小的枯山水庭園，坐在長廊上就能看到淡水河。","<b>淡水禮拜堂・河岸</b>：經過尖尖的淡水禮拜堂，沿著紅磚小徑和河岸步道慢慢走。","<b>淡水夕陽</b>：看著對岸的觀音山，等到太陽慢慢沉進河面，整片天空變成橘色。","↓ 往下看淡水 22 張"]},
+  {t:"城",title:"榕錦時光・日式老宅散步",date:"2023.4.14",place:"台北 大安",img:"rj/10.jpg?v=3",topw:"300px",groups:[{"name":"走進榕錦時光","items":[{"src":"rj/1.jpg","t":"rj/1.jpg","cap":"榕錦時光的招牌","r":0.45},{"src":"rj/2.jpg","t":"rj/2.jpg","cap":"入口的鋼構樓梯與紅花","r":2.222},{"src":"rj/3.jpg","t":"rj/3.jpg","cap":"木造老屋前自拍","r":2.222}]},{"name":"日式老宅與老榕樹","items":[{"src":"rj/4.jpg","t":"rj/4.jpg","cap":"老榕樹抱著紅磚屋","r":0.45},{"src":"rj/5.jpg","t":"rj/5.jpg","cap":"老榕樹下的木棧道","r":2.222},{"src":"rj/6.jpg","t":"rj/6.jpg","cap":"吊腳樓式的木造老屋","r":0.45},{"src":"rj/7.jpg","t":"rj/7.jpg","cap":"屋簷下的紫色小花","r":2.222},{"src":"rj/8.jpg","t":"rj/8.jpg","cap":"秋色植栽與日式長廊","r":0.45},{"src":"rj/9.jpg","t":"rj/9.jpg","cap":"老屋的木門與長廊","r":0.45}]},{"name":"我們的合照","items":[{"src":"rj/10.jpg?v=3","t":"rj/10.jpg?v=3","cap":"坐在老屋木廊上的合照","r":0.75},{"src":"rj/11.jpg?v=2","t":"rj/11.jpg?v=2","cap":"傑克在木板牆前比 YA","r":0.75}]},{"name":"臺北監獄圍牆遺跡","items":[{"src":"rj/12.jpg","t":"rj/12.jpg","cap":"古老石牆旁的小徑","r":0.45},{"src":"rj/13.jpg","t":"rj/13.jpg","cap":"石牆圍起的日式庭園","r":0.75},{"src":"rj/14.jpg","t":"rj/14.jpg","cap":"竹籬笆與小涼亭","r":2.222},{"src":"rj/15.jpg","t":"rj/15.jpg","cap":"臺北監獄圍牆遺跡解說牌","r":2.222}]}],
+   sum:"走進金華街上的日式老屋群，在老榕樹、木造長廊和百年石牆之間，慢慢感受舊時光。",body:["2023 年 4 月 14 日，敏敏和傑克來到台北金華街的榕錦時光生活園區散步。","<b>日式老宅</b>：這裡原本是臺北刑務所的官舍，修復後保留了紅磚和日式木造建築，走在木廊上像一秒到了日本。","<b>老榕樹</b>：最吸睛的是一棵老榕樹整個抱住紅磚屋，樹根和屋子長在一起，好震撼。","<b>百年石牆</b>：園區旁還留著市定古蹟「臺北監獄圍牆遺跡」，石材取自清代臺北城牆，建於 1899～1904 年。","<b>交通</b>：<br>🚇 <b>捷運東門站 3 號出口</b>：出站後沿信義路二段直走，左轉金山南路二段一路直走，再右轉金華街，右手邊就是榕錦時光，步行約 8～10 分鐘。<br>🚇 <b>捷運古亭站 5 號出口</b>：步行約 10 分鐘。<br>🚌 <b>公車</b>：搭 214、237、606、670 到「公企中心」站下車，走一下就到。","<figure style=\"margin:14px auto;max-width:320px;background:#fff;border:1px solid var(--line);padding:8px\"><svg viewBox=\"0 0 320 260\" style=\"width:100%;display:block\"><rect width=\"320\" height=\"260\" fill=\"#f6f1e6\"/><rect x=\"0\" y=\"38\" width=\"320\" height=\"16\" fill=\"#e3d9c6\"/><rect x=\"196\" y=\"38\" width=\"16\" height=\"222\" fill=\"#e3d9c6\"/><rect x=\"0\" y=\"176\" width=\"212\" height=\"16\" fill=\"#e3d9c6\"/><text x=\"8\" y=\"50\" font-size=\"10\" fill=\"#7d766a\" text-anchor=\"start\" font-weight=\"400\">信義路二段</text><text x=\"218\" y=\"150\" font-size=\"10\" fill=\"#7d766a\" text-anchor=\"start\" font-weight=\"400\">金山南路二段</text><text x=\"8\" y=\"188\" font-size=\"10\" fill=\"#7d766a\" text-anchor=\"start\" font-weight=\"400\">金華街</text><circle cx=\"290\" cy=\"30\" r=\"11\" fill=\"#2f4f7f\"/><text x=\"290\" y=\"34\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" font-weight=\"400\">M</text><text x=\"316\" y=\"16\" font-size=\"10\" fill=\"#2f4f7f\" text-anchor=\"end\" font-weight=\"700\">東門站 3號出口</text><path d=\"M280 46 H204 V172 H150\" stroke=\"#d9442f\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\" fill=\"none\"/><polygon points=\"150,166 150,178 140,172\" fill=\"#d9442f\"/><text x=\"222\" y=\"80\" font-size=\"9\" fill=\"#d9442f\" text-anchor=\"start\" font-weight=\"400\">① 直走信義路</text><text x=\"222\" y=\"94\" font-size=\"9\" fill=\"#d9442f\" text-anchor=\"start\" font-weight=\"400\">② 左轉金山南路</text><text x=\"222\" y=\"108\" font-size=\"9\" fill=\"#d9442f\" text-anchor=\"start\" font-weight=\"400\">③ 右轉金華街</text><text x=\"222\" y=\"122\" font-size=\"9\" fill=\"#d9442f\" text-anchor=\"start\" font-weight=\"400\">約 8～10 分鐘</text><rect x=\"70\" y=\"196\" width=\"118\" height=\"48\" rx=\"6\" fill=\"#5f8279\"/><text x=\"129\" y=\"216\" font-size=\"12\" fill=\"#fff\" text-anchor=\"middle\" font-weight=\"700\">榕錦時光</text><text x=\"129\" y=\"232\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" font-weight=\"400\">金華街167號</text><rect x=\"190\" y=\"196\" width=\"5\" height=\"60\" fill=\"#8a7a63\"/><rect x=\"214\" y=\"196\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#e8a33a\"/><text x=\"230\" y=\"206\" font-size=\"9\" fill=\"#b0701a\" text-anchor=\"start\" font-weight=\"700\">公企中心站</text><text x=\"230\" y=\"219\" font-size=\"9\" fill=\"#b0701a\">214・237</text><text x=\"230\" y=\"231\" font-size=\"9\" fill=\"#b0701a\">606・670</text><text x=\"8\" y=\"252\" font-size=\"9\" fill=\"#2f4f7f\" text-anchor=\"start\" font-weight=\"400\">古亭站 5號出口 ← 步行約 10 分鐘</text><text x=\"20\" y=\"24\" font-size=\"11\" fill=\"#2b2a26\" text-anchor=\"start\" font-weight=\"400\">N ↑</text></svg><figcaption style=\"font-size:.72rem;color:var(--muted);margin-top:4px;text-align:center\">簡易示意圖・非實際比例</figcaption></figure>","↓ 往下看榕錦時光 15 張"]},
+  {t:"城",title:"城市不無聊・大溝溪親水步道",date:"2026.10.10",place:"台北 內湖",img:"dg/t1.jpg",full:"1254/1254",photos:[{"src":"dg/1.jpg","t":"dg/t1.jpg","cap":"城市不無聊・大溝溪親水步道","r":1.0}],
+   sum:"搭捷運到大湖公園，順著溪畔步道走進綠意，一路走到圓覺瀑布。",body:["2026 年 10 月 10 日，吃飽去浪！這次不用出遠門，就在台北城市裡找一段療癒的散步路線。","<b>大溝溪親水步道</b>：大片草地和木棧道，是都市裡的綠色秘境，空氣好、心情也變好。","<b>大溝溪清水步道</b>：溪水在長滿青苔的石頭間流過，清涼又舒服。","<b>圓覺瀑布</b>：沿著步道約走 40 分鐘，就能看到清澈的瀑布從山壁落下。","<b>交通</b>：搭捷運文湖線到大湖公園站，從 1 號出口沿著大湖山莊街步行約 10～15 分鐘，就到大溝溪生態治水園區，再順著溪畔步道前行。記得帶瓶水補充水分！","<a href=\"https://ai365.fans/92229640\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;margin-top:6px;padding:8px 18px;border-radius:99px;background:var(--sea);color:#fff\">▶ 看大溝溪影片</a>"]},
+  {t:"海",title:"十鼓糖廠文創園區・旗津吃海鮮",date:"2026.4.2 – 4.4",place:"台南 仁德・高雄 旗津",pack:"tg/pack",img:"tg/cover.jpg?v=4",groups:[{"name": "4/2 晚上到台南・老街夜遊", "items": [{"src": "tg/040.jpg", "t": "tg/040.jpg", "cap": "鱔魚意麵", "r": 1.333}, {"src": "tg/038.jpg", "t": "tg/038.jpg", "cap": "牛肉湯配肉燥飯", "r": 0.75}, {"src": "tg/048.jpg", "t": "tg/048.jpg", "cap": "掛滿燈籠的街道", "r": 1.333}, {"src": "tg/047.jpg", "t": "tg/047.jpg", "cap": "燈籠老街上的合照", "r": 1.333}, {"src": "tg/046.jpg", "t": "tg/046.jpg", "cap": "老廟門前的合照", "r": 1.333}]}, {"name": "4/3 十鼓糖廠文創園區", "items": [{"src": "tg/081.jpg", "t": "tg/081.jpg", "cap": "糖廠機台上的燈號", "r": 1.333}, {"src": "tg/077.jpg", "t": "tg/077.jpg", "cap": "八角形的圓頂天窗", "r": 1.333}, {"src": "tg/079.jpg", "t": "tg/079.jpg", "cap": "老樹下的玻璃步道", "r": 0.75}, {"src": "tg/086.jpg", "t": "tg/086.jpg", "cap": "從高處俯瞰園區", "r": 1.333}, {"src": "tg/075.jpg", "t": "tg/075.jpg", "cap": "書牆與白色翅膀", "r": 0.75}, {"src": "tg/073.jpg", "t": "tg/073.jpg", "cap": "書牆餐廳裡的合照", "r": 1.333}, {"src": "tg/074.jpg", "t": "tg/074.jpg", "cap": "窗框裡的傑克", "r": 1.333}, {"src": "tg/076.jpg", "t": "tg/076.jpg", "cap": "從上往下看餐廳", "r": 1.333}, {"src": "tg/064.jpg", "t": "tg/064.jpg", "cap": "園區裡的午餐", "r": 0.75}, {"src": "tg/088.jpg", "t": "tg/088.jpg", "cap": "綠地上的帳篷小屋", "r": 1.333}]}, {"name": "十鼓擊樂表演", "items": [{"src": "tg/053.jpg", "t": "tg/053.jpg", "cap": "劇場裡的合照", "r": 1.333}, {"src": "tg/055.jpg", "t": "tg/055.jpg", "cap": "震撼的鼓樂表演", "r": 0.75}, {"src": "tg/057.jpg", "t": "tg/057.jpg", "cap": "月亮下的吹笛表演", "r": 1.333}]}, {"name": "晚上回高雄・鬥炙牛排", "items": [{"src": "tg/036.jpg", "t": "tg/036.jpg", "cap": "和爸爸一起吃牛排", "r": 0.75}, {"src": "tg/024.jpg", "t": "tg/024.jpg", "cap": "鐵板牛排", "r": 0.75}]}, {"name": "4/4 搭渡輪到旗津", "items": [{"src": "tg/001.jpg", "t": "tg/001.jpg", "cap": "渡輪上的兩人合照", "r": 1.333}, {"src": "tg/014.jpg", "t": "tg/014.jpg", "cap": "海上看 85 大樓", "r": 0.75}, {"src": "tg/034.jpg", "t": "tg/034.jpg", "cap": "來回旗津的渡輪", "r": 0.75}]}, {"name": "旗津海邊", "items": [{"src": "tg/005.jpg", "t": "tg/005.jpg", "cap": "一家人坐三輪車", "r": 0.75}, {"src": "tg/004.jpg", "t": "tg/004.jpg", "cap": "海邊的貝殼裝置", "r": 1.333}]}, {"name": "旗津吃海鮮", "items": [{"src": "tg/015.jpg", "t": "tg/015.jpg", "cap": "滿桌的海鮮料理", "r": 1.333}, {"src": "tg/018.jpg", "t": "tg/018.jpg", "cap": "鹽烤大蝦", "r": 0.75}, {"src": "tg/019.jpg", "t": "tg/019.jpg", "cap": "鮮蛤湯", "r": 1.333}, {"src": "tg/020.jpg", "t": "tg/020.jpg", "cap": "酥炸蝦球", "r": 0.75}]}],
+   sum:"兩個人先到台南逛老街、看一場震撼的十鼓擊樂表演，再回高雄和爸爸媽媽吃牛排、搭渡輪到旗津吃海鮮。",body:["2026 年 4 月 2 日到 4 日，前兩天敏敏和傑克兩個人在台南，第二天晚上回到高雄，和爸爸媽媽一起度過最後一天。","<b>4/2 台南老街夜遊</b>：到台南已經是晚上，先去吃鱔魚意麵、逛掛滿燈籠的老街。","<b>4/3 十鼓糖廠文創園區</b>：老糖廠的機台和廠房都還在，走上老樹下的玻璃步道還能俯瞰整個園區，書牆餐廳裡有白色大翅膀可以拍照。","<b>十鼓擊樂表演</b>：在老廠房改成的劇場裡看鼓樂表演，鼓聲大到整個人都震起來。","<b>晚上回高雄</b>：和爸爸媽媽去吃鐵板牛排。","<b>4/4 旗津</b>：和爸爸媽媽搭上黃色渡輪，從海上看 85 大樓；到了旗津一家人坐三輪車看海，中午吃一大桌海鮮。","↓ 往下看精選 29 張"]},
+  {t:"城",title:"高雄三日・水豚、港灣與咖啡",date:"2026.4.30 – 5.2",place:"高雄",img:"ks/cover76.jpg",groups:[{"name":"4/30 牛小弟牛排","items":[{"src":"ks/151.jpg?v=4","t":"ks/151.jpg?v=4","cap":"牛排館裡比個讚","r":1.333},{"src":"ks/152.jpg?v=4","t":"ks/152.jpg?v=4","cap":"鐵板上滋滋作響的牛排麵","r":0.75},{"src":"ks/153.jpg?v=4","t":"ks/153.jpg?v=4","cap":"酵素臭豆腐","r":1.333}]},{"name":"5/1 天使與惡魔寵物互動園區","items":[{"src":"ks/70.jpg?v=4","t":"ks/70.jpg?v=4","cap":"和水豚君一起自拍","r":1.333},{"src":"ks/8.jpg?v=4","t":"ks/8.jpg?v=4","cap":"敏敏餵水豚","r":1.333},{"src":"ks/76.jpg?v=4","t":"ks/76.jpg?v=4","cap":"水豚君的大特寫","r":1.333},{"src":"ks/77.jpg?v=4","t":"ks/77.jpg?v=4","cap":"頂著草莓的水豚雕像","r":1.333},{"src":"ks/55.jpg?v=4","t":"ks/55.jpg?v=4","cap":"敏敏餵羊駝","r":0.75},{"src":"ks/58.jpg?v=4","t":"ks/58.jpg?v=4","cap":"傑克和羊駝","r":1.372},{"src":"ks/62.jpg?v=4","t":"ks/62.jpg?v=4","cap":"探出頭的小山羊","r":0.75},{"src":"ks/45.jpg?v=4","t":"ks/45.jpg?v=4","cap":"站崗的狐獴","r":0.75},{"src":"ks/47.jpg?v=4","t":"ks/47.jpg?v=4","cap":"一排狐獴好奇張望","r":0.75},{"src":"ks/10.jpg?v=4","t":"ks/10.jpg?v=4","cap":"天竺鼠開飯時間","r":1.333},{"src":"ks/12.jpg?v=4","t":"ks/12.jpg?v=4","cap":"慢慢散步的陸龜","r":1.333},{"src":"ks/79.jpg?v=4","t":"ks/79.jpg?v=4","cap":"兩隻小鸚鵡","r":0.75},{"src":"ks/85.jpg?v=4","t":"ks/85.jpg?v=4","cap":"傑克手上停了一隻鸚鵡","r":1.333},{"src":"ks/114.jpg?v=4","t":"ks/114.jpg?v=4","cap":"藍黃金剛鸚鵡","r":1.333},{"src":"ks/121.jpg?v=4","t":"ks/121.jpg?v=4","cap":"傑克、媽媽和金剛鸚鵡合照","r":1.333},{"src":"ks/93.jpg?v=4","t":"ks/93.jpg?v=4","cap":"傑克和爸爸媽媽一起餵鸚鵡","r":1.333},{"src":"ks/felt.jpg","t":"ks/felt.jpg","cap":"傑克和爸爸媽媽餵鸚鵡（羊毛氈版）","r":1.333},{"src":"ks/129.jpg?v=4","t":"ks/129.jpg?v=4","cap":"傑克和大狗狗","r":0.75},{"src":"ks/138.jpg?v=4","t":"ks/138.jpg?v=4","cap":"一整排水豚娃娃","r":0.75},{"src":"ks/135.jpg?v=4","t":"ks/135.jpg?v=4","cap":"敏敏和青蛙娃娃","r":1.333},{"src":"ks/123.jpg?v=4","t":"ks/123.jpg?v=4","cap":"和爸爸媽媽一起吃午餐","r":0.75}]},{"name":"5/1 大港橋・大港倉","items":[{"src":"ks/27.jpg?v=4","t":"ks/27.jpg?v=4","cap":"白色的大港橋","r":0.75},{"src":"ks/148.jpg?v=4","t":"ks/148.jpg?v=4","cap":"大港橋前的合照","r":1.333},{"src":"ks/21.jpg?v=4","t":"ks/21.jpg?v=4","cap":"大港倉","r":0.75},{"src":"ks/17.jpg?v=4","t":"ks/17.jpg?v=4","cap":"鮮蝦義大利麵","r":1.333},{"src":"ks/23.jpg?v=4","t":"ks/23.jpg?v=4","cap":"蚵仔煎","r":0.75},{"src":"ks/19.jpg?v=4","t":"ks/19.jpg?v=4","cap":"白酒蛤蜊","r":1.333},{"src":"ks/18.jpg?v=4","t":"ks/18.jpg?v=4","cap":"松露薯條","r":1.333},{"src":"ks/15.jpg?v=4","t":"ks/15.jpg?v=4","cap":"兩杯精釀啤酒","r":0.75},{"src":"ks/145.jpg?v=4","t":"ks/145.jpg?v=4","cap":"和爸爸媽媽在港邊乾杯","r":0.75},{"src":"ks/144.jpg?v=4","t":"ks/144.jpg?v=4","cap":"港邊的彩繪貨櫃","r":0.75}]},{"name":"5/2 左營・泮咖啡","items":[{"src":"ks/33.jpg?v=4","t":"ks/33.jpg?v=4","cap":"蓮池潭的春秋閣","r":0.75},{"src":"ks/36.jpg?v=4","t":"ks/36.jpg?v=4","cap":"泮咖啡的早午餐","r":0.75},{"src":"ks/37.jpg?v=4","t":"ks/37.jpg?v=4","cap":"鐵鍋烤餅早午餐","r":0.75},{"src":"ks/38.jpg?v=4","t":"ks/38.jpg?v=4","cap":"提拉米蘇","r":0.75}]}],
+   sum:"吃牛排、和水豚羊駝鸚鵡玩成一片、走上大港橋，最後在左營喝杯咖啡。",body:["2026 年 4 月 30 日到 5 月 2 日，敏敏和傑克帶著爸爸媽媽，一起在高雄待了三天。","<b>4/30 牛小弟</b>：第一晚先來一份鐵板牛排麵，蛋和醬汁滋滋作響。","<b>5/1 天使與惡魔寵物互動園區</b>：餵水豚、羊駝和小山羊，看狐獴站崗，還讓鸚鵡停在手上，大家都玩得像小孩。","<b>5/1 大港橋・大港倉</b>：傍晚走到白色的大港橋，在港邊吃義大利麵、乾杯。","<b>5/2 左營・泮咖啡</b>：去蓮池潭看春秋閣，再到泮咖啡吃早午餐和提拉米蘇，慢慢結束這趟旅程。","↓ 往下看高雄精選 38 張"]},
+  {t:"城",title:"吃飽去浪・北投一日遊",date:"2026 · 10 · 09",place:"台北 北投",c:["#f1dcc4","#5f8279"],img:"beitou.jpg",link:"https://www.facebook.com/share/p/1DXNh5dUdR/",
+   sum:"日子不只要過，還要出去玩！蛋腸粉、仙草蜜紅茶，再散步去泡泡溫泉。",body:["日子不只要過，還要出去玩！10 月 9 日，和傑克吃飽就去浪，一路往北投慢慢走。","<b>先填飽肚子</b>：一盤淋滿醬汁的豬肉蛋腸粉，配一杯仙草蜜紅茶，好吃又好幸福。","<b>北投圖書館</b>：被綠樹包圍的木造建築，書香加上綠意，是好美的閱讀空間。","<b>北投溫泉</b>：沿著冒著熱氣的溫泉小溪散步，看著清澈的溪水，整個人都被療癒了。","<b>北投老街</b>：最後在老街晃一晃，結束這趟剛剛好的北投散步小旅。",'<a href="https://www.facebook.com/share/p/1DXNh5dUdR/" target="_blank" rel="noopener" style="color:var(--accent);border-bottom:1px solid">→ 到 Facebook 看這篇貼文</a>']},
+  {t:"海",title:"潮境公園・忘憂谷・基隆廟口",date:"2024.10.26",place:"基隆",pack:"kl/pack",img:"kl/cover.jpg?v=3",groups:[{"name":"潮境公園","items":[{"src":"kl/009.jpg","t":"kl/009.jpg","cap":"藍色步道看海","r":0.75},{"src":"kl/010.jpg","t":"kl/010.jpg","cap":"浪花拍打礁岩","r":0.75},{"src":"kl/014.jpg","t":"kl/014.jpg","cap":"海邊的紅色涼亭","r":0.75}]},{"name":"忘憂谷","items":[{"src":"kl/015.jpg","t":"kl/015.jpg","cap":"綠色山谷與基隆嶼","r":0.75},{"src":"kl/019.jpg","t":"kl/019.jpg","cap":"夕陽下的步道","r":1.333},{"src":"kl/g4.jpg","t":"kl/g4.jpg","cap":"基隆嶼前的四人合照","r":0.75},{"src":"kl/021.jpg","t":"kl/021.jpg","cap":"海蝕平台","r":0.615},{"src":"kl/025.jpg","t":"kl/025.jpg","cap":"紅色欄杆步道看海岸","r":0.75},{"src":"kl/pano.jpg","t":"kl/pano.jpg","cap":"忘憂谷海灣全景","r":0.358},{"src":"kl/028.jpg","t":"kl/028.jpg","cap":"山壁與海岸線","r":0.75},{"src":"kl/035.jpg","t":"kl/035.jpg","cap":"基隆嶼前合照","r":0.75},{"src":"kl/030.jpg","t":"kl/030.jpg","cap":"海上的基隆嶼","r":0.75},{"src":"kl/043.jpg","t":"kl/043.jpg","cap":"步道上的傑克","r":1.333},{"src":"kl/047.jpg","t":"kl/047.jpg","cap":"山谷間望海","r":0.75},{"src":"kl/044.jpg","t":"kl/044.jpg","cap":"黃昏的浪花","r":0.75},{"src":"kl/050.jpg","t":"kl/050.jpg","cap":"山城亮起燈火","r":0.75}]},{"name":"基隆廟口","items":[{"src":"kl/054.jpg","t":"kl/054.jpg","cap":"夜晚的廟口","r":1.333},{"src":"kl/003.jpg","t":"kl/003.jpg","cap":"吳記鼎邊趖","r":0.75},{"src":"kl/004.jpg","t":"kl/004.jpg","cap":"鼎邊趖配滷肉飯","r":0.75},{"src":"kl/052.jpg","t":"kl/052.jpg","cap":"炸物配小黃瓜","r":1.333},{"src":"kl/053.jpg","t":"kl/053.jpg","cap":"酥炸蟹肉捲","r":1.333}]}],
+   sum:"沿著海岸走到忘憂谷，看基隆嶼浮在海上，黃昏後再到廟口吃鼎邊趖。",body:["2024 年 10 月 26 日，敏敏和傑克一起到基隆看海。","<b>潮境公園</b>：浪花一波波拍上礁岩，藍色步道旁就是大海。","<b>忘憂谷</b>：沿著步道走上山谷，整片綠色草坡一路延伸到海邊，基隆嶼就在眼前，黃昏時天空染成淡淡的粉色。","<b>基隆廟口</b>：天黑後到廟口，吃一碗吳記鼎邊趖配滷肉飯，再來一盤炸物和蟹肉捲。","↓ 往下看精選 21 張"]},
+  {t:"海",title:"旗津，一張渡輪票的距離",date:"2026 · 10",place:"高雄",c:["#f2dcc0","#3f6b73"],
+   sum:"十分鐘的渡輪，把城市留在身後。",body:["從鼓山搭渡輪，海風一吹，整個人就慢了下來。","租一台腳踏車沿著海岸騎，在燈塔下吃一支烤魷魚，看夕陽把海面染成橘色。"]},
+  {t:"山",title:"十分瀑布",date:"2023.1.1",place:"新北 平溪",img:"sf/cover.jpg",groups:[{"name":"十分瀑布","items":[{"src":"sf/4.jpg","t":"sf/4.jpg","cap":"瀑布前的新年合照","r":1.333},{"src":"sf/1.jpg","t":"sf/1.jpg","cap":"枝葉間的十分瀑布","r":0.75},{"src":"sf/2.jpg","t":"sf/2.jpg","cap":"樹梢框住的瀑布與紅葉","r":1.333},{"src":"sf/3.jpg","t":"sf/3.jpg","cap":"水霧瀰漫的瀑布全景","r":0.75},{"src":"sf/5.jpg","t":"sf/5.jpg","cap":"傑克倚著欄杆","r":1.333}]},{"name":"回程","items":[{"src":"sf/6.jpg","t":"sf/6.jpg","cap":"瑞芳往臺北的莒光號車票","r":1.602,"w":"60%"}]}],
+   sum:"雲霧裡的台灣尼加拉瀑布，水氣撲面而來，聲音大到聽不見彼此說話。",body:["2023 年 1 月 1 日，新年第一天，敏敏和傑克來到平溪的十分瀑布。","<b>十分瀑布</b>：寬寬的水簾從岩壁上整片落下，水花和霧氣一起往上衝，對岸的紅葉在一片綠意裡特別顯眼。","<video src=\"sf/shifen.mp4\" poster=\"sf/cover.jpg\" controls playsinline preload=\"metadata\" style=\"width:100%;display:block;border:8px solid #fff;box-shadow:0 8px 20px -12px rgba(0,0,0,.4)\"></video>","回程搭 18:23 的莒光號 653 次，從瑞芳回到臺北，為新年第一天畫下句點。","↓ 往下看 6 張"]},
+  {t:"山",title:"阿里山的清晨五點",date:"2026 · 08",place:"嘉義",c:["#e9d5c3","#5f8279"],
+   sum:"為了一場日出，在冷空氣裡等待。",body:["小火車在黑暗中爬上祝山，人們裹著外套安靜地等。","雲海翻上來的那一刻，所有人都忘了拍照。"]},
+  {t:"城",title:"府城巷弄裡的早餐",date:"2026 · 06",place:"台南",c:["#f3e2c7","#b5543a"],
+   sum:"牛肉湯、碗粿、還有一杯冬瓜茶。",body:["台南的早晨從一碗牛肉湯開始，湯頭清甜，肉片粉嫩。","吃飽了就散步，轉進神農街，老屋與小店讓人捨不得走。"]},
+  {t:"海",title:"墾丁的藍，比照片更藍",date:"2026 · 04",place:"屏東",c:["#d9e6e3","#2f5b66"],
+   sum:"在南灣曬太陽，什麼都不做。",body:["避開人潮的平日，沙灘幾乎是自己的。","傍晚去龍磐公園，草原和海一起延伸到天邊。"]},
+  {t:"城",title:"九份的雨天",date:"2026 · 02",place:"新北",c:["#dcd6cc","#6b6157"],
+   sum:"山城的燈籠，在雨裡更好看。",body:["雨天的九份少了點擁擠，多了點詩意。","找一間看得到海的茶館，點一壺茶，看霧慢慢散開。"]},
+  {t:"山",title:"合歡山的星空",date:"2025 · 12",place:"南投",c:["#2e3a4a","#1f2833"],
+   sum:"抬頭，就是整條銀河。",body:["零度的夜裡，我們躺在車頂看星星。","流星劃過時，誰也沒來得及許願，卻都笑了。"]}
+];
+function dkey(d){const m=(d||'').match(/(\d{4})\D+(\d{1,2})?(?:\D+(\d{1,2}))?/);if(!m)return 0;return (+m[1])*10000+(+(m[2]||0))*100+(+(m[3]||0));}
+const real=x=>(x.img||x.groups||x.photos)?1:0;
+const abroad=x=>x.t==='外'?1:0;
+stories.sort((x,y)=>(real(y)-real(x))||(abroad(y)-abroad(x))||(dkey(y.date)-dkey(x.date)));
+const grid=document.getElementById('grid');
+stories.forEach((s,i)=>{
+  const el=document.createElement('article');
+  el.className='card';el.dataset.t=s.t;if(s.city)el.dataset.city=s.city;
+  el.innerHTML=`<div class="pic"${s.full?` style="aspect-ratio:${s.full}"`:''}>${s.img?`${s.link?`<a href="${s.link}" target="_blank" rel="noopener" class="piclink" data-label="${s.linkLabel!=null?s.linkLabel:'看 FB 照片 →'}" title="${s.linkLabel?'看插畫大圖':'到 Facebook 看照片'}">`:''}<img src="${s.img}" alt="${s.title}" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">${s.link?'</a>':''}`:`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${scenes[s.t](...s.c)}</svg>`}</div>
+  <div class="body"><div class="meta">${s.place} · ${s.date}</div><h3>${s.title}</h3><p>${s.sum}</p></div>`;
+  el.onclick=e=>{if(e.target.closest('a'))return;openModal(s)};
+  grid.appendChild(el);
+});
+document.getElementById('filters').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.t!==b.dataset.f));
+  document.getElementById('bangkok').hidden=b.dataset.f!=='外';
+  document.getElementById('subtabs').hidden=b.dataset.f!=='外';
+  applyCity();
+};
+let curCity='all';
+function applyCity(){
+  const onAbroad=document.querySelector('#filters button.on').dataset.f==='外';
+  if(!onAbroad) return;
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',c.dataset.t!=='外'||(curCity!=='all'&&c.dataset.city!==curCity)));
+  document.getElementById('bangkok').hidden=!(curCity==='all'||curCity==='曼谷');
+}
+document.getElementById('subtabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;curCity=b.dataset.city;document.querySelectorAll('#subtabs button').forEach(x=>x.classList.toggle('on',x===b));applyCity();};
+function openBangkok(){closeModal();document.querySelector('#filters button[data-f="外"]').click();setTimeout(()=>document.getElementById('bangkok').scrollIntoView({behavior:'smooth'}),50);}
+const PKT={},PKF={},PKP={};
+function loadPack(url,store){if(!PKP[url])PKP[url]=fetch(url).then(r=>r.json()).then(m=>{Object.assign(store,m);if(window.LBrefresh)LBrefresh();return m;}).catch(()=>({}));return PKP[url];}
+const modal=document.getElementById('modal');
+function openModal(s){
+  document.getElementById('m-meta').textContent=`${s.place} · ${s.date}`;
+  document.getElementById('m-title').textContent=s.title;
+  document.getElementById('m-body').innerHTML=(s.img?`${s.link?`<a href="${s.link}" target="_blank" rel="noopener" title="到 Facebook 看照片">`:''}<img src="${s.img}" alt="${s.title}" style="width:100%;max-width:${s.topw||'300px'};margin-left:auto;margin-right:auto;display:block;margin-bottom:20px;border:8px solid #fff;box-shadow:0 8px 20px -12px rgba(0,0,0,.4)">${s.link?'</a>':''}`:'')+s.body.map(p=>`<p>${p}</p>`).join('');
+  const box=modal.querySelector('.box'),bk=document.getElementById('bangkok');
+  if(s.album){box.classList.add('wide');bk.hidden=false;document.getElementById('m-body').appendChild(bk);}
+  if(s.photos){const mb=document.getElementById('m-body');const g=document.createElement('div');g.className='gallery';g.style.marginTop='24px';g.style.columns='2 160px';
+    g.innerHTML=s.photos.map((x,k)=>`<figure data-k="${k}"><img src="${x.t}" style="aspect-ratio:1/${x.r}" alt="${x.cap}"><figcaption>${x.cap}</figcaption></figure>`).join('');
+    g.onclick=e=>{const f=e.target.closest('figure');if(f)openLB(s.photos.map(x=>({src:x.src,cap:x.cap})),+f.dataset.k);};mb.appendChild(g);}
+  if(s.groups){const mb=document.getElementById('m-body');const all=s.groups.flatMap(g=>g.items.map(x=>({src:x.src,cap:g.name+'・'+x.cap})));let k=0;
+    s.groups.forEach(g=>{const h=document.createElement('h4');h.textContent=g.name;h.style.cssText='font-family:var(--serif);font-size:1.15rem;margin:32px 0 14px;color:var(--accent);letter-spacing:.1em';mb.appendChild(h);
+      const d=document.createElement('div');d.className='gallery';d.innerHTML=g.items.map(x=>`<figure data-k="${k++}"><img ${s.pack?`data-p="${x.src}" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="`:`loading="lazy" src="${x.t}"`} style="aspect-ratio:1/${x.r};${x.w?`width:${x.w};margin:0 auto;`:''}" alt="${x.cap}"><figcaption>${x.cap}</figcaption></figure>`).join('');
+      d.onclick=e=>{const f=e.target.closest('figure');if(f)openLB(all,+f.dataset.k);};mb.appendChild(d);});
+    box.classList.add('wide');
+    if(s.pack){const mbx=document.getElementById('m-body');loadPack(s.pack+'_t.json',PKT).then(m=>{mbx.querySelectorAll('img[data-p]').forEach(i=>{if(m[i.dataset.p])i.src=m[i.dataset.p];});loadPack(s.pack+'_f.json',PKF);});}}
+  if(s.sgalbum){const sa=document.getElementById('sgalbum');box.classList.add('wide');sa.hidden=false;document.getElementById('m-body').appendChild(sa);}
+  modal.classList.add('open');
+}
+function closeModal(){
+  modal.classList.remove('open');
+  const box=modal.querySelector('.box'),bk=document.getElementById('bangkok'),sa=document.getElementById('sgalbum');
+  box.classList.remove('wide');
+  if(bk.parentElement.id==='m-body'){document.getElementById('grid').after(bk);bk.hidden=!(document.querySelector('#filters button.on').dataset.f==='外'&&(typeof curCity==='undefined'||curCity==='all'||curCity==='曼谷'));}
+  if(sa.parentElement.id==='m-body'){document.getElementById('subtabs').before(sa);sa.hidden=true;}
+}
+document.getElementById('close').onclick=closeModal;
+modal.onclick=e=>{if(e.target===modal)closeModal()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.getElementById('lb').classList.contains('open'))closeModal()});
+// 表單 → Google 試算表（Google Apps Script 網頁應用程式）
+// 部署後把網址貼在這裡：
+const GAS_URL='https://script.google.com/macros/s/AKfycbwrL59IK45FXscx-LdOpPOAstxSoUHJ4pTbsGAMeDEnNVAxvjW3Q8RvdkiH9gF3G8WP/exec';
+(function(){
+  const f=document.getElementById('form'),ok=document.getElementById('ok'),btn=document.getElementById('f-btn');
+  const say=(t,bad)=>{ok.textContent=t;ok.style.display='block';ok.style.color=bad?'var(--accent)':'var(--sea)';};
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(!f.checkValidity()){say('請填寫名字、正確的 Email 和想說的話',true);f.reportValidity();return;}
+    if(!GAS_URL){say('表單還沒連上試算表（請在程式裡填入 GAS_URL）',true);return;}
+    const data=new FormData(f);data.append('page',location.href);
+    // 只送 application/x-www-form-urlencoded、不加自訂標頭 → 屬於「簡單請求」，瀏覽器不會發 CORS 預檢（OPTIONS），GAS 也就不會報 CORS 錯誤
+    const body=new URLSearchParams(data);
+    btn.disabled=true;btn.textContent='送出中…';
+    try{
+      const r=await fetch(GAS_URL,{method:'POST',body,redirect:'follow'});
+      const j=await r.json();
+      if(j.ok){say('謝謝你的來信！我會盡快回覆你 ♥');f.reset();}
+      else say(j.error||'送出失敗，請稍後再試',true);
+    }catch(err){say('網路有點問題，請稍後再試一次',true);}
+    finally{btn.disabled=false;btn.textContent='送出';}
+  });
+})();
+
+// hero: floating hearts
+(function(){
+  const box=document.getElementById('heroPic');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const marks=['♥','♥','♡','✦','♪'];
+  function heart(x,y){
+    const h=document.createElement('span');h.className='float-heart';
+    h.textContent=marks[Math.floor(Math.random()*marks.length)];
+    const w=box.clientWidth,hh=box.clientHeight;
+    h.style.left=(x??(Math.random()*w*0.9))+'px';
+    h.style.top=(y??(hh*0.2+Math.random()*hh*0.5))+'px';
+    h.style.fontSize=(14+Math.random()*18)+'px';
+    h.style.setProperty('--dx',(Math.random()*80-40)+'px');
+    h.style.setProperty('--r',(Math.random()*60-30)+'deg');
+    box.appendChild(h);setTimeout(()=>h.remove(),3300);
+  }
+  function jump(){
+    box.classList.remove('go');void box.offsetWidth;box.classList.add('go');
+    setTimeout(()=>{for(let i=0;i<6;i++)setTimeout(()=>heart(),i*90)},350);
+  }
+  setTimeout(jump,600);
+  box.addEventListener('mouseenter',jump);
+})();
+
+
+// generic lightbox
+const LB={list:[],idx:0};
+(function(){
+  const lb=document.getElementById('lb'),li=document.getElementById('lbimg'),lc=document.getElementById('lbcap');
+  window.openLB=(list,k)=>{LB.list=list;show(k);};
+  window.LBrefresh=()=>{if(lb.classList.contains('open')&&LB.list){const x=LB.list[LB.idx];const u=PKF[x.src]||PKT[x.src];if(u&&li.src!==u)li.src=u;}};
+  function show(k){LB.idx=(k+LB.list.length)%LB.list.length;const x=LB.list[LB.idx];li.src=PKF[x.src]||PKT[x.src]||x.src;lc.textContent=`${x.cap} · ${LB.idx+1} / ${LB.list.length}`;lb.classList.add('open');}
+  document.getElementById('lbp').onclick=e=>{e.stopPropagation();show(LB.idx-1)};
+  document.getElementById('lbn').onclick=e=>{e.stopPropagation();show(LB.idx+1)};
+  document.getElementById('lbx').onclick=()=>lb.classList.remove('open');
+  lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='ArrowLeft')show(LB.idx-1);if(e.key==='ArrowRight')show(LB.idx+1);if(e.key==='Escape')lb.classList.remove('open');});
+  let sx=null;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX);lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(LB.idx+(dx<0?1:-1));sx=null;});
+})();
+// singapore album
+(function(){
+  const SG=[{"i":7,"cap":"夜晚的濱海灣金沙前合照","r":1.333},{"i":8,"cap":"點燈的濱海灣金沙酒店","r":0.75},{"i":13,"cap":"濱海灣花園・超級樹夜景","r":0.75},{"i":16,"cap":"在超級樹下自拍","r":1.333},{"i":19,"cap":"濱海灣的水舞燈光秀","r":0.75},{"i":18,"cap":"金沙購物中心的雨幕漏斗","r":1.45},{"i":2,"cap":"老巴剎乾杯！","r":0.75},{"i":73,"cap":"老巴剎的維多利亞式鐵架","r":1.333},{"i":3,"cap":"一大盤沙嗲串","r":0.75},{"i":72,"cap":"老巴剎的烤雞攤","r":1.333},{"i":92,"cap":"永平西刀魚丸麵","r":0.75},{"i":171,"cap":"在地小吃・滷鴨飯","r":1.333},{"i":50,"cap":"魚尾獅前的合照","r":1.333},{"i":59,"cap":"濱海灣步道上的兩人","r":1.333},{"i":66,"cap":"草地上和金沙酒店合影","r":0.75},{"i":36,"cap":"層層綠意的空中花園飯店","r":0.75},{"i":144,"cap":"城市裡的綠色大樓","r":1.333},{"i":38,"cap":"層層綠意的 Parkroyal 飯店","r":1.129},{"i":104,"cap":"凱德Spring 的曲線花園","r":0.75},{"i":113,"cap":"大樓間垂落的雨幕瀑布","r":1.673},{"i":122,"cap":"長滿植物的綠色高樓","r":1.333},{"i":135,"cap":"藍色玻璃摩天大樓","r":1.333},{"i":132,"cap":"高樓間的水上花園","r":1.333},{"i":109,"cap":"高樓間落下的雨簾瀑布","r":0.75},{"i":181,"cap":"在瀑布前的合照","r":1.333},{"i":86,"cap":"Palais 的綠色拱窗","r":1.333},{"i":158,"cap":"烏節路 ION 購物中心","r":0.75}];
+  const g=document.getElementById('sggallery');
+  g.innerHTML=SG.map((x,k)=>`<figure data-k="${k}"><img loading="lazy" src="sg/${x.i}.jpg" style="aspect-ratio:1/${x.r}" alt="${x.cap}"><figcaption>${x.cap}</figcaption></figure>`).join('');
+  g.onclick=e=>{const f=e.target.closest('figure');if(f)openLB(SG.map(x=>({src:'sg/'+x.i+'.jpg',cap:x.cap})),+f.dataset.k);};
+})();
+// bangkok gallery
+(function(){
+  const D={"cats":["機場航程","公園湖景","飯店早餐","泰式美食","夜市逛街","超商伴手禮","Vitafoods 展覽","景點散步"],"items":[{"i":3,"c":"公園湖景","r":0.75},{"i":11,"c":"飯店早餐","r":1.333},{"i":12,"c":"飯店早餐","r":1.333},{"i":16,"c":"公園湖景","r":1.333},{"i":20,"c":"公園湖景","r":0.75},{"i":28,"c":"機場航程","r":1.333},{"i":40,"c":"超商伴手禮","r":1.333},{"i":45,"c":"泰式美食","r":0.75},{"i":54,"c":"泰式美食","r":0.75},{"i":55,"c":"Vitafoods 展覽","r":0.75},{"i":65,"c":"泰式美食","r":0.75},{"i":68,"c":"泰式美食","r":1.333},{"i":79,"c":"夜市逛街","r":1.333},{"i":80,"c":"夜市逛街","r":0.75},{"i":83,"c":"夜市逛街","r":0.75},{"i":84,"c":"夜市逛街","r":1.333},{"i":92,"c":"超商伴手禮","r":1.333},{"i":96,"c":"Vitafoods 展覽","r":0.75},{"i":104,"c":"Vitafoods 展覽","r":0.75},{"i":124,"c":"景點散步","r":0.75},{"i":129,"c":"泰式美食","r":1.333},{"i":131,"c":"泰式美食","r":0.75},{"i":133,"c":"泰式美食","r":0.75},{"i":136,"c":"泰式美食","r":0.75},{"i":139,"c":"泰式美食","r":1.333},{"i":191,"c":"景點散步","r":1.333},{"i":196,"c":"景點散步","r":1.333},{"i":201,"c":"景點散步","r":0.75},{"i":213,"c":"泰式美食","r":0.75},{"i":222,"c":"機場航程","r":1.333}]};
+  const icons={"機場航程":"✈","公園湖景":"🌳","飯店早餐":"☕","泰式美食":"🍜","夜市逛街":"🛍","超商伴手禮":"🏪","Vitafoods 展覽":"🎪","景點散步":"📍"};
+  const gf=document.getElementById('gfilters'),g=document.getElementById('gallery');
+  let cur='all',list=[],idx=0;
+  const cats=['all',...D.cats];
+  gf.innerHTML=cats.map(c=>`<button data-c="${c}" class="${c==='all'?'on':''}">${c==='all'?'全部':(icons[c]+' '+c)}<span>${c==='all'?D.items.length:D.items.filter(x=>x.c===c).length}</span></button>`).join('');
+  function render(){
+    list=D.items.filter(x=>cur==='all'||x.c===cur);
+    g.innerHTML=list.map((x,k)=>`<figure data-k="${k}"><img loading="lazy" src="bkk/${x.i}.jpg?v=5" style="aspect-ratio:1/${x.r}" alt="曼谷 ${x.c}"><figcaption>${icons[x.c]} ${x.c}</figcaption></figure>`).join('');
+  }
+  gf.onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;gf.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));render();};
+  g.onclick=e=>{const f=e.target.closest('figure');if(f)openLB(list.map(x=>({src:'bkk/'+x.i+'.jpg',cap:icons[x.c]+' '+x.c})),+f.dataset.k);};
+  render();
+})();
+document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.city==='曼谷'));
+
+// background music, two choices (both synthesized in the browser, no external files):
+//  1) 輕快小旅 — an original light tune
+//  2) 英文老歌 — "My Bonnie Lies over the Ocean" (traditional folk song, public domain), gentle waltz arrangement
+(function(){
+  const btn=document.getElementById('musicBtn'),label=document.getElementById('musicLabel'),menu=document.getElementById('musicMenu');
+  let ctx=null,master=null,timer=null,playing=null,step=0,next=0;
+  const N=n=>440*Math.pow(2,(n-69)/12);
+  function note(t,f,dur,vol,type,cut){
+    const o=ctx.createOscillator(),g=ctx.createGain(),lp=ctx.createBiquadFilter();
+    o.type=type;o.frequency.value=f;lp.type='lowpass';lp.frequency.value=cut||2600;
+    g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    o.connect(lp);lp.connect(g);g.connect(master);o.start(t);o.stop(t+dur+0.05);
+  }
+  function shaker(t){const b=ctx.createBuffer(1,ctx.sampleRate*0.03,ctx.sampleRate),d=b.getChannelData(0);for(let j=0;j<d.length;j++)d[j]=(Math.random()*2-1)*(1-j/d.length);
+    const src=ctx.createBufferSource(),g=ctx.createGain(),hp=ctx.createBiquadFilter();hp.type='highpass';hp.frequency.value=6000;g.gain.value=0.035;src.buffer=b;src.connect(hp);hp.connect(g);g.connect(master);src.start(t);}
+  // --- song 1: original light tune ---
+  const A={S:60/104/2,first:0,prog:[[48,52,55],[43,47,50],[45,48,52],[41,45,48]],
+    mel:[72,null,76,79, 77,76,74,null, 74,null,79,77, 76,74,72,null,
+         72,74,76,null, 77,null,76,74, 72,null,69,72, 71,null,null,null,
+         76,null,79,81, 79,77,76,null, 77,null,74,76, 74,72,71,null,
+         72,74,76,79, 77,76,74,72, 74,null,76,74, 72,null,null,null],
+    play(t,st){const S=this.S,ch=this.prog[Math.floor(st/8)%4],i=st%8;
+      if(i===0||i===4) note(t,N(ch[0]-12+(i===4?7:0)),S*3.5,0.22,'triangle');
+      if(i%2===1) ch.forEach((n,k)=>note(t+k*0.012,N(n+12),S*1.6,0.05,'triangle'));
+      const m=this.mel[st%this.mel.length]; if(m) note(t,N(m),S*1.8,0.11,'sine');
+      if(i%2===0) shaker(t);}};
+  // --- song 2: My Bonnie Lies over the Ocean (3/4, 6 eighths per bar) ---
+  const bars=[[[76,3],[74,1],[72,2]],[[74,3],[72,1],[69,2]],[[67,4],[64,2]],[[null,4],[67,2]],
+              [[76,3],[74,1],[72,2]],[[72,3],[71,1],[72,2]],[[74,6]],[[null,4],[67,2]],
+              [[76,3],[74,1],[72,2]],[[74,3],[72,1],[69,2]],[[67,4],[64,2]],[[null,4],[67,2]],
+              [[69,3],[74,1],[72,2]],[[71,3],[69,1],[71,2]],[[72,6]],[[null,4],[67,2]]];
+  const bm=[];bars.forEach(b=>b.forEach(([n,l])=>{bm.push([n,l]);for(let k=1;k<l;k++)bm.push(null);}));
+  const C=[48,52,55],F=[41,45,48],G7=[43,47,53],D7=[50,54,57],G=[43,47,50];
+  const B={S:60/88/2,first:94,prog:[C,F,C,C, C,D7,G,G7, C,F,C,C, F,G7,C,C],
+    play(t,st){const S=this.S,pos=st%96,i=pos%6,ch=this.prog[Math.floor(pos/6)];
+      // warm piano: deep bass note on beat 1, soft chord on beats 2 and 3
+      if(i===0) piano(t,N(ch[0]-12),0.20,2.2);
+      if(i===2||i===4) ch.forEach((n,k)=>piano(t+k*0.008,N(n),0.045,1.0));
+      // melody in the middle register, calm and singing
+      const m=bm[pos]; if(m&&m[0]) piano(t,N(m[0]-5>60?m[0]:m[0]),0.15,Math.max(1.2,S*m[1]+0.6));}};
+  // simple warm piano voice: a few harmonics with a soft hammer and natural decay
+  function piano(t,f,v,dur){
+    const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.setValueAtTime(Math.min(5000,f*7),t);lp.frequency.exponentialRampToValueAtTime(Math.max(400,f*2),t+dur);
+    const g=ctx.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(v,t+0.006);g.gain.exponentialRampToValueAtTime(v*0.35,t+0.35);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    lp.connect(g);g.connect(master);
+    [[1,1,0],[2,0.4,1.5],[3,0.15,-1],[4,0.08,2]].forEach(([h,a,dt])=>{const o=ctx.createOscillator(),og=ctx.createGain();o.type='sine';o.frequency.value=f*h;o.detune.value=dt;og.gain.value=a;o.connect(og);og.connect(lp);o.start(t);o.stop(t+dur+0.05);});
+  }
+  const SONGS={a:{song:A,name:'輕快小旅'},b:{song:B,name:'英文老歌'},e:{audio:true,name:'Sip Beneath the Canopy'}};
+  function tick(){const sg=SONGS[playing].song;while(next<ctx.currentTime+0.25){sg.play(next,step);next+=sg.S;step++;}}
+  function mark(){menu.querySelectorAll('[data-song]').forEach(x=>x.classList.toggle('on',x.dataset.song===playing));menu.querySelector('[data-stop]').hidden=!playing;}
+  const aud=new Audio('music/canopy.mp3');aud.loop=true;aud.preload='none';
+  async function start(id){
+    try{
+      if(SONGS[id].audio){clearInterval(timer);if(ctx)master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.2);
+        aud.currentTime=playing===id?aud.currentTime:0;aud.volume=0.8;await aud.play();
+        playing=id;btn.classList.add('on');label.textContent=SONGS[id].name;mark();return;}
+      aud.pause();
+      if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=0.0001;master.connect(ctx.destination);}
+      await ctx.resume();clearInterval(timer);
+      master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(0.0001,ctx.currentTime);master.gain.setTargetAtTime(0.55,ctx.currentTime+0.05,0.4);
+      playing=id;step=SONGS[id].song.first;next=ctx.currentTime+0.1;timer=setInterval(tick,60);
+      btn.classList.add('on');label.textContent=SONGS[id].name;mark();
+    }catch(e){label.textContent='無法播放';}
+  }
+  function stop(){
+    aud.pause();if(!ctx){playing=null;btn.classList.remove('on');label.textContent='播放音樂';mark();return;}master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.25);
+    clearInterval(timer);playing=null;btn.classList.remove('on');label.textContent='播放音樂';mark();
+  }
+  btn.addEventListener('click',e=>{e.stopPropagation();if(!playing){start('e');menu.hidden=true;}else menu.hidden=!menu.hidden;});
+  menu.addEventListener('click',e=>{e.stopPropagation();if(e.target.closest('.mm-yt')){if(playing)stop();menu.hidden=true;return;}const x=e.target.closest('button');if(!x)return;
+    if(x.dataset.stop!==undefined)stop();else start(x.dataset.song);menu.hidden=true;});
+  document.addEventListener('click',()=>{menu.hidden=true;});
+})();
+</script>
+<script>
+(function(){const box=document.getElementById('vidBox'),v=document.getElementById('vidEl');
+  document.getElementById('vidOpen').onclick=()=>{box.hidden=false;const mb=document.getElementById('musicBtn');if(mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();v.play().catch(()=>{});};
+  const close=()=>{v.pause();box.hidden=true;};
+  document.getElementById('vidClose').onclick=close;box.onclick=e=>{if(e.target===box)close();};
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close();});})();
+</script>
+<script>
+(function(){const b=document.getElementById('themeBtn'),r=document.documentElement,mt=document.querySelector('meta[name="theme-color"]');
+  const T={light:{next:'dark',icon:'🌿',label:'切換莫蘭迪綠配色',meta:'#fbf8f1'},
+           dark:{next:'blue',icon:'💧',label:'切換莫蘭迪淺藍配色',meta:'#dfe6dc'},
+           blue:{next:'light',icon:'☀️',label:'切換米白配色',meta:'#dce4ec'}};
+  const cur=()=>T[r.getAttribute('data-theme')]?r.getAttribute('data-theme'):'light';
+  function paint(){const c=T[cur()];b.textContent=c.icon;b.setAttribute('aria-label',c.label);b.title=c.label;if(mt)mt.setAttribute('content',c.meta);}
+  b.addEventListener('click',()=>{const t=T[cur()].next;r.setAttribute('data-theme',t);try{localStorage.setItem('xl-theme',t)}catch(e){}paint();});
+  paint();})();
+</script>
+<script>
+(function(){const nav=document.querySelector('nav');const on=()=>nav.classList.toggle('scrolled',scrollY>8);on();addEventListener('scroll',on,{passive:true});
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.card,.sec-head,.quote,.list,.about>*,form').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(el.classList.contains('card')?(i%3)*80:0)+'ms';io.observe(el);});
+})();
+</script>
+</body>
+</html>
