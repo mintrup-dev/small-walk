@@ -997,7 +997,7 @@ document.documentElement.setAttribute('data-theme',t);})();
 
 <button class="music-btn" id="musicBtn" aria-label="播放音樂"><span class="note">♪</span><span id="musicLabel">播放音樂</span></button>
 <div class="vid-box" id="vidBox" hidden><div class="vid-inner"><button type="button" class="vid-x" id="vidClose" aria-label="關閉">×</button><video id="vidEl" src="video/xiaolu.mp4" poster="video/poster.jpg" controls playsinline preload="none"></video><p>小旅・2020 — 2026 旅行回顧</p></div></div>
-<div class="music-menu" id="musicMenu" hidden><div class="mm-h">換一首背景音樂</div><button type="button" data-song="e">🌴 Sip Beneath the Canopy<small>minda 的原創歌</small></button><button type="button" data-song="b">🎻 英文老歌<small>My Bonnie Lies over the Ocean・鋼琴版</small></button><button type="button" data-song="a">🎵 輕快小旅<small>原創輕快小調</small></button><button type="button" data-stop hidden class="mm-stop">■ 停止播放</button></div>
+<div class="music-menu" id="musicMenu" hidden><div class="mm-h">選一首背景音樂</div><button type="button" data-song="e">🌴 綠蔭樹下喝咖啡<small>第 1 首・Sip Beneath the Canopy</small></button><button type="button" data-song="m">🌙 大理石上的影<small>第 2 首・Shadows on Marble</small></button><button type="button" data-stop hidden class="mm-stop">■ 停止播放</button></div>
 
 <div class="lb" id="lb">
   <button class="x" id="lbx" aria-label="關閉">×</button>
@@ -1259,14 +1259,14 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
     lp.connect(g);g.connect(master);
     [[1,1,0],[2,0.4,1.5],[3,0.15,-1],[4,0.08,2]].forEach(([h,a,dt])=>{const o=ctx.createOscillator(),og=ctx.createGain();o.type='sine';o.frequency.value=f*h;o.detune.value=dt;og.gain.value=a;o.connect(og);og.connect(lp);o.start(t);o.stop(t+dur+0.05);});
   }
-  const SONGS={a:{song:A,name:'輕快小旅'},b:{song:B,name:'英文老歌'},e:{audio:true,name:'Sip Beneath the Canopy'}};
+  const SONGS={a:{song:A,name:'輕快小旅'},b:{song:B,name:'英文老歌'},e:{audio:'music/canopy.mp3',name:'綠蔭樹下喝咖啡'},m:{audio:'music/marble.mp3',name:'大理石上的影'}};
   function tick(){const sg=SONGS[playing].song;while(next<ctx.currentTime+0.25){sg.play(next,step);next+=sg.S;step++;}}
   function mark(){menu.querySelectorAll('[data-song]').forEach(x=>x.classList.toggle('on',x.dataset.song===playing));menu.querySelector('[data-stop]').hidden=!playing;}
-  const aud=new Audio('music/canopy.mp3');aud.loop=true;aud.preload='none';
+  const aud=new Audio();aud.loop=true;aud.preload='none';
   async function start(id){
     try{
       if(SONGS[id].audio){clearInterval(timer);if(ctx)master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.2);
-        aud.currentTime=playing===id?aud.currentTime:0;aud.volume=0.8;await aud.play();
+        if(playing!==id||!aud.getAttribute('src'))aud.src=SONGS[id].audio;aud.volume=0.8;await aud.play();
         playing=id;btn.classList.add('on');label.textContent=SONGS[id].name;mark();return;}
       aud.pause();
       if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=0.0001;master.connect(ctx.destination);}
@@ -1280,7 +1280,7 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
     aud.pause();if(!ctx){playing=null;btn.classList.remove('on');label.textContent='播放音樂';mark();return;}master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.25);
     clearInterval(timer);playing=null;btn.classList.remove('on');label.textContent='播放音樂';mark();
   }
-  btn.addEventListener('click',e=>{e.stopPropagation();if(!playing){start('e');menu.hidden=true;}else menu.hidden=!menu.hidden;});
+  btn.addEventListener('click',e=>{e.stopPropagation();menu.hidden=!menu.hidden;});
   menu.addEventListener('click',e=>{e.stopPropagation();if(e.target.closest('.mm-yt')){if(playing)stop();menu.hidden=true;return;}const x=e.target.closest('button');if(!x)return;
     if(x.dataset.stop!==undefined)stop();else start(x.dataset.song);menu.hidden=true;});
   document.addEventListener('click',()=>{menu.hidden=true;});
