@@ -1,0 +1,16 @@
+/* 小旅・耶誕綠配色（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
+   過完節要改回米白：刪掉這個檔案，以及 index.html 裡 <link href="xmas.css"> 那一行就好。 */
+html[data-theme="light"]{
+  --paper:#1e3a2b; --paper-2:#183224; --ink:#f5efe1; --muted:#c8cdb9; --line:rgba(245,239,225,.18);
+  --accent:#d8b46a; --sea:#c9a45e; --on-sea:#1a3125; --soft:#b7c2ad;
+  --card:#24432f; --card2:#21402d; --navbg:rgba(24,50,36,.93); --chip:#2f4d39; --hover:#2a4834;
+  --gold:#d8b46a; --gold-text:#e3c47f;
+}
+html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,#28503a 0%,transparent 70%),var(--paper)}
+html[data-theme="light"] .xl path{stroke:rgba(235,220,170,.55)}
+html[data-theme="light"] ::selection{background:rgba(216,180,106,.35)}
+html[data-theme="light"] .music-btn.on,html[data-theme="light"] .music-btn.on .note,
+html[data-theme="light"] .music-menu button.on,html[data-theme="light"] .filters button.on,
+html[data-theme="light"] .subtabs button.on{color:#1a3125}
+html[data-theme="light"] .music-menu button.on small{color:#2b4535}
+html[data-theme="light"] .modal{background:rgba(10,22,15,.6)}
