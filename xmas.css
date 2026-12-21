@@ -14,3 +14,13 @@ html[data-theme="light"] .music-menu button.on,html[data-theme="light"] .filters
 html[data-theme="light"] .subtabs button.on{color:#1a3125}
 html[data-theme="light"] .music-menu button.on small{color:#2b4535}
 html[data-theme="light"] .modal{background:rgba(10,22,15,.6)}
+
+/* 底色在深綠和淺綠之間慢慢輪換（一輪約 20 秒）。不想輪換：刪掉這一段就好。 */
+@property --paper{syntax:'<color>';inherits:true;initial-value:#1e3a2b}
+@property --paper-2{syntax:'<color>';inherits:true;initial-value:#183224}
+@keyframes xmas-breathe{
+  0%,100%{--paper:#1e3a2b;--paper-2:#183224}
+  50%{--paper:#3a6a4e;--paper-2:#31603f}
+}
+html[data-theme="light"]{animation:xmas-breathe 20s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){html[data-theme="light"]{animation:none}}
