@@ -1,44 +1,29 @@
-/* 小旅・耶誕莫蘭迪綠配色（12/21 從松綠改成莫蘭迪灰綠）（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
+/* 小旅・耶誕莫蘭迪淺綠配色（12/21：松綠 → 莫蘭迪灰綠 → 莫蘭迪淺綠）（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
    過完節要改回米白：刪掉這個檔案，以及 index.html 裡 <link href="xmas.css"> 那一行就好。 */
 html[data-theme="light"]{
-  --paper:#46574b; --paper-2:#3f4f44; --ink:#f5efe1; --muted:#dde0d2; --line:rgba(245,239,225,.22);
-  --accent:#e2c98e; --sea:#d9c088; --on-sea:#2f3a33; --soft:#cdd5c6;
-  --card:#52645a; --card2:#4d5f54; --navbg:rgba(64,80,69,.93); --chip:#5a6c60; --hover:#566a5d;
-  --gold:#e2c98e; --gold-text:#ecd59c;
+  --paper:#dfe6dc; --paper-2:#d3ddd0; --ink:#2f3a33; --muted:#56625a; --line:#bdcabd;
+  --accent:#b06d58; --sea:#4e6e60; --on-sea:#fff; --soft:#76827a;
+  --card:#ecf1e9; --card2:#e6ece3; --navbg:rgba(223,230,220,.93); --chip:#ead9cf; --hover:#d6e1d3;
+  --gold:#a88b5c; --gold-text:#7d5f33;
 }
-html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,#5b6e60 0%,transparent 70%),var(--paper)}
-html[data-theme="light"] .xl path{stroke:rgba(235,220,170,.55)}
-html[data-theme="light"] ::selection{background:rgba(216,180,106,.35)}
-html[data-theme="light"] .music-btn.on,html[data-theme="light"] .music-btn.on .note,
-html[data-theme="light"] .music-menu button.on,html[data-theme="light"] .filters button.on,
-html[data-theme="light"] .subtabs button.on{color:#1a3125}
-html[data-theme="light"] .music-menu button.on small{color:#2b4535}
-html[data-theme="light"] .modal{background:rgba(10,22,15,.6)}
+html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,#eaf0e6 0%,transparent 70%),var(--paper)}
+html[data-theme="light"] .xl path{stroke:rgba(70,60,45,.45)}
+html[data-theme="light"] .music-btn.on,html[data-theme="light"] .subtabs button.on,html[data-theme="light"] .music-menu button.on{color:var(--on-sea)}
+html[data-theme="light"] .music-menu button.on small{color:#e3ece6}
+html[data-theme="light"] .modal{background:rgba(47,58,51,.5)}
+html[data-theme="light"] .stamp{box-shadow:0 18px 40px -22px rgba(30,45,36,.5)}
 
-/* 底色在深綠和淺綠之間慢慢輪換（一輪約 20 秒）。不想輪換：刪掉這一段就好。 */
-@property --paper{syntax:'<color>';inherits:true;initial-value:#46574b}
-@property --paper-2{syntax:'<color>';inherits:true;initial-value:#3f4f44}
+/* 底色在淡綠範圍裡微微變化（一輪約 24 秒，不會變深）。不想變化：刪掉這一段就好。 */
+@property --paper{syntax:'<color>';inherits:true;initial-value:#dfe6dc}
+@property --paper-2{syntax:'<color>';inherits:true;initial-value:#d3ddd0}
 @keyframes xmas-breathe{
-  0%,100%{--paper:#46574b;--paper-2:#3f4f44}
-  50%{--paper:#5d7062;--paper-2:#55685a}
+  0%,100%{--paper:#dfe6dc;--paper-2:#d3ddd0}
+  50%{--paper:#d5dfd1;--paper-2:#cad6c6}
 }
-html[data-theme="light"]{animation:xmas-breathe 20s ease-in-out infinite}
+html[data-theme="light"]{animation:xmas-breathe 24s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){html[data-theme="light"]{animation:none}}
 
-/* 「關於小旅」的大頭插畫：綠底時放進米白圓框＋金色細邊，白色貼紙邊才不突兀。
-   換回米白配色時這段不生效，插畫照原樣。不想要圓框：刪掉這一段就好。 */
-html[data-theme="light"] .avatar{
-  box-sizing:border-box; border-radius:50%; padding:10px;
-  background:#f5efe1; border:2px solid #d8b46a;
-  box-shadow:0 0 0 5px rgba(216,180,106,.18), 0 14px 28px -14px rgba(0,0,0,.45);
-  filter:none;
-}
-
-/* 首頁 LINE 加好友按鈕在綠底時用淺一點的莫蘭迪綠，比較看得清楚 */
-html[data-theme="light"] .line-add{color:#e6ecdf;border-color:rgba(230,236,223,.6);background:rgba(230,236,223,.1)}
-html[data-theme="light"] .line-add:hover{background:#9fb39b;border-color:#9fb39b;color:#1a3125}
-
-/* 寫信表單：輸入框用米白底深色字，打的字和提示字都看得清楚 */
-html[data-theme="light"] input,html[data-theme="light"] textarea{background:#f5efe1;color:#2f3a33;border:1px solid rgba(245,239,225,.5);border-radius:6px;padding:12px 14px}
-html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder{color:#6b766d;opacity:1}
-html[data-theme="light"] input:focus,html[data-theme="light"] textarea:focus{border-color:#e2c98e;box-shadow:0 0 0 2px rgba(226,201,142,.45)}
+/* 寫信表單：輸入框用近白底深色字，打的字和提示字都看得清楚 */
+html[data-theme="light"] input,html[data-theme="light"] textarea{background:#f7f9f4;color:#2f3a33;border:1px solid #bdcabd;border-radius:6px;padding:12px 14px}
+html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder{color:#66716a;opacity:1}
+html[data-theme="light"] input:focus,html[data-theme="light"] textarea:focus{border-color:#4e6e60;box-shadow:0 0 0 2px rgba(78,110,96,.25)}

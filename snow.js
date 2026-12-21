@@ -27,7 +27,7 @@
       if(f.y>H+10||f.x<-10||f.x>W+10){flakes[i]=make(false);continue;}
       ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.2832);
       ctx.fillStyle='rgba(255,255,255,'+f.a+')';ctx.fill();
-      ctx.lineWidth=0.8;ctx.strokeStyle='rgba(150,165,185,'+(f.a*0.45)+')';ctx.stroke();
+      ctx.lineWidth=0.9;ctx.strokeStyle='rgba(95,120,105,'+(f.a*0.75)+')';ctx.stroke();
     }
   }
   addEventListener('resize',size);
