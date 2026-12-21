@@ -33,3 +33,7 @@ html[data-theme="light"] .avatar{
   box-shadow:0 0 0 5px rgba(216,180,106,.18), 0 14px 28px -14px rgba(0,0,0,.45);
   filter:none;
 }
+
+/* 首頁 LINE 加好友按鈕在綠底時用亮一點的綠，比較看得清楚 */
+html[data-theme="light"] .line-add{color:#7be3a6;border-color:rgba(123,227,166,.6);background:rgba(123,227,166,.08)}
+html[data-theme="light"] .line-add:hover{background:#06c755;border-color:#06c755;color:#fff}
