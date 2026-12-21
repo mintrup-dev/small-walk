@@ -7,15 +7,15 @@
   document.body.appendChild(cv);
   var ctx=cv.getContext('2d'),W=0,H=0,dpr=1,flakes=[],last=0,raf=0;
   function make(top){
-    var r=1.2+Math.random()*2.8;
+    var r=0.7+Math.random()*1.5;
     return {x:Math.random()*W,y:top?Math.random()*H:-10,r:r,
-      vy:0.25+r*0.18+Math.random()*0.25,sway:0.4+Math.random()*0.8,
+      vy:0.18+r*0.14+Math.random()*0.18,sway:0.3+Math.random()*0.6,
       ph:Math.random()*6.28,sp:0.006+Math.random()*0.01,a:0.55+Math.random()*0.4};
   }
   function size(){
     dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
     cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
-    var n=Math.round(Math.min(80,Math.max(28,W/16)));
+    var n=Math.round(Math.min(40,Math.max(14,W/32)));
     while(flakes.length<n)flakes.push(make(true));flakes.length=n;
   }
   function draw(t){
