@@ -34,6 +34,6 @@ html[data-theme="light"] .avatar{
   filter:none;
 }
 
-/* 首頁 LINE 加好友按鈕在綠底時用亮一點的綠，比較看得清楚 */
-html[data-theme="light"] .line-add{color:#7be3a6;border-color:rgba(123,227,166,.6);background:rgba(123,227,166,.08)}
-html[data-theme="light"] .line-add:hover{background:#06c755;border-color:#06c755;color:#fff}
+/* 首頁 LINE 加好友按鈕在綠底時用淺一點的莫蘭迪綠，比較看得清楚 */
+html[data-theme="light"] .line-add{color:#c3d1bd;border-color:rgba(195,209,189,.6);background:rgba(195,209,189,.1)}
+html[data-theme="light"] .line-add:hover{background:#9fb39b;border-color:#9fb39b;color:#1a3125}
