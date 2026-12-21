@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# 上線後加入：Sitemap: https://你的網域/sitemap.xml
+Sitemap: https://mintrup-dev.github.io/small-walk/sitemap.xml
