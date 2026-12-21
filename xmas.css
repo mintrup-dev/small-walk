@@ -1,29 +1,58 @@
-/* 小旅・耶誕莫蘭迪淺綠配色（12/21：松綠 → 莫蘭迪灰綠 → 莫蘭迪淺綠）（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
-   過完節要改回米白：刪掉這個檔案，以及 index.html 裡 <link href="xmas.css"> 那一行就好。 */
-html[data-theme="light"]{
-  --paper:#dfe6dc; --paper-2:#d3ddd0; --ink:#2f3a33; --muted:#56625a; --line:#bdcabd;
-  --accent:#b06d58; --sea:#4e6e60; --on-sea:#fff; --soft:#76827a;
-  --card:#ecf1e9; --card2:#e6ece3; --navbg:rgba(223,230,220,.93); --chip:#ead9cf; --hover:#d6e1d3;
-  --gold:#a88b5c; --gold-text:#7d5f33;
-}
-html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,#eaf0e6 0%,transparent 70%),var(--paper)}
-html[data-theme="light"] .xl path{stroke:rgba(70,60,45,.45)}
-html[data-theme="light"] .music-btn.on,html[data-theme="light"] .subtabs button.on,html[data-theme="light"] .music-menu button.on{color:var(--on-sea)}
-html[data-theme="light"] .music-menu button.on small{color:#e3ece6}
-html[data-theme="light"] .modal{background:rgba(47,58,51,.5)}
-html[data-theme="light"] .stamp{box-shadow:0 18px 40px -22px rgba(30,45,36,.5)}
-
-/* 底色在淡綠範圍裡微微變化（一輪約 24 秒，不會變深）。不想變化：刪掉這一段就好。 */
+/* 小旅・耶誕莫蘭迪綠配色（12/21：底色在莫蘭迪淺綠和深綠之間慢慢來回漸變）（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
+   過完節要改回米白：刪掉這個檔案，以及 index.html 裡 <link href="xmas.css"> 那一行就好。
+   一輪 36 秒：淺綠停約 11 秒 → 7 秒漸變到深綠 → 深綠停約 11 秒 → 7 秒漸變回淺綠。
+   字的顏色在漸變到一半時換成相反色（淺底深字、深底淺字），任何時候字都看得到。 */
 @property --paper{syntax:'<color>';inherits:true;initial-value:#dfe6dc}
 @property --paper-2{syntax:'<color>';inherits:true;initial-value:#d3ddd0}
-@keyframes xmas-breathe{
-  0%,100%{--paper:#dfe6dc;--paper-2:#d3ddd0}
-  50%{--paper:#d5dfd1;--paper-2:#cad6c6}
+@property --card{syntax:'<color>';inherits:true;initial-value:#ecf1e9}
+@property --card2{syntax:'<color>';inherits:true;initial-value:#e6ece3}
+@property --navbg{syntax:'<color>';inherits:true;initial-value:rgba(223,230,220,.93)}
+@property --chip{syntax:'<color>';inherits:true;initial-value:#ead9cf}
+@property --hover{syntax:'<color>';inherits:true;initial-value:#d6e1d3}
+@property --xm-glow{syntax:'<color>';inherits:true;initial-value:#eaf0e6}
+@property --xm-avbg{syntax:'<color>';inherits:true;initial-value:rgba(245,239,225,0)}
+@property --xm-avbd{syntax:'<color>';inherits:true;initial-value:rgba(168,139,92,0)}
+@property --ink{syntax:'<color>';inherits:true;initial-value:#2f3a33}
+@property --muted{syntax:'<color>';inherits:true;initial-value:#56625a}
+@property --line{syntax:'<color>';inherits:true;initial-value:#bdcabd}
+@property --accent{syntax:'<color>';inherits:true;initial-value:#b06d58}
+@property --sea{syntax:'<color>';inherits:true;initial-value:#4e6e60}
+@property --on-sea{syntax:'<color>';inherits:true;initial-value:#ffffff}
+@property --soft{syntax:'<color>';inherits:true;initial-value:#76827a}
+@property --gold{syntax:'<color>';inherits:true;initial-value:#a88b5c}
+@property --gold-text{syntax:'<color>';inherits:true;initial-value:#7d5f33}
+@property --xm-wire{syntax:'<color>';inherits:true;initial-value:rgba(70,60,45,.45)}
+@property --xm-linec{syntax:'<color>';inherits:true;initial-value:#6f8670}
+html[data-theme="light"]{
+  --paper:#dfe6dc;--paper-2:#d3ddd0;--card:#ecf1e9;--card2:#e6ece3;--navbg:rgba(223,230,220,.93);--chip:#ead9cf;--hover:#d6e1d3;--xm-glow:#eaf0e6;--xm-avbg:rgba(245,239,225,0);--xm-avbd:rgba(168,139,92,0);
+  --ink:#2f3a33;--muted:#56625a;--line:#bdcabd;--accent:#b06d58;--sea:#4e6e60;--on-sea:#ffffff;--soft:#76827a;--gold:#a88b5c;--gold-text:#7d5f33;--xm-wire:rgba(70,60,45,.45);--xm-linec:#6f8670;
+  animation:xm-bg 36s infinite, xm-tx 36s linear infinite;
 }
-html[data-theme="light"]{animation:xmas-breathe 24s ease-in-out infinite}
+@keyframes xm-bg{
+  0%,30%{--paper:#dfe6dc;--paper-2:#d3ddd0;--card:#ecf1e9;--card2:#e6ece3;--navbg:rgba(223,230,220,.93);--chip:#ead9cf;--hover:#d6e1d3;--xm-glow:#eaf0e6;--xm-avbg:rgba(245,239,225,0);--xm-avbd:rgba(168,139,92,0);animation-timing-function:ease-in-out}
+  50%,80%{--paper:#46574b;--paper-2:#3f4f44;--card:#52645a;--card2:#4d5f54;--navbg:rgba(64,80,69,.93);--chip:#5a6c60;--hover:#566a5d;--xm-glow:#5b6e60;--xm-avbg:rgba(245,239,225,1);--xm-avbd:rgba(216,180,106,1);animation-timing-function:ease-in-out}
+  100%{--paper:#dfe6dc;--paper-2:#d3ddd0;--card:#ecf1e9;--card2:#e6ece3;--navbg:rgba(223,230,220,.93);--chip:#ead9cf;--hover:#d6e1d3;--xm-glow:#eaf0e6;--xm-avbg:rgba(245,239,225,0);--xm-avbd:rgba(168,139,92,0)}
+}
+@keyframes xm-tx{
+  0%,41.9%{--ink:#2f3a33;--muted:#56625a;--line:#bdcabd;--accent:#b06d58;--sea:#4e6e60;--on-sea:#ffffff;--soft:#76827a;--gold:#a88b5c;--gold-text:#7d5f33;--xm-wire:rgba(70,60,45,.45);--xm-linec:#6f8670}
+  42%,91.9%{--ink:#f5efe1;--muted:#dde0d2;--line:rgba(245,239,225,.22);--accent:#e2c98e;--sea:#d9c088;--on-sea:#2f3a33;--soft:#cdd5c6;--gold:#e2c98e;--gold-text:#ecd59c;--xm-wire:rgba(235,220,170,.55);--xm-linec:#e6ecdf}
+  92%,100%{--ink:#2f3a33;--muted:#56625a;--line:#bdcabd;--accent:#b06d58;--sea:#4e6e60;--on-sea:#ffffff;--soft:#76827a;--gold:#a88b5c;--gold-text:#7d5f33;--xm-wire:rgba(70,60,45,.45);--xm-linec:#6f8670}
+}
 @media (prefers-reduced-motion: reduce){html[data-theme="light"]{animation:none}}
+html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,var(--xm-glow) 0%,transparent 70%),var(--paper)}
+html[data-theme="light"] .xl path{stroke:var(--xm-wire)}
+html[data-theme="light"] .music-btn.on,html[data-theme="light"] .subtabs button.on,html[data-theme="light"] .music-menu button.on,html[data-theme="light"] .filters button.on{color:var(--on-sea)}
+html[data-theme="light"] .modal{background:rgba(40,52,44,.55)}
+html[data-theme="light"] .stamp{box-shadow:0 18px 40px -22px rgba(20,30,24,.5)}
 
-/* 寫信表單：輸入框用近白底深色字，打的字和提示字都看得清楚 */
+/* 「關於小旅」大頭插畫：深綠時慢慢出現米白圓框＋金邊，淺綠時圓框淡掉 */
+html[data-theme="light"] .avatar{box-sizing:border-box;border-radius:50%;padding:10px;background:var(--xm-avbg);border:2px solid var(--xm-avbd);filter:none}
+
+/* 首頁 LINE 加好友按鈕：跟著字的顏色換 */
+html[data-theme="light"] .line-add{color:var(--xm-linec);border-color:var(--xm-linec);background:transparent}
+html[data-theme="light"] .line-add:hover{background:#7f9580;border-color:#7f9580;color:#fff}
+
+/* 寫信表單：輸入框固定近白底深色字 */
 html[data-theme="light"] input,html[data-theme="light"] textarea{background:#f7f9f4;color:#2f3a33;border:1px solid #bdcabd;border-radius:6px;padding:12px 14px}
 html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder{color:#66716a;opacity:1}
 html[data-theme="light"] input:focus,html[data-theme="light"] textarea:focus{border-color:#4e6e60;box-shadow:0 0 0 2px rgba(78,110,96,.25)}
