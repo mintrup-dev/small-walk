@@ -24,3 +24,12 @@ html[data-theme="light"] .modal{background:rgba(10,22,15,.6)}
 }
 html[data-theme="light"]{animation:xmas-breathe 20s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){html[data-theme="light"]{animation:none}}
+
+/* 「關於小旅」的大頭插畫：綠底時放進米白圓框＋金色細邊，白色貼紙邊才不突兀。
+   換回米白配色時這段不生效，插畫照原樣。不想要圓框：刪掉這一段就好。 */
+html[data-theme="light"] .avatar{
+  box-sizing:border-box; border-radius:50%; padding:10px;
+  background:#f5efe1; border:2px solid #d8b46a;
+  box-shadow:0 0 0 5px rgba(216,180,106,.18), 0 14px 28px -14px rgba(0,0,0,.45);
+  filter:none;
+}
