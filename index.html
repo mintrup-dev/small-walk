@@ -1078,7 +1078,9 @@ const grid=document.getElementById('grid');
 stories.forEach((s,i)=>{
   const el=document.createElement('article');
   el.className='card';el.dataset.t=s.t;if(s.city)el.dataset.city=s.city;
-  el.innerHTML=`<div class="pic"${s.full?` style="aspect-ratio:${s.full}"`:''}>${s.img?`${s.link?`<a href="${s.link}" target="_blank" rel="noopener" class="piclink" data-label="${s.linkLabel!=null?s.linkLabel:'看 FB 照片 →'}" title="${s.linkLabel?'看插畫大圖':'到 Facebook 看照片'}">`:''}<img src="${s.img}" alt="${s.title}" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">${s.link?'</a>':''}`:`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${scenes[s.t](...s.c)}</svg>`}</div>
+  /* 封面是大圖連結的，點了直接打開旅記，不跳大圖（2026-12-21） */
+  const lk=s.link&&!/\.(jpe?g|png|webp)(\?|$)/i.test(s.link);
+  el.innerHTML=`<div class="pic"${s.full?` style="aspect-ratio:${s.full}"`:''}>${s.img?`${lk?`<a href="${s.link}" target="_blank" rel="noopener" class="piclink" data-label="${s.linkLabel!=null?s.linkLabel:'看 FB 照片 →'}" title="${s.linkLabel?'看插畫大圖':'到 Facebook 看照片'}">`:''}<img src="${s.img}" alt="${s.title}" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">${lk?'</a>':''}`:`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${scenes[s.t](...s.c)}</svg>`}</div>
   <div class="body"><div class="meta">${s.place} · ${s.date}</div><h3>${s.title}</h3><p>${s.sum}</p></div>`;
   el.onclick=e=>{if(e.target.closest('a'))return;openModal(s)};
   grid.appendChild(el);
