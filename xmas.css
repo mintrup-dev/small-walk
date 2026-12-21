@@ -1,6 +1,6 @@
 /* 小旅・耶誕莫蘭迪綠配色（12/21：底色在莫蘭迪淺綠和深綠之間慢慢來回漸變）（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
    過完節要改回米白：刪掉這個檔案，以及 index.html 裡 <link href="xmas.css"> 那一行就好。
-   一輪 36 秒：淺綠停約 11 秒 → 7 秒漸變到深綠 → 深綠停約 11 秒 → 7 秒漸變回淺綠。
+   一輪 12 秒：淺綠停約 3.6 秒 → 2.4 秒漸變到深綠 → 深綠停約 3.6 秒 → 2.4 秒漸變回淺綠。
    字的顏色在漸變到一半時換成相反色（淺底深字、深底淺字），任何時候字都看得到。 */
 @property --paper{syntax:'<color>';inherits:true;initial-value:#dfe6dc}
 @property --paper-2{syntax:'<color>';inherits:true;initial-value:#d3ddd0}
@@ -26,7 +26,7 @@
 html[data-theme="light"]{
   --paper:#dfe6dc;--paper-2:#d3ddd0;--card:#ecf1e9;--card2:#e6ece3;--navbg:rgba(223,230,220,.93);--chip:#ead9cf;--hover:#d6e1d3;--xm-glow:#eaf0e6;--xm-avbg:rgba(245,239,225,0);--xm-avbd:rgba(168,139,92,0);
   --ink:#2f3a33;--muted:#56625a;--line:#bdcabd;--accent:#b06d58;--sea:#4e6e60;--on-sea:#ffffff;--soft:#76827a;--gold:#a88b5c;--gold-text:#7d5f33;--xm-wire:rgba(70,60,45,.45);--xm-linec:#6f8670;
-  animation:xm-bg 36s infinite, xm-tx 36s linear infinite;
+  animation:xm-bg 12s infinite, xm-tx 12s linear infinite;
 }
 @keyframes xm-bg{
   0%,30%{--paper:#dfe6dc;--paper-2:#d3ddd0;--card:#ecf1e9;--card2:#e6ece3;--navbg:rgba(223,230,220,.93);--chip:#ead9cf;--hover:#d6e1d3;--xm-glow:#eaf0e6;--xm-avbg:rgba(245,239,225,0);--xm-avbd:rgba(168,139,92,0);animation-timing-function:ease-in-out}
