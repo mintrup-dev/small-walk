@@ -1,12 +1,12 @@
-/* 小旅・耶誕綠配色（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
+/* 小旅・耶誕莫蘭迪綠配色（12/21 從松綠改成莫蘭迪灰綠）（只在預設的米白配色時生效；按 🌿 換成其他配色不受影響）。
    過完節要改回米白：刪掉這個檔案，以及 index.html 裡 <link href="xmas.css"> 那一行就好。 */
 html[data-theme="light"]{
-  --paper:#1e3a2b; --paper-2:#183224; --ink:#f5efe1; --muted:#c8cdb9; --line:rgba(245,239,225,.18);
-  --accent:#d8b46a; --sea:#c9a45e; --on-sea:#1a3125; --soft:#b7c2ad;
-  --card:#24432f; --card2:#21402d; --navbg:rgba(24,50,36,.93); --chip:#2f4d39; --hover:#2a4834;
-  --gold:#d8b46a; --gold-text:#e3c47f;
+  --paper:#46574b; --paper-2:#3f4f44; --ink:#f5efe1; --muted:#dde0d2; --line:rgba(245,239,225,.22);
+  --accent:#e2c98e; --sea:#d9c088; --on-sea:#2f3a33; --soft:#cdd5c6;
+  --card:#52645a; --card2:#4d5f54; --navbg:rgba(64,80,69,.93); --chip:#5a6c60; --hover:#566a5d;
+  --gold:#e2c98e; --gold-text:#ecd59c;
 }
-html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,#28503a 0%,transparent 70%),var(--paper)}
+html[data-theme="light"] body{background:radial-gradient(1200px 600px at 50% -10%,#5b6e60 0%,transparent 70%),var(--paper)}
 html[data-theme="light"] .xl path{stroke:rgba(235,220,170,.55)}
 html[data-theme="light"] ::selection{background:rgba(216,180,106,.35)}
 html[data-theme="light"] .music-btn.on,html[data-theme="light"] .music-btn.on .note,
@@ -16,11 +16,11 @@ html[data-theme="light"] .music-menu button.on small{color:#2b4535}
 html[data-theme="light"] .modal{background:rgba(10,22,15,.6)}
 
 /* 底色在深綠和淺綠之間慢慢輪換（一輪約 20 秒）。不想輪換：刪掉這一段就好。 */
-@property --paper{syntax:'<color>';inherits:true;initial-value:#1e3a2b}
-@property --paper-2{syntax:'<color>';inherits:true;initial-value:#183224}
+@property --paper{syntax:'<color>';inherits:true;initial-value:#46574b}
+@property --paper-2{syntax:'<color>';inherits:true;initial-value:#3f4f44}
 @keyframes xmas-breathe{
-  0%,100%{--paper:#1e3a2b;--paper-2:#183224}
-  50%{--paper:#3a6a4e;--paper-2:#31603f}
+  0%,100%{--paper:#46574b;--paper-2:#3f4f44}
+  50%{--paper:#5d7062;--paper-2:#55685a}
 }
 html[data-theme="light"]{animation:xmas-breathe 20s ease-in-out infinite}
 @media (prefers-reduced-motion: reduce){html[data-theme="light"]{animation:none}}
@@ -35,5 +35,10 @@ html[data-theme="light"] .avatar{
 }
 
 /* 首頁 LINE 加好友按鈕在綠底時用淺一點的莫蘭迪綠，比較看得清楚 */
-html[data-theme="light"] .line-add{color:#c3d1bd;border-color:rgba(195,209,189,.6);background:rgba(195,209,189,.1)}
+html[data-theme="light"] .line-add{color:#e6ecdf;border-color:rgba(230,236,223,.6);background:rgba(230,236,223,.1)}
 html[data-theme="light"] .line-add:hover{background:#9fb39b;border-color:#9fb39b;color:#1a3125}
+
+/* 寫信表單：輸入框用米白底深色字，打的字和提示字都看得清楚 */
+html[data-theme="light"] input,html[data-theme="light"] textarea{background:#f5efe1;color:#2f3a33;border:1px solid rgba(245,239,225,.5);border-radius:6px;padding:12px 14px}
+html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder{color:#6b766d;opacity:1}
+html[data-theme="light"] input:focus,html[data-theme="light"] textarea:focus{border-color:#e2c98e;box-shadow:0 0 0 2px rgba(226,201,142,.45)}
