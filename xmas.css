@@ -56,3 +56,13 @@ html[data-theme="light"] .line-add:hover{background:#7f9580;border-color:#7f9580
 html[data-theme="light"] input,html[data-theme="light"] textarea{background:#f7f9f4;color:#2f3a33;border:1px solid #bdcabd;border-radius:6px;padding:12px 14px}
 html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder{color:#66716a;opacity:1}
 html[data-theme="light"] input:focus,html[data-theme="light"] textarea:focus{border-color:#4e6e60;box-shadow:0 0 0 2px rgba(78,110,96,.25)}
+
+/* 12/22 敏敏：「今天背景就耶誕綠就好」→ 先停掉淺綠深綠漸變，固定耶誕松綠底、米白字。
+   想恢復漸變：刪掉這一段就好。 */
+html[data-theme="light"]{
+  animation:none;
+  --paper:#1e3a2b;--paper-2:#183224;--card:#24432f;--card2:#21402d;--navbg:rgba(24,50,36,.93);--chip:#2f4d39;--hover:#2a4834;--xm-glow:#28503a;
+  --xm-avbg:rgba(245,239,225,1);--xm-avbd:rgba(216,180,106,1);
+  --ink:#f5efe1;--muted:#c8cdb9;--line:rgba(245,239,225,.18);--accent:#d8b46a;--sea:#c9a45e;--on-sea:#1a3125;--soft:#b7c2ad;--gold:#d8b46a;--gold-text:#e3c47f;
+  --xm-wire:rgba(235,220,170,.55);--xm-linec:#e6ecdf;
+}
