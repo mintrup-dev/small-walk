@@ -851,6 +851,7 @@ document.documentElement.setAttribute('data-theme',t);})();
   @media (hover:none){.card:hover .pic img{transform:none}}
   @media (prefers-reduced-motion:reduce){.hero .wrap>div>*,.hero-pic,.modal .box{animation:none}.card:hover .pic img{transform:none}}
 </style>
+<link rel="stylesheet" href="tripmap.css?v=1"><!-- 旅行地圖：拿掉時刪這行、tripmap.css、<section id="tripmap"> 和 tripmap.js 那行 -->
 <link rel="stylesheet" href="xmas.css?v=11"><!-- 耶誕綠配色：過節後刪掉這行和 xmas.css -->
 </head>
 <body>
@@ -894,6 +895,7 @@ document.documentElement.setAttribute('data-theme',t);})();
 </header>
 
 <main id="main">
+<section id="tripmap" aria-label="我們走過的地方"></section>
 <section id="stories">
   <div class="wrap">
     <div class="sec-head">
@@ -1339,6 +1341,7 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
   document.querySelectorAll('.card,.sec-head,.quote,.list,.about>*,form').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(el.classList.contains('card')?(i%3)*80:0)+'ms';io.observe(el);});
 })();
 </script>
+<script src="tripmap.js?v=1" defer></script><!-- 旅行地圖 -->
 <script src="lights.js" defer></script><!-- 耶誕燈串：過節後刪掉這行和 lights.js -->
 <script src="snow.js?v=3" defer></script><!-- 耶誕飄雪：過節後刪掉這行和 snow.js -->
 <script src="tree.js?v=1" defer></script><!-- 耶誕樹：過節後刪掉這行和 tree.js -->

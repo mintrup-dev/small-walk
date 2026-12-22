@@ -1,0 +1,51 @@
+/* 小旅・旅行地圖（2026-12-22）。地圖用自己固定的紙色，米白、耶誕綠、莫蘭迪配色上都一樣清楚。 */
+#tripmap{padding:44px 0 40px}
+#tripmap .sec-head{margin-bottom:18px}
+.tm-card{position:relative;max-width:720px;margin:0 auto;background:#fbf6ea;border:1px solid rgba(120,100,70,.22);border-radius:4px;padding:22px 20px 18px;box-shadow:0 16px 34px -24px rgba(0,0,0,.45);color:#3b342a}
+.tm-card::before{content:"";position:absolute;top:-11px;left:50%;width:96px;height:22px;transform:translateX(-50%) rotate(-2deg);background:rgba(176,141,87,.32)}
+.tm-panels{display:flex;justify-content:center;align-items:flex-start;gap:22px}
+.tm-panel{margin:0}
+.tm-panel figcaption{font-family:var(--serif);font-size:.85rem;letter-spacing:.12em;color:#7a6a52;text-align:center;margin-bottom:8px}
+.tm-map{border-radius:3px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(120,100,70,.25)}
+.tm-map svg{display:block;height:340px;width:auto;max-width:100%}
+.tm-sea{fill:#d9e6e2}
+.tm-land{fill:#f6eedb;stroke:#a8946e;stroke-width:.8;stroke-linejoin:round}
+.tm-wave{fill:none;stroke:#a9c3bd;stroke-width:1.1;stroke-linecap:round}
+.tm-route{fill:none;stroke:#b08d57;stroke-width:1.3;stroke-dasharray:3 4;stroke-linecap:round;opacity:.85}
+.tm-pole{stroke:#5b4a36;stroke-width:1.5;stroke-linecap:round}
+.tm-base{fill:rgba(60,45,30,.28)}
+.tm-pen{fill:#c8553d;transform-box:fill-box;transform-origin:0 50%;animation:tm-wave 2.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+.tm-lab{font-family:var(--serif);font-weight:600;fill:#3b342a;paint-order:stroke;stroke:#fbf6ea;stroke-width:4px;stroke-linejoin:round}
+.tm-ab .tm-lab{font-size:16px}.tm-tw .tm-lab{font-size:15px}
+.tm-lab-home{fill:#8c6d3f}
+.tm-heart{fill:#d9442f}
+.tm-hit{fill:transparent}
+.tm-flag,.tm-home{cursor:pointer;outline:none}
+.tm-flag:hover .tm-pen,.tm-flag:focus-visible .tm-pen{fill:#a83a26}
+.tm-flag:hover .tm-lab,.tm-flag:focus-visible .tm-lab,.tm-home:hover .tm-lab,.tm-home:focus-visible .tm-lab{fill:#a83a26;text-decoration:underline}
+.tm-flag:focus-visible .tm-hit,.tm-home:focus-visible .tm-hit{stroke:#b08d57;stroke-width:1.5}
+.tm-compass circle{fill:#fbf6ea;stroke:#b8a582;stroke-width:.8}.tm-compass path{fill:#b08d57}.tm-compass text{font:600 9px var(--serif);fill:#8c7a5a}
+@keyframes tm-wave{0%,100%{transform:skewY(0) scaleX(1)}50%{transform:skewY(-6deg) scaleX(.86)}}
+.tm-flash{animation:tm-flash 1.2s ease}
+@keyframes tm-flash{0%,100%{transform:none}30%{transform:translateY(-6px)}}
+.tm-tabs{display:none;justify-content:center;gap:8px;margin-bottom:14px}
+.tm-tabs button{font:inherit;font-size:.9rem;letter-spacing:.08em;padding:8px 16px;min-height:40px;border-radius:20px;border:1px solid #c9b994;background:transparent;color:#6b5b43;cursor:pointer}
+.tm-tabs button.on{background:#c8553d;border-color:#c8553d;color:#fff}
+.tm-pop{position:absolute;z-index:5;width:250px;max-width:calc(100% - 16px);background:#fffdf7;border:1px solid #d9cba9;border-radius:8px;box-shadow:0 12px 30px -12px rgba(0,0,0,.4);padding:6px}
+.tm-pop-h{display:flex;justify-content:space-between;align-items:center;font-family:var(--serif);font-weight:600;font-size:.88rem;color:#8c6d3f;padding:6px 6px 6px 10px}
+.tm-x{border:none;background:none;font-size:1.3rem;line-height:1;color:#8c7a5a;cursor:pointer;min-width:36px;min-height:36px}
+.tm-item{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:none;background:none;padding:8px 10px;border-radius:6px;cursor:pointer;color:#3b342a;font:inherit}
+.tm-item b{font-weight:500;font-size:.92rem;line-height:1.35}.tm-item span{font-size:.75rem;color:#8a7d68}
+.tm-item:hover,.tm-item:focus-visible{background:#f3ead6;outline:none}
+@media (max-width:640px){
+  #tripmap{padding:36px 0 32px}
+  .tm-card{padding:18px 8px 12px}
+  .tm-tabs{display:flex}
+  .tm-panel{display:none;width:100%}
+  .tm-panel.on{display:block}
+  .tm-panel figcaption{display:none}
+  .tm-map{display:flex;justify-content:center;background:#d9e6e2}
+  .tm-ab .tm-map svg{width:100%;height:auto}
+  .tm-tw .tm-map svg{height:360px}
+}
+@media (prefers-reduced-motion:reduce){.tm-pen,.tm-flash{animation:none}}
