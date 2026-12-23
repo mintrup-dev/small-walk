@@ -39,7 +39,7 @@
   /* 跑馬燈：照讀者自己的時間說早安／午安／晚安 */
   var mq=b.querySelector('.mg-mq-in');
   function greet(){
-    var h=new Date().getHours(),g=h>=5&&h<11?'早安':h<17&&h>=11?'午安':'晚安';
+    var h=new Date().getHours(),g=h>=5&&h<11?'早安':h>=11&&h<13?'午安':h>=13&&h<18?'下午好':'晚安';
     if(still){mq.innerHTML='<b>'+g+'！</b>歡迎來到小旅';return}
     /* 耶誕快樂只到 12/27，12/28 起自動不顯示 */
     var d=new Date(),xmas=d.getMonth()===11&&d.getDate()<=27;
