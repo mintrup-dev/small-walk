@@ -80,7 +80,7 @@
     '<div class="mgp-qs"></div>'+
     '<form class="mgp-msg" novalidate><b>留言給 Mike</b>'+
       '<div class="mgp-row"><input class="mgp-t" name="message" maxlength="300" placeholder="想跟敏敏說的話…" aria-label="留言給 Mike" required><button type="submit">送出</button></div>'+
-      '<input class="mgp-em" name="email" type="email" maxlength="100" placeholder="想收到回信的話，留個 Email（可不填）" aria-label="Email（可不填）">'+
+      '<input class="mgp-em" name="email" type="email" maxlength="100" placeholder="你的 Email（敏敏回信用）" aria-label="你的 Email" required>'+
       '<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'+
       '<p class="mgp-ok" role="status" aria-live="polite"></p>'+
     '</form>';
@@ -116,7 +116,8 @@
     e.preventDefault();
     var t=fm.querySelector('.mgp-t').value.trim(),em=fm.querySelector('.mgp-em');
     if(!t){note('先寫一句話給 Mike 吧',1);return}
-    if(em.value&&!em.checkValidity()){note('Email 好像怪怪的，再看一下喔',1);return}
+    if(!em.value.trim()){note('留個 Email，敏敏才能回信給你喔',1);em.focus();return}
+    if(!em.checkValidity()){note('Email 好像怪怪的，再看一下喔',1);return}
     if(!GAS){note('留言功能還沒接好，請用下面的「寫信給我」',1);return}
     var d=new URLSearchParams();
     d.append('name','小旅讀者（留言給 Mike）');d.append('email',em.value.trim());
