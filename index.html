@@ -438,7 +438,7 @@ document.documentElement.setAttribute('data-theme',t);})();
   .stamp{position:relative;background:var(--card);padding:14px 14px 46px;transform:rotate(2deg);box-shadow:0 18px 40px -22px rgba(0,0,0,.4);transition:transform .3s}
   .stamp:hover{transform:rotate(0deg)}
   .stamp img{width:100%;display:block}
-  /* 耶誕影片相框（12/28 換回插畫時刪掉這三行） */
+  /* 耶誕影片相框（1/1 換回插畫時刪掉這三行） */
   .hero-pic.has-video{width:min(340px,74vw)}
   .stamp video{width:100%;display:block;aspect-ratio:9/16;object-fit:cover;background:#1d2a3a}
   .stamp figcaption{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:var(--serif);color:var(--muted);font-size:.9rem}
@@ -886,12 +886,12 @@ document.documentElement.setAttribute('data-theme',t);})();
       <a class="line-add" href="https://line.me/R/ti/p/%40103nlwxt" target="_blank" rel="noopener" aria-label="加入小旅 LINE 好友"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3C6.8 3 2.6 6.4 2.6 10.6c0 3.8 3.3 6.9 7.8 7.5.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.4-3.2 7.4-5.5c1.4-1.5 2-3 2-4.6C21.4 6.4 17.2 3 12 3Z"/></svg>加入小旅 LINE 好友</a>
     </div>
     <!-- 耶誕這週換圖（2026-12-23，前一張是冬至湯圓 dongzhi.jpg）。要換回原本的插畫：把下面 href 和 img src 改回 https://img.ai365.fans/artworks/8f2437ab-ae5f-4bca-b6bc-31ca97cd17dd/vf05bpzsb3.jpg，alt 改回「敏敏和傑克，出發囉」，figcaption 改回「敏敏 &amp; 傑克，出發囉 ♥」 -->
-    <!-- 耶誕影片（2026-12-23）：相框改放「耶誕節的一天・台北一日遊」影片，無聲自動循環。影片不能播時會改顯示 xmas-card.jpg。12/28 換回「出發囉」插畫時，把這段 video 換回一個 img（見上一行說明），並刪掉「耶誕影片相框」那幾行 CSS -->
-    <a class="hero-pic has-video" id="heroPic" href="video/xmas-taipei.mp4" target="_blank" rel="noopener" title="看首頁影片大圖">
+    <!-- 耶誕影片（2026-12-23，同日換成新版「耶誕節台北一日遊」）：相框放影片，無聲自動循環，放到 12/31。影片不能播時會改顯示 xmas-card.jpg。1/1 換回「出發囉」插畫時，把這段 video 換回一個 img（見上一行說明），並刪掉「耶誕影片相框」那幾行 CSS -->
+    <a class="hero-pic has-video" id="heroPic" href="video/xmas-taipei-v2.mp4" target="_blank" rel="noopener" title="看首頁影片大圖">
     <div class="shadow"></div>
     <figure class="stamp is-video">
-      <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="video/xmas-taipei-poster.jpg" aria-label="耶誕節的一天，敏敏和傑克台北一日遊">
-        <source src="video/xmas-taipei.mp4" type="video/mp4">
+      <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="video/xmas-taipei-v2-poster.jpg" aria-label="耶誕節的一天，敏敏和傑克台北一日遊">
+        <source src="video/xmas-taipei-v2.mp4" type="video/mp4">
         <img src="xmas-card.jpg" alt="耶誕快樂，敏敏和傑克圍著紅圍巾在雪地裡開心跳起來">
       </video>
       <figcaption>耶誕快樂 ♥ 敏敏 & 傑克</figcaption>
