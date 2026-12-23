@@ -25,7 +25,7 @@
     '@keyframes mgflapr{0%,100%{transform:rotate(0)}50%{transform:rotate(14deg)}}'+
     '@keyframes mgscan{0%,100%{opacity:1}50%{opacity:.45}}'+
     '@keyframes mgtip{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}'+
-    '@media (max-width:599px){.mg{right:68px;bottom:calc(6px + env(safe-area-inset-bottom));width:64px;height:71px}.mg-bub{right:-50px;bottom:76px;font-size:.84rem;max-width:calc(100vw - 32px)}.mg-bub:after{right:75px}}'+
+    '.mg.anch{position:absolute;right:auto;bottom:auto}'+'@media (max-width:599px){.mg{right:68px;bottom:calc(6px + env(safe-area-inset-bottom));width:64px;height:71px}.mg-bub{right:-50px;bottom:76px;font-size:.84rem;max-width:calc(100vw - 32px)}.mg-bub:after{right:75px}}'+
     '@media (prefers-reduced-motion: reduce){.mg .mg-bot,.mg .mg-visor,.mg .mg-tip{animation:none}.mg,.mg .mg-tk{transition:none}}'+
     '@media print{.mg{display:none}}';
   document.head.appendChild(st);
@@ -138,13 +138,28 @@
   }
 
   /* ---- Mike 的位置：home 是他休息的地方（讀者拖過就記住），walk 時離開 home 再走回來 ---- */
-  var home={x:0,y:0},cur={x:0,y:0},walking=null;
-  try{var sv=JSON.parse(sessionStorage.getItem('mgHome')||'null');if(sv)home=sv}catch(e){}
+  var home={x:0,y:0},cur={x:0,y:0},walking=null,anch=false;
+  function key(){return 'mgHome'+(anch?'P':'D')}
+  function load(){home={x:0,y:0};try{var sv=JSON.parse(sessionStorage.getItem(key())||'null');if(sv)home=sv}catch(e){}}
+  /* 手機：Mike 站在首頁「看小旅影片」和「加入小旅 LINE 好友」兩個按鈕的右邊（跟著頁面捲動，不擋耶誕插畫） */
+  var spot=document.querySelector('.hero .line-add')||document.querySelector('.line-add');
+  function place(){
+    var want=innerWidth<600&&!!spot;
+    if(want!==anch){anch=want;b.classList.toggle('anch',anch);if(!anch){b.style.left=b.style.top=''}load()}
+    if(!anch)return;
+    var sr=spot.getBoundingClientRect(),prev=spot.previousElementSibling,gapTop=prev?prev.getBoundingClientRect().bottom:sr.top-20;
+    var mid=(gapTop+sr.top)/2,ref=(b.offsetParent||document.body).getBoundingClientRect();
+    var w=b.offsetWidth||64,h=b.offsetHeight||71;
+    b.style.left=(document.documentElement.clientWidth-w-4-ref.left)+'px';
+    b.style.top=(mid-h/2-ref.top)+'px';
+  }
+  place();load();
   function put(x,y){cur.x=x;cur.y=y;b.style.transform='translate('+Math.round(x)+'px,'+Math.round(y)+'px)'}
   function base(){var r=b.getBoundingClientRect();return {l:r.left-cur.x,t:r.top-cur.y,w:r.width,h:r.height}}
   function clamp(x,y){
     var o=base(),m=6;
-    x=Math.min(Math.max(x,m-o.l),innerWidth-m-o.l-o.w);
+    x=Math.min(Math.max(x,m-o.l),document.documentElement.clientWidth-m-o.l-o.w);
+    if(anch){var top=o.t+scrollY;y=Math.max(y,70-top);return {x:x,y:y}}
     y=Math.min(Math.max(y,m+60-o.t),innerHeight-m-o.t-o.h);
     /* 不要停在音樂按鈕或耶誕樹上面 */
     ['.music-btn','.xt'].forEach(function(sel){
@@ -160,7 +175,10 @@
     put(c.x,c.y);
   }
   goHome(false);
-  addEventListener('resize',function(){if(!walking&&!dragging)goHome(false)});
+  var lastW=innerWidth;
+  function relayout(){if(walking||dragging||down)return;place();put(0,0);goHome(false)}
+  addEventListener('resize',function(){if(innerWidth===lastW&&anch)return;lastW=innerWidth;relayout()});
+  addEventListener('load',relayout);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(relayout);
 
   /* 拖拉：手指或滑鼠按住拖動；沒怎麼動就當作點一下（打開問答） */
   var dragging=false,down=null;
@@ -176,14 +194,14 @@
     if(!down.moved&&Math.abs(dx)+Math.abs(dy)<8)return;
     if(!down.moved){down.moved=true;dragging=true;b.classList.add('drag');b.classList.remove('tuck','say');close()}
     var o=base();
-    put(Math.min(Math.max(down.x+dx,6-o.l),innerWidth-6-o.l-o.w),Math.min(Math.max(down.y+dy,6-o.t),innerHeight-6-o.t-o.h));
+    put(Math.min(Math.max(down.x+dx,6-o.l),document.documentElement.clientWidth-6-o.l-o.w),anch?down.y+dy:Math.min(Math.max(down.y+dy,6-o.t),innerHeight-6-o.t-o.h));
   });
   function up(){
     if(!down)return;var moved=down.moved;down=null;
     if(moved){
       dragging=false;b.classList.remove('drag');
       home={x:cur.x,y:cur.y};goHome(true);
-      try{sessionStorage.setItem('mgHome',JSON.stringify(home))}catch(_){}
+      try{sessionStorage.setItem(key(),JSON.stringify(home))}catch(_){}
       b.dataset.noclick='1';setTimeout(function(){delete b.dataset.noclick},50);
     }
   }
@@ -194,7 +212,7 @@
     if(cur.x!==home.x||cur.y!==home.y)goHome(true);
     tap();
   });
-  b.addEventListener('dblclick',function(){home={x:0,y:0};try{sessionStorage.removeItem('mgHome')}catch(_){}goHome(true)});
+  b.addEventListener('dblclick',function(){home={x:0,y:0};try{sessionStorage.removeItem(key())}catch(_){}goHome(true)});
 
   /* 自己走一走：偶爾沿著畫面下方走一段、揮揮手，再走回原位 */
   function stopWalk(keep){if(!walking)return;cancelAnimationFrame(walking.raf);clearTimeout(walking.to);walking=null;b.classList.remove('walk','hi');if(!keep)goHome(true)}
@@ -208,10 +226,10 @@
   function walk(){
     if(still||walking||dragging||down||document.hidden||pn.classList.contains('open')||b.classList.contains('tuck')||b.classList.contains('say'))return;
     var o=base(),L=o.l+home.x,leftWall=10,tree=document.querySelector('.xt');
-    if(tree){var tr=tree.getBoundingClientRect();if(tr.width)leftWall=tr.right+10}
+    if(tree&&!anch){var tr=tree.getBoundingClientRect();if(tr.width)leftWall=tr.right+10}
     var roomL=L-leftWall,roomR=innerWidth-10-(L+o.w);
     var music=document.querySelector('.music-btn');
-    if(music){var mr=music.getBoundingClientRect();if(o.t+home.y+o.h>mr.top&&L+o.w<=mr.left+2)roomR=Math.min(roomR,mr.left-10-(L+o.w))}
+    if(music&&!anch){var mr=music.getBoundingClientRect();if(o.t+home.y+o.h>mr.top&&L+o.w<=mr.left+2)roomR=Math.min(roomR,mr.left-10-(L+o.w))}
     var dir=roomL>=roomR?-1:1,room=Math.max(roomL,roomR);
     if(room<60)return;
     var d=Math.min(room,innerWidth*(innerWidth<600?.32:.22)+Math.random()*80);
@@ -234,7 +252,7 @@
   /* 手機上滑動時 Mike 先往下躲，停下來再出來，不擋內容 */
   var sc;
   addEventListener('scroll',function(){
-    if(innerWidth>=600||dragging||pn.classList.contains('open'))return;
+    if(innerWidth>=600||anch||dragging||pn.classList.contains('open'))return;
     if(walking)stopWalk();
     b.classList.add('tuck');clearTimeout(sc);sc=setTimeout(function(){b.classList.remove('tuck')},900);
   },{passive:true});
