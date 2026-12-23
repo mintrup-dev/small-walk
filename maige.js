@@ -43,7 +43,7 @@
     if(still){mq.innerHTML='<b>'+g+'！</b>歡迎來到小旅';return}
     /* 耶誕快樂只到 12/27，12/28 起自動不顯示 */
     var d=new Date(),xmas=d.getMonth()===11&&d.getDate()<=27;
-    var t='<b>'+g+'！</b>歡迎來到小旅，'+(xmas?'耶誕快樂！':'')+'點我聊聊天～';
+    var t='<b>'+g+'！</b>歡迎來到小旅'+(xmas?'，耶誕快樂！':'！');
     if(mq.dataset.t===t)return;mq.dataset.t=t;mq.innerHTML=t;
     mq.style.setProperty('--mq',Math.max(9,mq.textContent.length*0.32)+'s');
   }
