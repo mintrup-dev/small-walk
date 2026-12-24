@@ -730,6 +730,12 @@ document.documentElement.setAttribute('data-theme',t);})();
   nav{border-bottom:1px solid transparent;background-image:linear-gradient(90deg,transparent,var(--gold) 50%,transparent);background-size:100% 1px;background-repeat:no-repeat;background-position:bottom}
   .logo{font-weight:600;letter-spacing:.32em}
   .logo span{color:var(--gold-text)}
+  /* 標誌旁的英文 small-walk：小一號、斜體，跟 A SMALL JOURNEY 同字型 */
+  .logo{display:inline-flex;align-items:baseline;white-space:nowrap}
+  .logo .logo-en{font-family:var(--latin);font-style:italic;font-weight:500;font-size:.62em;letter-spacing:.06em;color:var(--muted);margin-left:.15em;position:relative;padding-left:.7em}
+  .logo .logo-en::before{content:"";position:absolute;left:0;top:50%;width:.35em;height:1px;background:var(--gold)}
+  @media (max-width:599px){.logo .logo-en{font-size:.6em;padding-left:.6em;margin-left:.2em}}
+  @media (max-width:359px){.logo .logo-en{display:none}}
   nav ul a{letter-spacing:.14em;position:relative}
   nav ul a::after{content:"";position:absolute;left:50%;right:50%;bottom:6px;height:1px;background:var(--gold);transition:left .35s ease,right .35s ease}
   nav ul a:hover{color:var(--ink)}
@@ -861,7 +867,7 @@ document.documentElement.setAttribute('data-theme',t);})();
 
 <nav>
   <div class="wrap">
-    <a href="#top" class="logo">小<span>旅</span></a>
+    <a href="#top" class="logo" aria-label="小旅 small-walk">小<span>旅</span><small class="logo-en" aria-hidden="true">small-walk</small></a>
     <ul>
       <li><a href="#stories">旅記</a></li>
       <li><a href="#notes">筆記</a></li>
