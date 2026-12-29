@@ -1308,7 +1308,7 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
 (function(){
   const btn=document.getElementById('musicBtn'),label=document.getElementById('musicLabel'),menu=document.getElementById('musicMenu'),icon=document.getElementById('musicIcon'),pick=document.getElementById('musicPick');
   const NOTE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>';
-  let lastSong='e';const face=()=>{const on=!!playing;if(icon)icon.innerHTML=NOTE;label.textContent=on?'停背景音樂':'聽背景音樂';btn.parentElement.classList.toggle('playing',on);btn.setAttribute('aria-label',on?'停止背景音樂（'+SONGS[playing].name+'）':'聽背景音樂');btn.title=on?'現在播：'+SONGS[playing].name:'';};
+  let lastSong='a';/* 12/29 敏敏：預設直接放輕快的那首「輕快小旅」 */const face=()=>{const on=!!playing;if(icon)icon.innerHTML=NOTE;label.textContent=on?'停背景音樂':'聽背景音樂';btn.parentElement.classList.toggle('playing',on);btn.setAttribute('aria-label',on?'停止背景音樂（'+SONGS[playing].name+'）':'聽背景音樂');btn.title=on?'現在播：'+SONGS[playing].name:'';};
   let ctx=null,master=null,timer=null,playing=null,step=0,next=0;
   const N=n=>440*Math.pow(2,(n-69)/12);
   function note(t,f,dur,vol,type,cut){
