@@ -902,7 +902,7 @@ document.documentElement.setAttribute('data-theme',t);})();
     </div>
     <!-- 首頁相框（2026-12-29 起）：輪播兩張，色鉛筆插畫「懷舊小店・小日子」xiaorizi.jpg 和真人合照 xiaorizi-photo.jpg（她 FB 大頭貼那張）。
          之前的耶誕影片那段備份在專案資料夾 small-walk-assets/hero-xmas-video-2026-12-23.html；原本「出發囉」插畫是 minmin.jpg。 -->
-    <a class="hero-pic" id="heroPic" href="xiaorizi.jpg" target="_blank" rel="noopener" title="看首頁照片大圖">
+    <a class="hero-pic" id="heroPic" href="?s=oyster" title="看阿熙蚵嗲旅記" aria-label="敏敏和傑克的小日子，點我看阿熙蚵嗲旅記">
     <div class="shadow"></div>
     <figure class="stamp">
       <div class="hero-slides" id="heroSlides">
@@ -925,10 +925,10 @@ document.documentElement.setAttribute('data-theme',t);})();
       </div>
     </div>
     <script>
-    /* 首頁相框輪播：插畫和真人合照每 5 秒淡入淡出換一張；點相框會開目前那張大圖 */
+    /* 首頁相框輪播：插畫和真人合照每 5 秒淡入淡出換一張；點相框直接打開阿熙蚵嗲旅記（下面 ?s= 那段程式處理） */
     (function(){var box=document.getElementById('heroSlides'),a=document.getElementById('heroPic');if(!box)return;
       var im=box.querySelectorAll('img'),i=0;if(im.length<2)return;
-      setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');if(a)a.href=im[i].getAttribute('src');},5000);
+      setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},5000);
     })();
     </script>
     
@@ -1276,6 +1276,8 @@ const LB={list:[],idx:0};
 })();
 document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.city==='曼谷'));
 // 直達某一篇旅記：網址加 ?s=代號，例如 ?s=bulao 會直接打開不老麻糬那篇
+/* 首頁相框：點了直接打開阿熙蚵嗲旅記（不重新載入頁面） */
+(function(){const a=document.getElementById('heroPic');if(!a)return;a.addEventListener('click',e=>{const st=stories.find(x=>x.id==='oyster');if(!st)return;e.preventDefault();openModal(st);});})();
 (function(){const id=new URLSearchParams(location.search).get('s');if(!id)return;const st=stories.find(x=>x.id===id);if(!st)return;const go=()=>{document.getElementById('stories')?.scrollIntoView();openModal(st);};if(document.readyState==='complete')setTimeout(go,300);else addEventListener('load',()=>setTimeout(go,300));})();
 
 // background music, two choices (both synthesized in the browser, no external files):
