@@ -573,12 +573,17 @@ document.documentElement.setAttribute('data-theme',t);})();
   .vid-corner{width:min(360px,88vw);margin-top:-12px;text-align:left}
   .vc-h{font-family:var(--serif);font-size:1.05rem;letter-spacing:.12em;color:var(--ink);margin:0 0 10px 4px}
   .vc-list{display:grid;gap:10px}
-  .vc-item{display:flex;align-items:center;gap:14px;width:100%;padding:10px 16px 10px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:inherit;text-align:left;cursor:pointer;box-shadow:0 10px 24px -18px rgba(0,0,0,.45);transition:transform .2s}
-  .vc-item:hover{transform:translateY(-2px)}
-  .vc-item img{width:54px;height:72px;object-fit:cover;border-radius:8px;flex:none;background:#1d2a3a}
-  .vc-item .vc-t{flex:1;font-family:var(--serif);font-size:1rem;letter-spacing:.08em;line-height:1.4}
+  .vc-item{display:flex;align-items:center;gap:14px;width:100%;padding:10px 14px 10px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);box-shadow:0 10px 24px -18px rgba(0,0,0,.45)}
+  .vc-v{position:relative;flex:none;width:132px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#1d2a3a;cursor:pointer}
+  .vc-v video{width:100%;height:100%;object-fit:cover;display:block}
+  .vc-snd{position:absolute;right:6px;bottom:6px;width:38px;height:38px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  .vc-snd svg{width:20px;height:20px}
+  .vc-item .vc-t{flex:1;font-family:var(--serif);font-size:1rem;letter-spacing:.08em;line-height:1.4;text-align:left}
   .vc-item .vc-t small{display:block;font-family:var(--sans);font-size:.78rem;letter-spacing:.02em;color:var(--muted);margin-top:3px}
-  .vc-item .vc-play{flex:none;width:36px;height:36px;border-radius:50%;background:#b5321f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.9rem;padding-left:3px}
+  .vc-sndbtn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:8px 14px;border-radius:999px;border:0;background:#b5321f;color:#fff;font:600 .88rem/1 var(--sans);letter-spacing:.04em;cursor:pointer}
+  .vc-sndbtn svg{width:18px;height:18px}
+  .vc-sndbtn.on{background:var(--ink)}
+  .vc-big{display:block;margin-top:8px;font-family:var(--sans);font-size:.74rem;color:var(--muted);letter-spacing:.02em}
   .vid-box{position:fixed;inset:0;z-index:60;background:rgba(30,24,18,.82);display:flex;align-items:center;justify-content:center;padding:20px}
   .vid-box[hidden]{display:none!important}
   .vid-inner{position:relative;text-align:center}.vid-inner p{color:#f3ece0;font-size:.85rem;letter-spacing:.15em;margin-top:10px}
@@ -912,16 +917,21 @@ document.documentElement.setAttribute('data-theme',t);})();
       <figcaption>敏敏 &amp; 傑克的小日子 ♥</figcaption>
     </figure>
     </a>
-    <!-- 影片小角落（2026-12-29）：首頁相框下面，點了才開影片（有聲音，不自動播）。
-         加新影片：照下面那個 button 複製一個，改 data-src（影片）、data-poster（封面圖）、data-title（大圖下的字）和卡片上的字。 -->
+    <!-- 影片小角落（2026-12-29）：首頁相框下面。進頁面就靜音自動播放（循環），點喇叭開聲音、再點靜音；點影片看大的。
+         加新影片：照下面那個 .vc-item 整段複製一個，改 data-src（影片）、data-poster（封面圖）、data-title（大圖下的字）、video 的 src/poster 和卡片上的字。 -->
     <div class="vid-corner" aria-label="影片小角落">
       <div class="vc-h">影片小角落</div>
       <div class="vc-list">
-        <button type="button" class="vc-item" data-src="video/xmas-taipei-v2.mp4" data-poster="video/xmas-taipei-v2-poster.jpg" data-title="耶誕快樂・2026 耶誕節台北一日遊" aria-label="看影片：耶誕快樂，2026 耶誕節台北一日遊">
-          <img src="video/xmas-taipei-v2-poster.jpg" alt="" width="54" height="96" loading="lazy">
-          <span class="vc-t">耶誕快樂<small>2026 耶誕節台北一日遊</small></span>
-          <span class="vc-play" aria-hidden="true">▶</span>
-        </button>
+        <div class="vc-item" data-src="video/xmas-taipei-v2.mp4" data-poster="video/xmas-taipei-v2-poster.jpg" data-title="耶誕快樂・2026 耶誕節台北一日遊">
+          <div class="vc-v" role="button" tabindex="0" aria-label="看大的影片：耶誕快樂">
+            <video src="video/xmas-taipei-v2.mp4" poster="video/xmas-taipei-v2-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-label="耶誕快樂・2026 耶誕節台北一日遊"></video>
+            <button type="button" class="vc-snd" aria-label="開聲音"></button>
+          </div>
+          <div class="vc-t">耶誕快樂<small>2026 耶誕節台北一日遊</small>
+            <button type="button" class="vc-sndbtn" aria-label="開聲音"></button>
+            <span class="vc-big">點影片看大的</span>
+          </div>
+        </div>
       </div>
     </div>
     <script>
@@ -1374,11 +1384,26 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
   document.getElementById('vidOpen').onclick=()=>{box.hidden=false;const mb=document.getElementById('musicBtn');if(mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();v.play().catch(()=>{});};
   const close=()=>{v.pause();box.hidden=true;};
   document.getElementById('vidClose').onclick=close;box.onclick=e=>{if(e.target===box)close();};
-  /* 影片小角落：點哪支就開哪支 */
+  /* 影片小角落：靜音自動播放＋喇叭開關聲音；點影片開大的（有聲音） */
   const xb=document.getElementById('vcBox'),xv=document.getElementById('vcEl'),xcap=document.getElementById('vcCap');
-  if(xb&&xv){const xc=()=>{xv.pause();xb.hidden=true;};
-    document.querySelectorAll('.vc-item').forEach(it=>{it.onclick=()=>{if(xv.getAttribute('src')!==it.dataset.src){xv.src=it.dataset.src;xv.poster=it.dataset.poster||'';}xcap.textContent=it.dataset.title||'';xb.hidden=false;
-      const mb=document.getElementById('musicBtn');if(mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();xv.play().catch(()=>{});};});
+  const OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m23 9-6 6M17 9l6 6"/></svg>';
+  const ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  const stopBgm=()=>{const mb=document.getElementById('musicBtn');if(mb&&mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();};
+  const items=[...document.querySelectorAll('.vc-item')];
+  const paint=it=>{const v=it.querySelector('video'),m=v.muted;
+    it.querySelectorAll('.vc-snd').forEach(b=>{b.innerHTML=m?OFF:ON;b.setAttribute('aria-label',m?'開聲音':'關聲音');});
+    it.querySelectorAll('.vc-sndbtn').forEach(b=>{b.innerHTML=(m?OFF+'點我開聲音':ON+'聲音開著・再點靜音');b.classList.toggle('on',!m);b.setAttribute('aria-label',m?'開聲音':'關聲音');});};
+  items.forEach(it=>{const v=it.querySelector('video');if(!v)return;
+    v.muted=true;v.defaultMuted=true;v.play().catch(()=>{});paint(it);
+    const tog=e=>{e.stopPropagation();const turnOn=v.muted;
+      if(turnOn){items.forEach(o=>{const ov=o.querySelector('video');if(ov&&ov!==v&&!ov.muted){ov.muted=true;paint(o);}});stopBgm();}
+      v.muted=!turnOn;v.play().catch(()=>{});paint(it);};
+    it.querySelectorAll('.vc-snd,.vc-sndbtn').forEach(b=>b.addEventListener('click',tog));
+    const big=()=>{if(!xb||!xv)return;v.pause();if(!v.muted){v.muted=true;paint(it);}
+      if(xv.getAttribute('src')!==it.dataset.src){xv.src=it.dataset.src;xv.poster=it.dataset.poster||'';}
+      xcap.textContent=it.dataset.title||'';xb.hidden=false;stopBgm();xv.muted=false;xv.play().catch(()=>{});};
+    const vb=it.querySelector('.vc-v');vb.addEventListener('click',big);vb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();big();}});});
+  if(xb&&xv){const xc=()=>{xv.pause();xb.hidden=true;items.forEach(it=>{const v=it.querySelector('video');if(v)v.play().catch(()=>{});});};
     document.getElementById('vcClose').onclick=xc;xb.onclick=e=>{if(e.target===xb)xc();};
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!xb.hidden)xc();});}
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close();});})();
