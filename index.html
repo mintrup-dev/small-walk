@@ -873,6 +873,17 @@ document.documentElement.setAttribute('data-theme',t);})();
   }
   @media (hover:none){.card:hover .pic img{transform:none}}
   @media (prefers-reduced-motion:reduce){.hero .wrap>div>*,.hero-pic,.modal .box{animation:none}.card:hover .pic img{transform:none}}
+
+  /* 12/29 背景音樂喇叭按鈕（明顯版） */
+  .music-dock{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px}
+  .music-dock .music-btn{position:static;width:auto;height:auto;min-height:46px;padding:10px 16px 10px 12px;gap:8px;justify-content:center;font-size:.92rem;font-weight:600;letter-spacing:.06em;background:var(--card);color:var(--ink);border:2px solid var(--sea);box-shadow:0 10px 22px -10px rgba(0,0,0,.45)}
+  .music-dock .music-btn #musicLabel{display:inline}
+  .music-dock .music-btn .note{display:flex;color:var(--sea);animation:none}
+  .music-dock .music-btn .note svg{width:22px;height:22px}
+  .music-dock .music-btn.on{background:var(--sea);color:#fff;border-color:var(--sea)}
+  .music-dock .music-btn.on .note{color:#fff;animation:bob 1s ease-in-out infinite}
+  .music-pick{min-height:36px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-size:.78rem;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 16px -10px rgba(0,0,0,.35)}
+  @media (max-width:640px){.music-dock{right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}.music-dock .music-btn{min-height:44px;padding:8px 14px 8px 10px;font-size:.88rem}}
 </style>
 <link rel="stylesheet" href="tripmap.css?v=1"><!-- 旅行地圖：拿掉時刪這行、tripmap.css、<section id="tripmap"> 和 tripmap.js 那行 -->
 <link rel="stylesheet" href="xmas.css?v=13"><!-- 莫蘭迪淺綠深綠漸變配色（12/28 起耶誕松綠已拿掉，只留漸變）。想改回米白：刪掉這行和 xmas.css -->
@@ -1060,7 +1071,8 @@ document.documentElement.setAttribute('data-theme',t);})();
   </div>
 </div>
 
-<button class="music-btn" id="musicBtn" aria-label="播放音樂"><span class="note">♪</span><span id="musicLabel">播放音樂</span></button>
+<!-- 12/29 敏敏：背景音樂的按鈕太隱密 → 改成右下角明顯的喇叭按鈕「聽背景音樂／停背景音樂」，點一下播、再點一下停；旁邊「換歌」開歌單 -->
+<div class="music-dock"><button type="button" class="music-pick" id="musicPick" aria-label="換一首背景音樂">換歌</button><button class="music-btn" id="musicBtn" aria-label="聽背景音樂"><span class="note" id="musicIcon"></span><span id="musicLabel">聽背景音樂</span></button></div>
 <div class="vid-box" id="vcBox" hidden><div class="vid-inner"><button type="button" class="vid-x" id="vcClose" aria-label="關閉">×</button><video id="vcEl" controls playsinline preload="none"></video><p id="vcCap"></p></div></div>
 <div class="vid-box" id="vidBox" hidden><div class="vid-inner"><button type="button" class="vid-x" id="vidClose" aria-label="關閉">×</button><video id="vidEl" src="video/xiaolu.mp4" poster="video/poster.jpg" controls playsinline preload="none"></video><p>小旅・2020 — 2026 旅行回顧</p></div></div>
 <div class="music-menu" id="musicMenu" hidden><div class="mm-h">換一首背景音樂</div><button type="button" data-song="e">🌴 Sip Beneath the Canopy<small>minda 的原創歌</small></button><button type="button" data-song="b">🎻 英文老歌<small>My Bonnie Lies over the Ocean・鋼琴版</small></button><button type="button" data-song="a">🎵 輕快小旅<small>原創輕快小調</small></button><button type="button" data-song="m">🌙 大理石上的影<small>Shadows on Marble</small></button><button type="button" data-stop hidden class="mm-stop">■ 停止播放</button></div>
@@ -1294,7 +1306,9 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
 //  1) 輕快小旅 — an original light tune
 //  2) 英文老歌 — "My Bonnie Lies over the Ocean" (traditional folk song, public domain), gentle waltz arrangement
 (function(){
-  const btn=document.getElementById('musicBtn'),label=document.getElementById('musicLabel'),menu=document.getElementById('musicMenu');
+  const btn=document.getElementById('musicBtn'),label=document.getElementById('musicLabel'),menu=document.getElementById('musicMenu'),icon=document.getElementById('musicIcon'),pick=document.getElementById('musicPick');
+  const SPK_OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m23 9-6 6M17 9l6 6"/></svg>',SPK_ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  let lastSong='e';const face=()=>{const on=!!playing;if(icon)icon.innerHTML=on?SPK_ON:SPK_OFF;label.textContent=on?'停背景音樂':'聽背景音樂';btn.setAttribute('aria-label',on?'停止背景音樂（'+SONGS[playing].name+'）':'聽背景音樂');btn.title=on?'現在播：'+SONGS[playing].name:'';};
   let ctx=null,master=null,timer=null,playing=null,step=0,next=0;
   const N=n=>440*Math.pow(2,(n-69)/12);
   function note(t,f,dur,vol,type,cut){
@@ -1359,21 +1373,25 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
     try{
       if(SONGS[id].audio){clearInterval(timer);if(ctx)master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.2);
         if(playing!==id||!aud.getAttribute('src'))aud.src=SONGS[id].audio;aud.volume=0.8;await aud.play();
-        playing=id;btn.classList.add('on');label.textContent=SONGS[id].name;mark();return;}
+        playing=id;lastSong=id;btn.classList.add('on');face();mark();document.dispatchEvent(new Event('bgm:start'));return;}
       aud.pause();
       if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=0.0001;master.connect(ctx.destination);}
       await ctx.resume();clearInterval(timer);
       master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(0.0001,ctx.currentTime);master.gain.setTargetAtTime(0.55,ctx.currentTime+0.05,0.4);
       playing=id;step=SONGS[id].song.first;next=ctx.currentTime+0.1;timer=setInterval(tick,60);
-      btn.classList.add('on');label.textContent=SONGS[id].name;mark();
+      lastSong=id;btn.classList.add('on');face();mark();document.dispatchEvent(new Event('bgm:start'));
     }catch(e){label.textContent='無法播放';}
   }
   function stop(){
-    aud.pause();if(!ctx){playing=null;btn.classList.remove('on');label.textContent='播放音樂';mark();return;}master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.25);
-    clearInterval(timer);playing=null;btn.classList.remove('on');label.textContent='播放音樂';mark();
+    aud.pause();if(!ctx){playing=null;btn.classList.remove('on');face();mark();return;}master.gain.setTargetAtTime(0.0001,ctx.currentTime,0.25);
+    clearInterval(timer);playing=null;btn.classList.remove('on');face();mark();
   }
   /* 第一次按音樂先播 Sip Beneath the Canopy（'e'）。12/28 起拿掉耶誕限定的 Jingle Bells 按鈕 */
-  btn.addEventListener('click',e=>{e.stopPropagation();if(!playing){start('e');menu.hidden=true;}else menu.hidden=!menu.hidden;});
+  /* 12/29 起：喇叭按鈕點一下播、再點一下停；「換歌」開歌單 */
+  window.bgmStop=()=>{if(playing)stop();};
+  btn.addEventListener('click',e=>{e.stopPropagation();menu.hidden=true;if(playing)stop();else start(lastSong);});
+  if(pick)pick.addEventListener('click',e=>{e.stopPropagation();menu.hidden=!menu.hidden;});
+  face();
   menu.addEventListener('click',e=>{e.stopPropagation();if(e.target.closest('.mm-yt')){if(playing)stop();menu.hidden=true;return;}const x=e.target.closest('button');if(!x)return;
     if(x.dataset.stop!==undefined)stop();else start(x.dataset.song);menu.hidden=true;});
   document.addEventListener('click',()=>{menu.hidden=true;});
@@ -1381,14 +1399,14 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
 </script>
 <script>
 (function(){const box=document.getElementById('vidBox'),v=document.getElementById('vidEl');
-  document.getElementById('vidOpen').onclick=()=>{box.hidden=false;const mb=document.getElementById('musicBtn');if(mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();v.play().catch(()=>{});};
+  document.getElementById('vidOpen').onclick=()=>{box.hidden=false;window.bgmStop&&window.bgmStop();v.play().catch(()=>{});};
   const close=()=>{v.pause();box.hidden=true;};
   document.getElementById('vidClose').onclick=close;box.onclick=e=>{if(e.target===box)close();};
   /* 影片小角落：靜音自動播放＋喇叭開關聲音；點影片開大的（有聲音） */
   const xb=document.getElementById('vcBox'),xv=document.getElementById('vcEl'),xcap=document.getElementById('vcCap');
   const OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m23 9-6 6M17 9l6 6"/></svg>';
   const ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
-  const stopBgm=()=>{const mb=document.getElementById('musicBtn');if(mb&&mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();};
+  const stopBgm=()=>{window.bgmStop&&window.bgmStop();};
   const items=[...document.querySelectorAll('.vc-item')];
   const paint=it=>{const v=it.querySelector('video'),m=v.muted;
     it.querySelectorAll('.vc-snd').forEach(b=>{b.innerHTML=m?OFF:ON;b.setAttribute('aria-label',m?'開聲音':'關聲音');});
@@ -1403,6 +1421,8 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
       if(xv.getAttribute('src')!==it.dataset.src){xv.src=it.dataset.src;xv.poster=it.dataset.poster||'';}
       xcap.textContent=it.dataset.title||'';xb.hidden=false;stopBgm();xv.muted=false;xv.play().catch(()=>{});};
     const vb=it.querySelector('.vc-v');vb.addEventListener('click',big);vb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();big();}});});
+  /* 開背景音樂時，影片都靜音、大的影片暫停 */
+  document.addEventListener('bgm:start',()=>{items.forEach(it=>{const v=it.querySelector('video');if(v&&!v.muted){v.muted=true;paint(it);}});if(xv&&!xb.hidden)xv.pause();if(!box.hidden)v.pause();});
   if(xb&&xv){const xc=()=>{xv.pause();xb.hidden=true;items.forEach(it=>{const v=it.querySelector('video');if(v)v.play().catch(()=>{});});};
     document.getElementById('vcClose').onclick=xc;xb.onclick=e=>{if(e.target===xb)xc();};
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!xb.hidden)xc();});}
