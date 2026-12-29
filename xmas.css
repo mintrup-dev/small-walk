@@ -56,3 +56,7 @@ html[data-theme="light"] .line-add:hover{background:#7f9580;border-color:#7f9580
 html[data-theme="light"] input,html[data-theme="light"] textarea{background:#f7f9f4;color:#2f3a33;border:1px solid #bdcabd;border-radius:6px;padding:12px 14px}
 html[data-theme="light"] input::placeholder,html[data-theme="light"] textarea::placeholder{color:#66716a;opacity:1}
 html[data-theme="light"] input:focus,html[data-theme="light"] textarea:focus{border-color:#4e6e60;box-shadow:0 0 0 2px rgba(78,110,96,.25)}
+
+/* 12/29 敏敏：「背景色不要變了，就淺色的莫蘭迪綠就好」→ 停掉淺綠深綠漸變，固定淺莫蘭迪綠（上面 html[data-theme="light"] 裡的淺色值）。
+   想恢復漸變：刪掉下面這一行就好。 */
+html[data-theme="light"]{animation:none}
