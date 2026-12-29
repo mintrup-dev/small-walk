@@ -569,6 +569,16 @@ document.documentElement.setAttribute('data-theme',t);})();
   .music-menu[hidden]{display:none!important}
   .music-menu .mm-yt{display:block;text-decoration:none;color:#c4302b;font-size:.92rem;padding:9px 10px;border-radius:10px;border-top:1px dashed var(--line);margin-top:4px}.music-menu .mm-yt small{display:block;font-size:.72rem;color:var(--soft);margin-top:2px}.music-menu .mm-yt:hover{background:#fdeeee}
   .btn-vid{background:var(--ink);color:var(--paper);font:inherit;font-size:.9rem;letter-spacing:.2em;cursor:pointer}.btn-vid:hover{background:var(--accent);border-color:var(--accent)}
+  /* 影片小角落 */
+  .vid-corner{width:min(360px,88vw);margin-top:-12px;text-align:left}
+  .vc-h{font-family:var(--serif);font-size:1.05rem;letter-spacing:.12em;color:var(--ink);margin:0 0 10px 4px}
+  .vc-list{display:grid;gap:10px}
+  .vc-item{display:flex;align-items:center;gap:14px;width:100%;padding:10px 16px 10px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);font:inherit;text-align:left;cursor:pointer;box-shadow:0 10px 24px -18px rgba(0,0,0,.45);transition:transform .2s}
+  .vc-item:hover{transform:translateY(-2px)}
+  .vc-item img{width:54px;height:72px;object-fit:cover;border-radius:8px;flex:none;background:#1d2a3a}
+  .vc-item .vc-t{flex:1;font-family:var(--serif);font-size:1rem;letter-spacing:.08em;line-height:1.4}
+  .vc-item .vc-t small{display:block;font-family:var(--sans);font-size:.78rem;letter-spacing:.02em;color:var(--muted);margin-top:3px}
+  .vc-item .vc-play{flex:none;width:36px;height:36px;border-radius:50%;background:#b5321f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.9rem;padding-left:3px}
   .vid-box{position:fixed;inset:0;z-index:60;background:rgba(30,24,18,.82);display:flex;align-items:center;justify-content:center;padding:20px}
   .vid-box[hidden]{display:none!important}
   .vid-inner{position:relative;text-align:center}.vid-inner p{color:#f3ece0;font-size:.85rem;letter-spacing:.15em;margin-top:10px}
@@ -902,6 +912,18 @@ document.documentElement.setAttribute('data-theme',t);})();
       <figcaption>敏敏 &amp; 傑克的小日子 ♥</figcaption>
     </figure>
     </a>
+    <!-- 影片小角落（2026-12-29）：首頁相框下面，點了才開影片（有聲音，不自動播）。
+         加新影片：照下面那個 button 複製一個，改 data-src（影片）、data-poster（封面圖）、data-title（大圖下的字）和卡片上的字。 -->
+    <div class="vid-corner" aria-label="影片小角落">
+      <div class="vc-h">影片小角落</div>
+      <div class="vc-list">
+        <button type="button" class="vc-item" data-src="video/xmas-taipei-v2.mp4" data-poster="video/xmas-taipei-v2-poster.jpg" data-title="耶誕快樂・2026 耶誕節台北一日遊" aria-label="看影片：耶誕快樂，2026 耶誕節台北一日遊">
+          <img src="video/xmas-taipei-v2-poster.jpg" alt="" width="54" height="96" loading="lazy">
+          <span class="vc-t">耶誕快樂<small>2026 耶誕節台北一日遊</small></span>
+          <span class="vc-play" aria-hidden="true">▶</span>
+        </button>
+      </div>
+    </div>
     <script>
     /* 首頁相框輪播：插畫和真人合照每 5 秒淡入淡出換一張；點相框會開目前那張大圖 */
     (function(){var box=document.getElementById('heroSlides'),a=document.getElementById('heroPic');if(!box)return;
@@ -1029,6 +1051,7 @@ document.documentElement.setAttribute('data-theme',t);})();
 </div>
 
 <button class="music-btn" id="musicBtn" aria-label="播放音樂"><span class="note">♪</span><span id="musicLabel">播放音樂</span></button>
+<div class="vid-box" id="vcBox" hidden><div class="vid-inner"><button type="button" class="vid-x" id="vcClose" aria-label="關閉">×</button><video id="vcEl" controls playsinline preload="none"></video><p id="vcCap"></p></div></div>
 <div class="vid-box" id="vidBox" hidden><div class="vid-inner"><button type="button" class="vid-x" id="vidClose" aria-label="關閉">×</button><video id="vidEl" src="video/xiaolu.mp4" poster="video/poster.jpg" controls playsinline preload="none"></video><p>小旅・2020 — 2026 旅行回顧</p></div></div>
 <div class="music-menu" id="musicMenu" hidden><div class="mm-h">換一首背景音樂</div><button type="button" data-song="e">🌴 Sip Beneath the Canopy<small>minda 的原創歌</small></button><button type="button" data-song="b">🎻 英文老歌<small>My Bonnie Lies over the Ocean・鋼琴版</small></button><button type="button" data-song="a">🎵 輕快小旅<small>原創輕快小調</small></button><button type="button" data-song="m">🌙 大理石上的影<small>Shadows on Marble</small></button><button type="button" data-stop hidden class="mm-stop">■ 停止播放</button></div>
 
@@ -1349,6 +1372,13 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
   document.getElementById('vidOpen').onclick=()=>{box.hidden=false;const mb=document.getElementById('musicBtn');if(mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();v.play().catch(()=>{});};
   const close=()=>{v.pause();box.hidden=true;};
   document.getElementById('vidClose').onclick=close;box.onclick=e=>{if(e.target===box)close();};
+  /* 影片小角落：點哪支就開哪支 */
+  const xb=document.getElementById('vcBox'),xv=document.getElementById('vcEl'),xcap=document.getElementById('vcCap');
+  if(xb&&xv){const xc=()=>{xv.pause();xb.hidden=true;};
+    document.querySelectorAll('.vc-item').forEach(it=>{it.onclick=()=>{if(xv.getAttribute('src')!==it.dataset.src){xv.src=it.dataset.src;xv.poster=it.dataset.poster||'';}xcap.textContent=it.dataset.title||'';xb.hidden=false;
+      const mb=document.getElementById('musicBtn');if(mb.classList.contains('on'))mb.click(),document.querySelector('#musicMenu [data-stop]').click();xv.play().catch(()=>{});};});
+    document.getElementById('vcClose').onclick=xc;xb.onclick=e=>{if(e.target===xb)xc();};
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!xb.hidden)xc();});}
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close();});})();
 </script>
 <script>
