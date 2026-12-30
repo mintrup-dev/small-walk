@@ -885,6 +885,16 @@ document.documentElement.setAttribute('data-theme',t);})();
   .music-pick{display:none;min-height:30px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-size:.74rem;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 14px -10px rgba(0,0,0,.35)}
   .music-dock.playing .music-pick{display:inline-block}
   @media (prefers-reduced-motion:reduce){.music-dock .music-btn.on,.music-dock .music-btn.on .note{animation:none}}
+
+  /* 12/30 小影片頁 */
+  .vpage{position:fixed;inset:0;z-index:9;overflow-y:auto;-webkit-overflow-scrolling:touch;background:var(--paper);padding:76px 0 90px}
+  .vpage[hidden]{display:none}
+  .vp-in{width:min(520px,92vw);margin:0 auto}
+  .vp-back{display:inline-block;font-size:.85rem;color:var(--muted);letter-spacing:.06em;padding:6px 0;margin-bottom:6px}
+  .vp-h{font-family:var(--serif);font-weight:500;font-size:1.6rem;letter-spacing:.2em;color:var(--ink);margin:4px 0 18px}
+  .vpage .vc-list{gap:14px}
+  .vpage .vc-v{width:150px}
+  body.vp-open{overflow:hidden}
 </style>
 <link rel="stylesheet" href="tripmap.css?v=1"><!-- 旅行地圖：拿掉時刪這行、tripmap.css、<section id="tripmap"> 和 tripmap.js 那行 -->
 <link rel="stylesheet" href="xmas.css?v=13"><!-- 莫蘭迪淺綠深綠漸變配色（12/28 起耶誕松綠已拿掉，只留漸變）。想改回米白：刪掉這行和 xmas.css -->
@@ -895,7 +905,7 @@ document.documentElement.setAttribute('data-theme',t);})();
   <div class="wrap">
     <a href="#top" class="logo">小<span>旅</span></a>
     <ul>
-      <li><a href="#videos">小影片</a></li><!-- 12/30 敏敏：選單加「小影片」，跳到影片小角落 -->
+      <li><a href="#videos">小影片</a></li><!-- 12/30 敏敏：選單「小影片」打開小影片頁 -->
       <li><a href="#stories">旅記</a></li>
       <li><a href="#notes">筆記</a></li>
       <li><a href="#about">關於</a></li>
@@ -904,6 +914,36 @@ document.documentElement.setAttribute('data-theme',t);})();
     <button type="button" class="theme-btn" id="themeBtn" aria-label="切換莫蘭迪綠配色" title="切換配色">🌿</button>
   </div>
 </nav>
+<!-- 12/30 敏敏：「小影片」自己一頁（網址 #videos），放小旅影片和耶誕影片；首頁的影片小角落拿掉。
+     打開這頁影片就靜音自動循環播，點「開聲音」才有聲音；點影片看大的。
+     加新影片：照下面 .vc-item 整段複製一個，改 data-src、data-poster、data-title、video 的 src/poster 和卡片上的字。 -->
+<section class="vpage" id="videos" hidden aria-label="小影片">
+  <div class="vp-in">
+    <a class="vp-back" href="#top">← 回首頁</a>
+    <h2 class="vp-h">小影片</h2>
+    <div class="vc-list">
+        <div class="vc-item" data-src="video/xiaolu.mp4" data-poster="video/poster.jpg" data-title="小旅・2020 — 2026 旅行回顧">
+          <div class="vc-v" role="button" tabindex="0" aria-label="看大的影片：小旅影片">
+            <video src="video/xiaolu.mp4" poster="video/poster.jpg" muted loop playsinline preload="none" aria-label="小旅・2020 — 2026 旅行回顧"></video>
+          </div>
+          <div class="vc-t">小旅影片<small>2020 — 2026 旅行回顧</small>
+            <button type="button" class="vc-sndbtn" aria-label="開聲音"></button>
+            <span class="vc-big">點影片看大的</span>
+          </div>
+        </div>
+        <div class="vc-item" data-src="video/xmas-taipei-v3.mp4" data-poster="video/xmas-taipei-v2-poster.jpg" data-title="耶誕快樂・2026 耶誕節台北一日遊">
+          <div class="vc-v" role="button" tabindex="0" aria-label="看大的影片：耶誕快樂">
+            <video src="video/xmas-taipei-v3.mp4" poster="video/xmas-taipei-v2-poster.jpg" muted loop playsinline preload="none" aria-label="耶誕快樂・2026 耶誕節台北一日遊"></video>
+          </div>
+          <div class="vc-t">耶誕快樂<small>2026 耶誕節台北一日遊</small>
+            <button type="button" class="vc-sndbtn" aria-label="開聲音"></button>
+            <span class="vc-big">點影片看大的</span>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+
 
 <header class="hero" id="top">
   <div class="wrap">
@@ -930,22 +970,6 @@ document.documentElement.setAttribute('data-theme',t);})();
       <figcaption>敏敏 &amp; 傑克的小日子 ♥</figcaption>
     </figure>
     </a>
-    <!-- 影片小角落（2026-12-29）：首頁相框下面。進頁面就靜音自動播放（循環），點喇叭開聲音、再點靜音；點影片看大的。
-         加新影片：照下面那個 .vc-item 整段複製一個，改 data-src（影片）、data-poster（封面圖）、data-title（大圖下的字）、video 的 src/poster 和卡片上的字。 -->
-    <div class="vid-corner" id="videos" aria-label="影片小角落">
-      <div class="vc-h">影片小角落</div>
-      <div class="vc-list">
-        <div class="vc-item" data-src="video/xmas-taipei-v3.mp4" data-poster="video/xmas-taipei-v2-poster.jpg" data-title="耶誕快樂・2026 耶誕節台北一日遊">
-          <div class="vc-v" role="button" tabindex="0" aria-label="看大的影片：耶誕快樂">
-            <video src="video/xmas-taipei-v3.mp4" poster="video/xmas-taipei-v2-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-label="耶誕快樂・2026 耶誕節台北一日遊"></video>
-          </div>
-          <div class="vc-t">耶誕快樂<small>2026 耶誕節台北一日遊</small>
-            <button type="button" class="vc-sndbtn" aria-label="開聲音"></button>
-            <span class="vc-big">點影片看大的</span>
-          </div>
-        </div>
-      </div>
-    </div>
     <script>
     /* 首頁相框輪播：插畫和真人合照每 5 秒淡入淡出換一張；點相框直接打開阿熙蚵嗲旅記（下面 ?s= 那段程式處理） */
     (function(){var box=document.getElementById('heroSlides'),a=document.getElementById('heroPic');if(!box)return;
@@ -1400,7 +1424,7 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
 </script>
 <script>
 (function(){const box=document.getElementById('vidBox'),v=document.getElementById('vidEl');
-  document.getElementById('vidOpen').onclick=()=>{box.hidden=false;window.bgmStop&&window.bgmStop();v.play().catch(()=>{});};
+  document.getElementById('vidOpen').onclick=()=>{location.hash='videos';};/* 12/30：「看小旅影片」改成打開小影片頁 */
   const close=()=>{v.pause();box.hidden=true;};
   document.getElementById('vidClose').onclick=close;box.onclick=e=>{if(e.target===box)close();};
   /* 影片小角落：靜音自動播放＋喇叭開關聲音；點影片開大的（有聲音） */
@@ -1411,7 +1435,7 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
   const paint=it=>{const v=it.querySelector('video'),m=v.muted;
     it.querySelectorAll('.vc-sndbtn').forEach(b=>{b.innerHTML=SPK+(m?'開聲音':'靜音');b.classList.toggle('on',!m);b.setAttribute('aria-label',m?'開聲音':'關聲音');});};
   items.forEach(it=>{const v=it.querySelector('video');if(!v)return;
-    v.muted=true;v.defaultMuted=true;v.play().catch(()=>{});paint(it);
+    v.muted=true;v.defaultMuted=true;paint(it);
     const tog=e=>{e.stopPropagation();const turnOn=v.muted;
       if(turnOn){items.forEach(o=>{const ov=o.querySelector('video');if(ov&&ov!==v&&!ov.muted){ov.muted=true;paint(o);}});stopBgm();}
       v.muted=!turnOn;v.play().catch(()=>{});paint(it);};
@@ -1420,9 +1444,16 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
       if(xv.getAttribute('src')!==it.dataset.src){xv.src=it.dataset.src;xv.poster=it.dataset.poster||'';}
       xcap.textContent=it.dataset.title||'';xb.hidden=false;stopBgm();xv.muted=false;xv.play().catch(()=>{});};
     const vb=it.querySelector('.vc-v');vb.addEventListener('click',big);vb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();big();}});});
+  /* 小影片頁：網址 #videos 時打開，影片靜音自動播；離開就暫停 */
+  const vp=document.getElementById('videos');
+  window.vpIsOpen=()=>vp&&!vp.hidden;
+  const vpSync=()=>{if(!vp)return;const on=location.hash==='#videos';if(on===!vp.hidden)return;vp.hidden=!on;document.body.classList.toggle('vp-open',on);
+    items.forEach(it=>{const v=it.querySelector('video');if(!v)return;if(on){v.muted=true;paint(it);v.play().catch(()=>{});}else{v.pause();if(!v.muted){v.muted=true;paint(it);}}});
+    if(on)vp.scrollTop=0;};
+  window.addEventListener('hashchange',vpSync);vpSync();
   /* 開背景音樂時，影片都靜音、大的影片暫停 */
   document.addEventListener('bgm:start',()=>{items.forEach(it=>{const v=it.querySelector('video');if(v&&!v.muted){v.muted=true;paint(it);}});if(xv&&!xb.hidden)xv.pause();if(!box.hidden)v.pause();});
-  if(xb&&xv){const xc=()=>{xv.pause();xb.hidden=true;items.forEach(it=>{const v=it.querySelector('video');if(v)v.play().catch(()=>{});});};
+  if(xb&&xv){const xc=()=>{xv.pause();xb.hidden=true;if(window.vpIsOpen&&window.vpIsOpen())items.forEach(it=>{const v=it.querySelector('video');if(v)v.play().catch(()=>{});});};
     document.getElementById('vcClose').onclick=xc;xb.onclick=e=>{if(e.target===xb)xc();};
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!xb.hidden)xc();});}
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close();});})();
