@@ -406,7 +406,7 @@ document.documentElement.setAttribute('data-theme',t);})();
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
   img,svg,video{max-width:100%;height:auto}
   body{overflow-x:hidden}
-  :target,section{scroll-margin-top:64px}
+  :target,section,#videos{scroll-margin-top:64px}
   body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.9;letter-spacing:.04em}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
@@ -895,6 +895,7 @@ document.documentElement.setAttribute('data-theme',t);})();
   <div class="wrap">
     <a href="#top" class="logo">小<span>旅</span></a>
     <ul>
+      <li><a href="#videos">小影</a></li><!-- 12/30 敏敏：選單加「小影」，跳到影片小角落 -->
       <li><a href="#stories">旅記</a></li>
       <li><a href="#notes">筆記</a></li>
       <li><a href="#about">關於</a></li>
@@ -931,7 +932,7 @@ document.documentElement.setAttribute('data-theme',t);})();
     </a>
     <!-- 影片小角落（2026-12-29）：首頁相框下面。進頁面就靜音自動播放（循環），點喇叭開聲音、再點靜音；點影片看大的。
          加新影片：照下面那個 .vc-item 整段複製一個，改 data-src（影片）、data-poster（封面圖）、data-title（大圖下的字）、video 的 src/poster 和卡片上的字。 -->
-    <div class="vid-corner" aria-label="影片小角落">
+    <div class="vid-corner" id="videos" aria-label="影片小角落">
       <div class="vc-h">影片小角落</div>
       <div class="vc-list">
         <div class="vc-item" data-src="video/xmas-taipei-v3.mp4" data-poster="video/xmas-taipei-v2-poster.jpg" data-title="耶誕快樂・2026 耶誕節台北一日遊">
