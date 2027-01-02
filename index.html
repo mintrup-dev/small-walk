@@ -493,19 +493,25 @@ document.documentElement.setAttribute('data-theme',t);})();
   .list li span:last-child{color:var(--muted);font-size:.85rem}
 
   /* about */
-  /* 小旅團隊（關於頁） */
+  /* 小旅團隊（關於頁＋首頁） */
   .team{margin-top:56px}
-  .tm-groups{display:grid;grid-template-columns:1fr;gap:18px}
-  @media (min-width:760px){.tm-groups{grid-template-columns:repeat(3,1fr)}}
-  .tm-g{background:rgba(255,255,255,.55);border:1px solid rgba(120,140,120,.25);border-radius:16px;padding:18px 18px 8px}
+  .tm-en{font-style:italic;font-weight:600;letter-spacing:.02em}
+  .tm-photo{margin:0 0 22px}
+  .tm-photo img,.th-pic img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 8px 20px -12px rgba(0,0,0,.35)}
+  .tm-photo figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+  .tm-groups{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+  @media (min-width:900px){.tm-groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .tm-g{background:rgba(255,255,255,.55);border:1px solid rgba(120,140,120,.25);border-radius:16px;padding:16px}
   .tm-g h3{font-family:var(--serif);font-size:1.2rem;color:var(--accent);letter-spacing:.08em;margin:0 0 12px}
-  .tm-g ul{list-style:none;margin:0;padding:0}
-  .tm-g li{display:flex;align-items:center;gap:14px;padding:10px 0;border-top:1px dashed rgba(120,140,120,.3)}
-  .tm-g li:first-child{border-top:0}
-  .tm-g li b{display:block;font-size:1.12rem}
-  .tm-g li span:not(.tm-face){display:block;font-size:1rem;color:var(--muted);line-height:1.5}
-  .tm-face{flex:0 0 52px;width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center top;background:#e7efe4;border:2px solid #fffdf7;box-shadow:0 4px 10px -6px rgba(0,0,0,.45)}
-  .tm-ini{display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.25rem;font-weight:700;color:#4f6b55}
+  .tm-g ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tm-g li img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;border:1px solid rgba(120,140,120,.22);background:#f8f5ef}
+  .tm-g li b{display:block;font-size:1.1rem;margin-top:8px}
+  .tm-g li span{display:block;font-size:.98rem;color:var(--muted);line-height:1.5}
+  .team-home{padding:8px 0 0}
+  .th-pic{display:block}
+  .th-go{text-align:center;margin:18px 0 0}
+  .th-go a{display:inline-block;padding:10px 24px;border:1.5px solid #a47848;border-radius:99px;background:#fffdf7;color:#78562f;font-size:1.05rem;text-decoration:none;min-height:44px;box-sizing:border-box}
+  .th-go a:hover{background:#f6efe3}
   .about{display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
   .avatar{width:140px;height:140px;object-fit:contain;transform:rotate(-4deg);transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18))}
   .avatar:hover{transform:rotate(3deg)}
@@ -1046,6 +1052,15 @@ document.documentElement.setAttribute('data-theme',t);})();
   </div>
 </section>
 
+<!-- 1/2 敏敏：首頁的小旅團隊（旅記下面、旅行筆記和想去清單上面）。按鈕到關於頁看每個人的卡片。不要了就刪這整段 section。 -->
+<section class="team-home" aria-labelledby="th-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="th-h">小旅團隊</h2><small class="tm-en">Small Walk Team</small></div>
+    <a class="th-pic" href="#team"><img src="team/team-7.jpg?v=1" alt="小旅團隊七人大合照：min min、麥哥、G弟、Mike、毛毛、布丁、Jacky" loading="lazy"></a>
+    <p class="th-go"><a href="#team">認識小旅團隊 →</a></p>
+  </div>
+</section>
+
 <section id="notes">
   <div class="wrap notes">
     <div>
@@ -1093,13 +1108,14 @@ document.documentElement.setAttribute('data-theme',t);})();
     </div>
   </div>
 
-  <!-- 1/2 敏敏：小旅團隊（她說「可以」「加到小旅」的簡短版）。只有毛毛、Mike 用現成頭像，其他人用字。 -->
+  <!-- 1/2 敏敏：小旅團隊 Small Walk Team。七人合照＋每人四方形全身卡（圖都是她做的，去背後放同一個米白底）。圖在 team/ 資料夾。 -->
   <div class="wrap team" id="team">
-    <div class="sec-head"><h2>小旅團隊</h2><small>一起做小旅的夥伴</small></div>
+    <div class="sec-head"><h2>小旅團隊</h2><small class="tm-en">Small Walk Team</small></div>
+    <figure class="tm-photo"><img src="team/team-7.jpg?v=1" alt="小旅團隊七人大合照：min min、麥哥、G弟、Mike、毛毛、布丁、Jacky" loading="lazy"><figcaption>小旅團隊七人大合照</figcaption></figure>
     <div class="tm-groups">
-      <div class="tm-g"><h3>AI 創作組</h3><ul><li><span class="tm-face tm-ini" aria-hidden="true">敏</span><div><b>min min</b><span>AI 創作者，小旅主人</span></div></li><li><span class="tm-face tm-ini" aria-hidden="true">J</span><div><b>Jacky</b><span>AI 創作者，一起旅行的旅伴</span></div></li></ul></div>
-      <div class="tm-g"><h3>網站小組</h3><ul><li><span class="tm-face tm-ini" aria-hidden="true">麥</span><div><b>麥哥</b><span>小旅站長</span></div></li><li><img class="tm-face" src="maomao/maomao.png?v=1" alt=""><div><b>毛毛</b><span>AI 旅伴</span></div></li><li><img class="tm-face" src="maige/mike.png?v=1" alt=""><div><b>Mike</b><span>小旅導覽員</span></div></li></ul></div>
-      <div class="tm-g"><h3>美術小組</h3><ul><li><span class="tm-face tm-ini" aria-hidden="true">G</span><div><b>G弟</b><span>數位美術</span></div></li><li><span class="tm-face tm-ini" aria-hidden="true">布</span><div><b>布丁</b><span>創意美編</span></div></li></ul></div>
+      <div class="tm-g"><h3>AI 創作組</h3><ul><li><img src="team/full/minmin.jpg?v=1" alt="min min，AI 創作者，小旅主人" loading="lazy"><b>min min</b><span>AI 創作者，小旅主人</span></li><li><img src="team/full/jacky.jpg?v=1" alt="Jacky，AI 創作者，一起旅行的旅伴" loading="lazy"><b>Jacky</b><span>AI 創作者，一起旅行的旅伴</span></li></ul></div>
+      <div class="tm-g"><h3>網站小組</h3><ul><li><img src="team/full/maige.jpg?v=1" alt="麥哥，小旅站長" loading="lazy"><b>麥哥</b><span>小旅站長</span></li><li><img src="team/full/maomao.jpg?v=1" alt="毛毛，AI 旅伴" loading="lazy"><b>毛毛</b><span>AI 旅伴</span></li><li><img src="team/full/mike.jpg?v=1" alt="Mike，小旅導覽員" loading="lazy"><b>Mike</b><span>小旅導覽員</span></li></ul></div>
+      <div class="tm-g"><h3>美術小組</h3><ul><li><img src="team/full/gdi.jpg?v=1" alt="G弟，數位美術" loading="lazy"><b>G弟</b><span>數位美術</span></li><li><img src="team/full/buding.jpg?v=1" alt="布丁，創意美編" loading="lazy"><b>布丁</b><span>創意美編</span></li></ul></div>
     </div>
   </div>
 </section>
