@@ -909,6 +909,10 @@ document.documentElement.setAttribute('data-theme',t);})();
   .mt-chip{display:inline-block;min-width:42px;text-align:center;padding:3px 7px;border-radius:6px;font:700 .85rem/1.2 var(--sans);letter-spacing:.02em}
   .mt-note{flex-basis:100%;font-size:.9rem;color:var(--muted)}
   .mt-link{font-size:.9rem;color:var(--accent);border-bottom:1px solid}
+
+  /* 想去清單・捷運去爬山 */
+  .list a.wish-mrt{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;color:inherit}
+  .list .wish-r{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 </style>
 <link rel="stylesheet" href="tripmap.css?v=1"><!-- 旅行地圖：拿掉時刪這行、tripmap.css、<section id="tripmap"> 和 tripmap.js 那行 -->
 <link rel="stylesheet" href="xmas.css?v=13"><!-- 莫蘭迪淺綠深綠漸變配色（12/28 起耶誕松綠已拿掉，只留漸變）。想改回米白：刪掉這行和 xmas.css -->
@@ -1044,12 +1048,16 @@ document.documentElement.setAttribute('data-theme',t);})();
     </div>
     <div>
       <div class="sec-head"><h2>下一站</h2><small>想去清單</small></div>
+      <!-- 2027-01-02 敏敏：想去清單改成捷運去爬山的步道（劍潭山元旦走過不放）。原本的清單備份在 small-walk-assets/wishlist-before-2027-01-02.html -->
       <ul class="list">
-        <li><span>花蓮 · 七星潭看日出</span><span>預計春天</span></li>
-        <li><span>台南 · 巷弄早餐巡禮</span><span>週末小旅</span></li>
-        <li><span>南投 · 日月潭環湖單車</span><span>等天氣好</span></li>
-        <li><span>屏東 · 小琉球浮潛</span><span>夏天</span></li>
-        <li><span>新竹 · 內灣老街與老火車</span><span>隨時出發</span></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 象山</span><span class="wish-r"><span class="mt-chip" style="background:#e3002c;color:#fff">R02</span> 輕鬆</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 虎山</span><span class="wish-r"><span class="mt-chip" style="background:#0070bd;color:#fff">BL20</span> 輕鬆</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 仙跡岩</span><span class="wish-r"><span class="mt-chip" style="background:#008659;color:#fff">G05</span> 輕鬆</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 金面山</span><span class="wish-r"><span class="mt-chip" style="background:#c48c31;color:#fff">BR16</span> 中等</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 軍艦岩</span><span class="wish-r"><span class="mt-chip" style="background:#e3002c;color:#fff">R19</span> 中等</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 大崙頭山</span><span class="wish-r"><span class="mt-chip" style="background:#e3002c;color:#fff">R16</span> 中等</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 觀音山硬漢嶺</span><span class="wish-r"><span class="mt-chip" style="background:#f8b61c;color:#2b2a26">O54</span> 有挑戰</span></a></li>
+        <li><a class="wish-mrt" href="#stories" onclick="return goMrt()"><span>捷運去爬山 · 七星山</span><span class="wish-r"><span class="mt-chip" style="background:#e3002c;color:#fff">R15</span> 有挑戰</span></a></li>
       </ul>
     </div>
   </div>
@@ -1509,5 +1517,10 @@ document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.cit
 </script>
 <script src="tripmap.js?v=1" defer></script><!-- 旅行地圖 -->
 <script src="maige.js?v=12" defer></script><!-- 麥哥嚮導 -->
+<script>
+/* 想去清單 → 打開「山裡 › 捷運去爬山」 */
+function goMrt(){const f=document.querySelector('#filters button[data-f="山"]'),t=document.querySelector('#mtabs button[data-m="台北"]'),p=document.getElementById('mrtTrails');
+  if(!f||!t||!p)return true;f.click();t.click();setTimeout(()=>p.scrollIntoView({behavior:'smooth',block:'start'}),50);return false;}
+</script>
 </body>
 </html>
