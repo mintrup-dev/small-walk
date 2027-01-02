@@ -1,4 +1,4 @@
-/* 小旅・麥哥（Mike）嚮導（2026-12-28 起用公仔圖 maige/mike.png；原本的 SVG 備份在 maige/mike-svg-backup.txt）（固定在畫面右下角、音樂按鈕上方；點一下打開問答和留言）。
+/* 小旅・Mike 導覽員（2027-01-02 敏敏定：Mike＝小旅導覽員，不是麥哥；麥哥＝小旅站長）（2026-12-28 起用公仔圖 maige/mike.png；原本的 SVG 備份在 maige/mike-svg-backup.txt）（固定在畫面右下角、音樂按鈕上方；點一下打開問答和留言）。
    不要了：刪掉這個檔案，以及 index.html 裡 <script src="maige.js"> 那一行就好。 */
 (function(){
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -31,7 +31,7 @@
   document.head.appendChild(st);
 
   var b=document.createElement('button');
-  b.type='button';b.className='mg';b.setAttribute('aria-label','Mike，小旅的嚮導，點一下問問題或留言');b.title='Mike・小旅嚮導';
+  b.type='button';b.className='mg';b.setAttribute('aria-label','Mike，小旅導覽員，點一下問問題或留言');b.title='Mike・小旅導覽員';
   b.innerHTML='<span class="mg-tk"><span class="mg-bot"><img class="mg-img" src="maige/mike.png?v=1" alt="" draggable="false"></span></span><span class="mg-bub" role="status" aria-live="polite"></span><span class="mg-mq" aria-hidden="true"><span class="mg-mq-in"></span></span>';
   document.body.appendChild(b);
   var bub=b.querySelector('.mg-bub');
@@ -57,9 +57,9 @@
   /* ---- Mike 問答小視窗＋留言給 Mike ---- */
   var QA=[
     {q:'最推薦哪一趟？',a:'出國的話，曼谷那趟最滿：逛展覽、吃遍泰式美食、走唐人街。想在台灣慢慢走，日月潭環湖也很推薦！',go:'看曼谷旅記',story:'曼谷，我們來了！'},
-    {q:'敏敏和傑克是誰？',a:'敏敏（min min）是一位 AI 生活藝術體驗者，喜歡用 AI 把小日子變成插畫、歌和故事。傑克是敏敏的先生，也是她的好伴侶，大部分的旅程都是兩個人一起笑、一起迷路。',go:'看關於小旅',href:'#about'},
-    {q:'怎麼看旅記？',a:'在「我們走過的地方」點地圖上的小旗子，就會打開那一趟的旅記。也可以往下到「旅記」，挑海邊、山裡、小城或出國。',go:'去看地圖',href:'#tripmap'},
-    {q:'下一站要去哪？',a:'想去清單上有花蓮七星潭看日出、台南巷弄早餐、小琉球浮潛，還有新竹內灣老街。',go:'看想去清單',href:'#notes'},
+    {q:'敏敏和傑克是誰？',a:'敏敏（min min）是小旅的主人，一位 AI 創作者，喜歡用 AI 把小日子變成插畫、歌和故事。傑克（Jacky）是敏敏的先生，也是 AI 創作者，一起旅行的旅伴，大部分的旅程都是兩個人一起笑、一起迷路。',go:'看關於小旅',href:'#about'},
+    {q:'怎麼看旅記？',a:'在「我們走過的地方」點地圖上的小旗子，就會打開那一趟的旅記。也可以往下到「旅記」，挑海邊、山裡、小城、一日三餐或出國。',go:'去看地圖',href:'#tripmap'},
+    {q:'下一站要去哪？',a:'想去清單現在是「捷運去爬山」，搭台北捷運就到的 8 條步道：輕鬆的有象山、虎山、仙跡岩，中等的有金面山、軍艦岩、大崙頭山，有挑戰的是觀音山硬漢嶺和七星山。',go:'看想去清單',href:'#notes'},
     {q:'怎麼知道小旅有新文章？',a:'加小旅的 LINE 好友，有新旅記會第一時間跟你說喔！',go:'加 LINE 好友',href:'https://line.me/R/ti/p/%40103nlwxt',ext:1}
   ];
   var GAS=(typeof GAS_URL!=='undefined')?GAS_URL:'';
@@ -93,8 +93,8 @@
   pn.className='mgp';pn.setAttribute('role','dialog');pn.setAttribute('aria-label','和 Mike 聊聊');
   pn.innerHTML=
     '<button type="button" class="mgp-x" aria-label="關閉">×</button>'+
-    '<div class="mgp-hd">Mike <i>小旅嚮導</i></div>'+
-    '<p class="mgp-say">嗨！我是小旅的嚮導 Mike，想問什麼？點下面的問題看看 👇</p>'+
+    '<div class="mgp-hd">Mike <i>小旅導覽員</i></div>'+
+    '<p class="mgp-say">嗨！我是小旅導覽員 Mike，想問什麼？點下面的問題看看 👇</p>'+
     '<div class="mgp-qs"></div>'+
     '<form class="mgp-msg" novalidate><b>留言給 Mike</b>'+
       '<div class="mgp-row"><input class="mgp-t" name="message" maxlength="300" placeholder="想跟敏敏說的話…" aria-label="留言給 Mike" required><button type="submit">送出</button></div>'+
