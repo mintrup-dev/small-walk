@@ -978,14 +978,12 @@ document.documentElement.setAttribute('data-theme',t);})();
     </div>
     <!-- 首頁相框（2026-12-29 起）：輪播兩張，色鉛筆插畫「懷舊小店・小日子」xiaorizi.jpg 和真人合照 xiaorizi-photo.jpg（她 FB 大頭貼那張）。
          之前的耶誕影片那段備份在專案資料夾 small-walk-assets/hero-xmas-video-2026-12-23.html；原本「出發囉」插畫是 minmin.jpg。 -->
-    <a class="hero-pic" id="heroPic" href="?s=oyster" title="點我看旅記" aria-label="敏敏和傑克的小日子，點我看相框裡那一篇旅記">
+    <a class="hero-pic" id="heroPic" href="?s=oyster" title="看阿熙蚵嗲旅記" aria-label="敏敏和傑克的小日子，點我看阿熙蚵嗲旅記">
     <div class="shadow"></div>
     <figure class="stamp">
       <div class="hero-slides" id="heroSlides">
         <!-- 12/31 敏敏：2027 新年插畫放首頁相框輪播第一張。不要了就刪掉下面這一行，並把下一張 img 加回 class="on" -->
-        <!-- 1/2 敏敏：台積創新館插畫放首頁相框第一張，點它打開台積創新館旅記。不要了就刪掉下面這一行，並把下一張 img 加回 class="on" -->
-        <img class="on fit" src="tm/cover.jpg" data-s="tsmcmuseum" alt="敏敏戴紅帽、圍紫色圍巾，帶著毛毛在台積創新館前開心大笑的色鉛筆插畫，寫著「嚴峻挑戰的後面是美好的未來」" width="1000" height="1250">
-        <img class="fit" src="newyear-2027.webp" alt="敏敏和傑克在台北 101 跨年煙火前歡呼的插畫，寫著 Happy New Year min &amp; jack、羊年吉祥・萬事如意" width="900" height="1065">
+        <img class="on fit" src="newyear-2027.webp" alt="敏敏和傑克在台北 101 跨年煙火前歡呼的插畫，寫著 Happy New Year min &amp; jack、羊年吉祥・萬事如意" width="900" height="1065">
         <img src="xiaorizi.jpg" alt="敏敏和傑克在懷舊小店裡開心自拍的色鉛筆插畫，寫著「懷舊小店・小日子」" width="1000" height="1250">
         <img src="xiaorizi-photo.jpg" alt="敏敏和傑克在懷舊小店裡的合照" width="1080" height="1080" loading="lazy">
       </div>
@@ -1368,7 +1366,7 @@ const LB={list:[],idx:0};
 document.getElementById('thaiPhoto').onclick=()=>openModal(stories.find(x=>x.city==='曼谷'));
 // 直達某一篇旅記：網址加 ?s=代號，例如 ?s=bulao 會直接打開不老麻糬那篇
 /* 首頁相框：點了直接打開阿熙蚵嗲旅記（不重新載入頁面） */
-(function(){const a=document.getElementById('heroPic');if(!a)return;a.addEventListener('click',e=>{const cur=a.querySelector('.hero-slides img.on');const sid=(cur&&cur.dataset.s)||'oyster';/* 1/2：相框每張可用 data-s 指定打開哪篇，沒寫就開阿熙蚵嗲 */const st=stories.find(x=>x.id===sid);if(!st)return;e.preventDefault();openModal(st);});})();
+(function(){const a=document.getElementById('heroPic');if(!a)return;a.addEventListener('click',e=>{const st=stories.find(x=>x.id==='oyster');if(!st)return;e.preventDefault();openModal(st);});})();
 (function(){const id=new URLSearchParams(location.search).get('s');if(!id)return;const st=stories.find(x=>x.id===id);if(!st)return;const go=()=>{document.getElementById('stories')?.scrollIntoView();openModal(st);};if(document.readyState==='complete')setTimeout(go,300);else addEventListener('load',()=>setTimeout(go,300));})();
 
 // background music, two choices (both synthesized in the browser, no external files):
