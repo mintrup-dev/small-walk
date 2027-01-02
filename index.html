@@ -493,6 +493,19 @@ document.documentElement.setAttribute('data-theme',t);})();
   .list li span:last-child{color:var(--muted);font-size:.85rem}
 
   /* about */
+  /* 小旅團隊（關於頁） */
+  .team{margin-top:56px}
+  .tm-groups{display:grid;grid-template-columns:1fr;gap:18px}
+  @media (min-width:760px){.tm-groups{grid-template-columns:repeat(3,1fr)}}
+  .tm-g{background:rgba(255,255,255,.55);border:1px solid rgba(120,140,120,.25);border-radius:16px;padding:18px 18px 8px}
+  .tm-g h3{font-family:var(--serif);font-size:1.2rem;color:var(--accent);letter-spacing:.08em;margin:0 0 12px}
+  .tm-g ul{list-style:none;margin:0;padding:0}
+  .tm-g li{display:flex;align-items:center;gap:14px;padding:10px 0;border-top:1px dashed rgba(120,140,120,.3)}
+  .tm-g li:first-child{border-top:0}
+  .tm-g li b{display:block;font-size:1.12rem}
+  .tm-g li span:not(.tm-face){display:block;font-size:1rem;color:var(--muted);line-height:1.5}
+  .tm-face{flex:0 0 52px;width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center top;background:#e7efe4;border:2px solid #fffdf7;box-shadow:0 4px 10px -6px rgba(0,0,0,.45)}
+  .tm-ini{display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.25rem;font-weight:700;color:#4f6b55}
   .about{display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
   .avatar{width:140px;height:140px;object-fit:contain;transform:rotate(-4deg);transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18))}
   .avatar:hover{transform:rotate(3deg)}
@@ -1077,6 +1090,16 @@ document.documentElement.setAttribute('data-theme',t);})();
       </a>
       <div class="social-h">追蹤敏敏</div>
       <ul class="social social-about"><li><a href="https://OOOOOOOO" target="_blank" rel="noopener" aria-label="網站" title="網站"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span>網站</span></a></li><li><a href="https://www.facebook.com/profile.php?id=61596107708588" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H7.5v3.5H10V22h4V11.5h2.8l.5-3.5H14z"/></svg><span>Facebook</span></a></li><li><a href="https://www.instagram.com/OOOOOOOO" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span>Instagram</span></a></li><li><a href="https://www.linkedin.com/in/OOOOOOOO" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20h-3z"/></svg><span>LinkedIn</span></a></li><li><a href="https://line.me/R/ti/p/%40103nlwxt" target="_blank" rel="noopener" aria-label="加入小旅 LINE 好友" title="加入小旅 LINE 好友"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.8 3 2.6 6.4 2.6 10.6c0 3.8 3.3 6.9 7.8 7.5.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.4-3.2 7.4-5.5c1.4-1.5 2-3 2-4.6C21.4 6.4 17.2 3 12 3Zm-3.9 9.9H6.2c-.3 0-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.1h1.4c.3 0 .5.2.5.5s-.2.5-.5.5Zm1.9-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.6Zm4.3 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2l-1.9-2.5v2.2c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.8c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l1.9 2.5V8.8c0-.3.2-.5.5-.5s.5.2.5.5v3.6Zm3-2.3c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V8.8c0-.3.2-.5.5-.5h1.9c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4Z"/></svg><span>LINE 加好友</span></a></li></ul>
+    </div>
+  </div>
+
+  <!-- 1/2 敏敏：小旅團隊（她說「可以」「加到小旅」的簡短版）。只有毛毛、Mike 用現成頭像，其他人用字。 -->
+  <div class="wrap team" id="team">
+    <div class="sec-head"><h2>小旅團隊</h2><small>一起做小旅的夥伴</small></div>
+    <div class="tm-groups">
+      <div class="tm-g"><h3>AI 創作組</h3><ul><li><span class="tm-face tm-ini" aria-hidden="true">敏</span><div><b>min min</b><span>AI 創作者，小旅主人</span></div></li><li><span class="tm-face tm-ini" aria-hidden="true">J</span><div><b>Jacky</b><span>AI 創作者，一起旅行的旅伴</span></div></li></ul></div>
+      <div class="tm-g"><h3>網站小組</h3><ul><li><span class="tm-face tm-ini" aria-hidden="true">麥</span><div><b>麥哥</b><span>小旅站長</span></div></li><li><img class="tm-face" src="maomao/maomao.png?v=1" alt=""><div><b>毛毛</b><span>AI 旅伴</span></div></li><li><img class="tm-face" src="maige/mike.png?v=1" alt=""><div><b>Mike</b><span>小旅導覽員</span></div></li></ul></div>
+      <div class="tm-g"><h3>美術小組</h3><ul><li><span class="tm-face tm-ini" aria-hidden="true">G</span><div><b>G弟</b><span>數位美術</span></div></li><li><span class="tm-face tm-ini" aria-hidden="true">布</span><div><b>布丁</b><span>創意美編</span></div></li></ul></div>
     </div>
   </div>
 </section>
