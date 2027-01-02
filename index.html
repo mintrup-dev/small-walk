@@ -896,6 +896,19 @@ document.documentElement.setAttribute('data-theme',t);})();
   .vpage .vc-list{gap:14px}
   .vpage .vc-v{width:150px}
   body.vp-open{overflow:hidden}
+
+  /* 2027-01-02 山裡・台北：捷運步道 */
+  .mrt-trails{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 26px}
+  .mrt-trails h3{font-family:var(--serif);font-weight:500;font-size:1.3rem;letter-spacing:.08em;margin:0 0 6px;color:var(--ink)}
+  .mt-sub{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+  .mt-lv{font-size:1rem;color:var(--accent);letter-spacing:.2em;margin:16px 0 6px}
+  .mt-list{list-style:none;margin:0;padding:0}
+  .mt-list li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:10px 0;border-top:1px dashed var(--line);font-size:.95rem;color:var(--ink)}
+  .mt-name{font-size:1.08rem;min-width:5.5em}
+  .mt-st{display:inline-flex;align-items:center;gap:6px}
+  .mt-chip{display:inline-block;min-width:42px;text-align:center;padding:3px 7px;border-radius:6px;font:700 .85rem/1.2 var(--sans);letter-spacing:.02em}
+  .mt-note{flex-basis:100%;font-size:.9rem;color:var(--muted)}
+  .mt-link{font-size:.9rem;color:var(--accent);border-bottom:1px solid}
 </style>
 <link rel="stylesheet" href="tripmap.css?v=1"><!-- 旅行地圖：拿掉時刪這行、tripmap.css、<section id="tripmap"> 和 tripmap.js 那行 -->
 <link rel="stylesheet" href="xmas.css?v=13"><!-- 莫蘭迪淺綠深綠漸變配色（12/28 起耶誕松綠已拿掉，只留漸變）。想改回米白：刪掉這行和 xmas.css -->
@@ -1004,6 +1017,9 @@ document.documentElement.setAttribute('data-theme',t);})();
       <div class="gallery" id="sggallery"></div>
     </div>
     <div class="subtabs" id="subtabs" hidden><span>出國 ›</span><button class="on" data-city="all">全部</button><button data-city="曼谷">🇹🇭 曼谷</button><button data-city="新加坡">🇸🇬 新加坡</button><button data-city="峴港">🇻🇳 峴港</button><button data-city="沖繩">🇯🇵 沖繩</button><button data-city="胡志明">🇻🇳 胡志明</button><button data-city="澳門">🇲🇴 澳門</button></div>
+    <!-- 2027-01-02 敏敏：「山裡」底下加支線「台北」，放台北捷運就到的步道。不要了就刪掉 #mtabs 和 #mrtTrails 這兩塊（JS 裡 mtabs 那段也可刪） -->
+    <div class="subtabs" id="mtabs" hidden><span>山裡 ›</span><button class="on" data-m="all">全部</button><button data-m="台北">台北</button></div>
+    <div class="mrt-trails" id="mrtTrails" hidden><h3>台北捷運就到的步道</h3><p class="mt-sub">搭捷運到站、找對出口就能開始爬。路線和公車出發前再確認一下。</p><h4 class="mt-lv">輕鬆</h4><ul class="mt-list"><li><b class="mt-name">象山</b><span class="mt-st"><span class="mt-chip" style="background:#e3002c;color:#fff">R02</span>象山站 2 號出口</span><span class="mt-note">拍台北 101 的好地方</span></li><li><b class="mt-name">虎山</b><span class="mt-st"><span class="mt-chip" style="background:#0070bd;color:#fff">BL20</span>後山埤站 2 號出口</span><span class="mt-note">經奉天宮、慈惠堂旁登山口；也可以從永春站（BL19）走過去</span></li><li><b class="mt-name">仙跡岩</b><span class="mt-st"><span class="mt-chip" style="background:#008659;color:#fff">G05</span>景美站 2 號出口</span></li><li><b class="mt-name">劍潭山</b><span class="mt-st"><span class="mt-chip" style="background:#e3002c;color:#fff">R15</span>劍潭站 2 號出口</span><span class="mt-note">我們元旦走過 ♥</span><a class="mt-link" href="?s=newyear2027">看元旦晨遊旅記 →</a></li></ul><h4 class="mt-lv">中等</h4><ul class="mt-list"><li><b class="mt-name">金面山</b><span class="mt-st"><span class="mt-chip" style="background:#c48c31;color:#fff">BR16</span>西湖站 1 號出口</span><span class="mt-note">看剪刀石</span></li><li><b class="mt-name">軍艦岩</b><span class="mt-st"><span class="mt-chip" style="background:#e3002c;color:#fff">R19</span>石牌站 1 號出口</span></li><li><b class="mt-name">大崙頭山</b><span class="mt-st"><span class="mt-chip" style="background:#e3002c;color:#fff">R16</span>士林站 1 號出口</span><span class="mt-note">轉 255 公車</span></li></ul><h4 class="mt-lv">有挑戰</h4><ul class="mt-list"><li><b class="mt-name">觀音山硬漢嶺</b><span class="mt-st"><span class="mt-chip" style="background:#f8b61c;color:#2b2a26">O54</span>蘆洲站 1 號出口</span><span class="mt-note">轉橘 20 公車</span></li><li><b class="mt-name">七星山</b><span class="mt-st"><span class="mt-chip" style="background:#e3002c;color:#fff">R15</span>劍潭站 1 號出口</span><span class="mt-note">轉紅 5 公車</span></li></ul></div>
     <div class="grid" id="grid"></div>
     <div id="bangkok" class="bkk-box" hidden>
       <div class="sec-head" style="margin:56px 0 20px"><h2 style="font-size:1.5rem">曼谷精選 30 張</h2><small>泰國 · 曼谷 ✈ 2026.8.31 – 9.5</small></div>
@@ -1188,7 +1204,7 @@ stories.sort((x,y)=>(real(y)-real(x))||(abroad(y)-abroad(x))||(dkey(y.date)-dkey
 const grid=document.getElementById('grid');
 stories.forEach((s,i)=>{
   const el=document.createElement('article');
-  el.className='card';el.dataset.t=s.t;if(s.city)el.dataset.city=s.city;
+  el.className='card';el.dataset.t=s.t;el.dataset.place=s.place||'';if(s.city)el.dataset.city=s.city;
   /* 封面是大圖連結的，點了直接打開旅記，不跳大圖（2026-12-21） */
   const lk=s.link&&!/\.(jpe?g|png|webp)(\?|$)/i.test(s.link);
   el.innerHTML=`<div class="pic"${s.full?` style="aspect-ratio:${s.full}"`:''}>${s.img?`${lk?`<a href="${s.link}" target="_blank" rel="noopener" class="piclink" data-label="${s.linkLabel!=null?s.linkLabel:'看 FB 照片 →'}" title="${s.linkLabel?'看插畫大圖':'到 Facebook 看照片'}">`:''}<img src="${s.img}" alt="${s.title}" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">${lk?'</a>':''}`:`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${scenes[s.t](...s.c)}</svg>`}</div>
@@ -1203,7 +1219,14 @@ document.getElementById('filters').onclick=e=>{
   document.getElementById('bangkok').hidden=b.dataset.f!=='外';
   document.getElementById('subtabs').hidden=b.dataset.f!=='外';
   applyCity();
+  /* 山裡 › 台北 支線 */
+  const mt=document.getElementById('mtabs'),mp=document.getElementById('mrtTrails');
+  if(mt){mt.hidden=b.dataset.f!=='山';mp.hidden=true;mt.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.m==='all'));}
 };
+(function(){const mt=document.getElementById('mtabs'),mp=document.getElementById('mrtTrails');if(!mt)return;
+  mt.onclick=e=>{const b=e.target.closest('button');if(!b)return;mt.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+    const tp=b.dataset.m==='台北';mp.hidden=!tp;
+    document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',c.dataset.t!=='山'||(tp&&!(c.dataset.place||'').startsWith('台北'))));};})();
 let curCity='all';
 function applyCity(){
   const onAbroad=document.querySelector('#filters button.on').dataset.f==='外';
